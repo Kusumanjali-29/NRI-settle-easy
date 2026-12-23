@@ -1,0 +1,106 @@
+
+.footer {
+  background: #102532;
+  color: white;
+  padding: 70px 10% 25px;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr 1fr;
+  gap: 45px;
+  padding-bottom: 55px;
+}
+
+.footer-logo {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  color: white;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+.footer-logo strong {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+}
+
+.footer-brand p {
+  color: #aebac0;
+  font-size: 12px;
+  line-height: 1.9;
+  max-width: 260px;
+  margin-top: 22px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.footer-column h4 {
+  color: #d6b584;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.footer-column a,
+.footer-column p {
+  color: #aebac0;
+  text-decoration: none;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  transition: 0.3s;
+}
+
+.footer-column a:hover {
+  color: #d6b584;
+}
+
+.footer-column .footer-cta {
+  color: #d6b584;
+  margin-top: 5px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.14);
+  padding-top: 22px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  color: #83949d;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 850px) {
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .footer {
+    padding: 55px 7% 20px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
