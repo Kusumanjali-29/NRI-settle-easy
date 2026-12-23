@@ -1,0 +1,139 @@
+
+.navbar {
+  height: 88px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #eae8e2;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #142d3c;
+}
+
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  background: #142d3c;
+  color: #e0bd88;
+  display: grid;
+  place-items: center;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  border-radius: 3px;
+}
+
+.brand-name {
+  font-size: 17px;
+  letter-spacing: 1px;
+  font-weight: 400;
+}
+
+.brand-name strong {
+  font-weight: 800;
+}
+
+.brand-name small {
+  display: block;
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  margin-top: 4px;
+  color: #8d8c83;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+}
+
+.nav-links > a,
+.login-link {
+  color: #47545b;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links > a:hover,
+.login-link:hover {
+  color: #b68c56;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.signup-link {
+  background: #142d3c;
+  color: white;
+  padding: 13px 20px;
+  text-decoration: none;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  transition: background 0.3s;
+}
+
+.signup-link:hover {
+  background: #244c55;
+}
+
+.mobile-menu {
+  display: none;
+  background: none;
+  border: none;
+  color: #142d3c;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 88px;
+    left: 0;
+    width: 100%;
+    padding: 25px 5%;
+    background: white;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 22px;
+    box-shadow: 0 12px 20px rgba(0,0,0,0.08);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .signup-link {
+    justify-content: center;
+  }
+}
