@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 import { useEffect, useRef, useState } from "react";
 import AuthPage from "./pages/AuthPage.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
@@ -93,26 +93,6 @@ function App() {
       <AuthPage
         onBack={() => setView(activeUser ? "dashboard" : "home")}
         onLoginSuccess={handleLoginSuccess}
-=======
-
-import { useState } from "react";
-
-import AuthPage from "./pages/AuthPage.jsx";
-import Navbar from "./components/Navbar";
-import Home from "./pages/Home";
-import Footer from "./components/Footer";
-
-import "./App.css";
-
-function App() {
-  const [showAuth, setShowAuth] = useState(false);
-
-  if (showAuth) {
-    return (
-      <AuthPage
-        onBack={() => setShowAuth(false)}
-        onLoginSuccess={() => setShowAuth(false)}
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
       />
     );
   }
@@ -120,7 +100,6 @@ function App() {
   return (
     <>
       <Navbar
-<<<<<<< HEAD
         activeView={view}
         user={activeUser}
         onNavigate={handleNavigate}
@@ -147,25 +126,11 @@ function App() {
       <Footer
         onNavigate={handleNavigate}
         onLoginClick={() => setView("auth")}
-=======
-        onLoginClick={() => setShowAuth(true)}
-        onSignupClick={() => setShowAuth(true)}
-      />
-
-      <Home
-        onSignupClick={() => setShowAuth(true)}
-      />
-
-      <Footer
-        onSignupClick={() => setShowAuth(true)}
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
       />
     </>
   );
 }
 
-<<<<<<< HEAD
+
 export default App;
-=======
-export default App;
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
+
