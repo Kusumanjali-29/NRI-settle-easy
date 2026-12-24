@@ -2,6 +2,7 @@
 import { ArrowUpRight, MapPin, Mail } from "lucide-react";
 import "../styles/Footer.css";
 
+
 function Footer({ onNavigate, onLoginClick }) {
   const handleNavClick = (e, view, sectionId) => {
     if (!onNavigate) return;
@@ -14,11 +15,11 @@ function Footer({ onNavigate, onLoginClick }) {
     e.preventDefault();
     onLoginClick();
   };
-
   return (
     <footer className="footer">
       <div className="footer-main">
         <div className="footer-brand">
+
           <a
             href="#home"
             className="footer-logo"
@@ -29,6 +30,7 @@ function Footer({ onNavigate, onLoginClick }) {
 
           <p>
             Bringing your journey home closer.
+
             Explore curated data across 25 Indian cities
             to make your return easier.
           </p>
@@ -41,6 +43,7 @@ function Footer({ onNavigate, onLoginClick }) {
           <a href="#about" onClick={(e) => handleNavClick(e, "home", "#about")}>About Us</a>
           <a href="#services" onClick={(e) => handleNavClick(e, "home", "#services")}>Our Services</a>
           <a href="#process" onClick={(e) => handleNavClick(e, "home", "#process")}>How It Works</a>
+
         </div>
 
         <div className="footer-column">

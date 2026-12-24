@@ -1,3 +1,4 @@
+
 import { useEffect, useRef, useState } from "react";
 import AuthPage from "./pages/AuthPage.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
@@ -191,4 +192,6 @@ function App() {
   );
 }
 
+
 export default App;
+

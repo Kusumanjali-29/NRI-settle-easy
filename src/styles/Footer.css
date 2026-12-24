@@ -82,7 +82,13 @@
   font-size: 10px;
   letter-spacing: 1px;
 }
-
+.footer-cta {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-family: inherit;
+}
 @media (max-width: 850px) {
   .footer-main {
     grid-template-columns: repeat(2, 1fr);
