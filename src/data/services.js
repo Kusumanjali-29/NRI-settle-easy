@@ -88,28 +88,24 @@ export const services = [
     icon: GraduationCap,
     number: "02",
     title: "Education",
-    status: "planned",
-    badge: "Coming Soon",
+    status: "live",
+    badge: "Live · 25 Cities",
     description:
-      "Explore schools, admission information and education opportunities for your family.",
-    link: "Open Education",
-    href: "#dashboard/education",
-    relatedHousingTab: "localities",
-    relatedLabel: "Browse nearby schools across 25 cities"
+      "Explore featured schools across 25 Indian cities, curriculum boards and NRI admission document guidance.",
+    link: "Explore Education",
+    href: "#education"
   },
   {
     id: "transportation",
     icon: CarFront,
     number: "03",
     title: "Transportation",
-    status: "planned",
-    badge: "Coming Soon",
+    status: "live",
+    badge: "Live · 25 Cities",
     description:
-      "Understand public transport options, airport connectivity and local travel planning.",
-    link: "Open Transportation",
-    href: "#dashboard/transportation",
-    relatedHousingTab: "localities",
-    relatedLabel: "Browse transit & airport info across 25 cities"
+      "Compare public transport options, airport connectivity, IATA codes and commute hubs across 25 cities.",
+    link: "Explore Transportation",
+    href: "#transportation"
   },
   {
     id: "banking",

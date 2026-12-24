@@ -8,7 +8,6 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
-<<<<<<< HEAD
 dist
 dist-ssr
 *.local
@@ -17,21 +16,6 @@ dist-ssr
 .vscode/*
 !.vscode/extensions.json
 .idea
-=======
-dist/
-dist-ssr
-*.local
-
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea/
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
 .DS_Store
 *.suo
 *.ntvs*

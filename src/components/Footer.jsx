@@ -49,8 +49,8 @@ function Footer({ onNavigate, onLoginClick }) {
         <div className="footer-column">
           <h4>Our Services</h4>
           <a href="#dashboard/housing" onClick={(e) => handleNavClick(e, "dashboard", "housing")}>Housing</a>
-          <a href="#dashboard/education" onClick={(e) => handleNavClick(e, "dashboard", "education")}>Education</a>
-          <a href="#dashboard/transportation" onClick={(e) => handleNavClick(e, "dashboard", "transportation")}>Transportation</a>
+          <a href="#education" onClick={(e) => handleNavClick(e, "education")}>Education</a>
+          <a href="#transportation" onClick={(e) => handleNavClick(e, "transportation")}>Transportation</a>
           <a href="#dashboard/banking" onClick={(e) => handleNavClick(e, "dashboard", "banking")}>Banking &amp; Documents</a>
           <a href="#dashboard/planner" onClick={(e) => handleNavClick(e, "dashboard", "planner")}>Relocation Planner</a>
           <a href="#dashboard/checklist" onClick={(e) => handleNavClick(e, "dashboard", "checklist")}>Moving Checklist</a>

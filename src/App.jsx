@@ -2,6 +2,8 @@
 import { useEffect, useRef, useState } from "react";
 import AuthPage from "./pages/AuthPage.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
+import EducationPage from "./pages/EducationPage.jsx";
+import TransportationPage from "./pages/TransportationPage.jsx";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import Footer from "./components/Footer";
@@ -20,12 +22,18 @@ function App() {
   const [view, setView] = useState("home");
   const [dashboardSection, setDashboardSection] = useState("overview");
   const [housingTab, setHousingTab] = useState("localities");
+  const [educationQuery, setEducationQuery] = useState("");
+  const [transportationQuery, setTransportationQuery] = useState("");
   const [activeUser, setActiveUser] = useState(getStoredUser);
   const pendingSectionRef = useRef(null);
 
   useEffect(() => {
     if (view === "dashboard") {
       document.title = "Dashboard — NRI Settle Easy";
+    } else if (view === "education") {
+      document.title = "Education & Schools — NRI Settle Easy";
+    } else if (view === "transportation") {
+      document.title = "Transportation & Connectivity — NRI Settle Easy";
     } else if (view === "auth") {
       document.title = "Login & Registration — NRI Settle Easy";
     } else {
@@ -43,7 +51,34 @@ function App() {
     }
   }, [view]);
 
+  const openEducationPage = (query = "") => {
+    setEducationQuery(query);
+    setView("education");
+    pendingSectionRef.current = null;
+    window.scrollTo({ top: 0, behavior: "auto" });
+  };
+
+  const openTransportationPage = (query = "") => {
+    setTransportationQuery(query);
+    setView("transportation");
+    pendingSectionRef.current = null;
+    window.scrollTo({ top: 0, behavior: "auto" });
+  };
+
   const handleNavigate = (nextView, sectionId) => {
+    if (nextView === "education" || (nextView === "dashboard" && sectionId === "education")) {
+      openEducationPage("");
+      return;
+    }
+
+    if (
+      nextView === "transportation" ||
+      (nextView === "dashboard" && sectionId === "transportation")
+    ) {
+      openTransportationPage("");
+      return;
+    }
+
     if (nextView === "dashboard") {
       setDashboardSection(sectionId || "overview");
       setView("dashboard");
@@ -69,6 +104,14 @@ function App() {
   };
 
   const handleSelectDashboardSection = (section) => {
+    if (section === "education") {
+      openEducationPage("");
+      return;
+    }
+    if (section === "transportation") {
+      openTransportationPage("");
+      return;
+    }
     setDashboardSection(section);
     setView("dashboard");
     window.scrollTo({ top: 0, behavior: "auto" });
@@ -116,6 +159,24 @@ function App() {
           onNavigateHome={() => handleNavigate("home", "#home")}
           onLoginClick={() => setView("auth")}
           onLogout={handleLogout}
+        />
+      ) : view === "education" ? (
+        <EducationPage
+          key={educationQuery}
+          initialQuery={educationQuery}
+          onNavigateHome={() => handleNavigate("home", "#home")}
+          onOpenDashboard={() => handleSelectDashboardSection("overview")}
+          onOpenHousing={() => handleSelectDashboardSection("housing")}
+          onOpenTransportation={openTransportationPage}
+        />
+      ) : view === "transportation" ? (
+        <TransportationPage
+          key={transportationQuery}
+          initialQuery={transportationQuery}
+          onNavigateHome={() => handleNavigate("home", "#home")}
+          onOpenDashboard={() => handleSelectDashboardSection("overview")}
+          onOpenHousing={() => handleSelectDashboardSection("housing")}
+          onOpenEducation={openEducationPage}
         />
       ) : (
         <Home

@@ -183,7 +183,7 @@ function Home({ onOpenService, onOpenDashboard }) {
             <GraduationCap />
             <div>
               <h4>Built for Returning Families</h4>
-              <p>Start with housing and localities today, with education, transport and planning modules lined up next.</p>
+              <p>Explore housing, schools and transportation across 25 cities today, with banking and planning modules lined up next.</p>
             </div>
           </div>
         </div>

@@ -396,7 +396,7 @@ function Dashboard({
                   ? currentHousingTab.description
                   : currentService
                     ? currentService.description
-                    : "Your central hub for moving back to India. Access live housing research across 25 cities and navigate directly to every NRI Settle Easy service."}
+                    : "Your central hub for moving back to India. Access live housing, education, and transportation data across 25 cities and navigate directly to every NRI Settle Easy service."}
               </p>
             </div>
 
