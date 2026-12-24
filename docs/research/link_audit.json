@@ -1,0 +1,3279 @@
+{
+  "checked_on": "2026-12-24",
+  "method": "Exact URL open via web retrieval plus targeted official-source searches and visual review of two PDFs. A retrieved URL is not proof that all facts are correct. A retrieval failure does not prove a link is broken.",
+  "status_counts": {
+    "not_retrieved": 53,
+    "retrieved": 60,
+    "limited_content": 8,
+    "unexpected_redirect": 1
+  },
+  "housing_reference_rows": [
+    {
+      "excel_row": 2,
+      "source_id": "SRC-001",
+      "source_name": "99acres.com",
+      "category": "Real Estate Portal",
+      "coverage": "Pan-India",
+      "official_url": "https://www.99acres.com/"
+    },
+    {
+      "excel_row": 3,
+      "source_id": "SRC-002",
+      "source_name": "Magicbricks",
+      "category": "Real Estate Portal",
+      "coverage": "Pan-India",
+      "official_url": "https://www.magicbricks.com/"
+    },
+    {
+      "excel_row": 4,
+      "source_id": "SRC-003",
+      "source_name": "Housing.com",
+      "category": "Real Estate Portal",
+      "coverage": "Pan-India",
+      "official_url": "https://housing.com/"
+    },
+    {
+      "excel_row": 5,
+      "source_id": "SRC-004",
+      "source_name": "NoBroker",
+      "category": "Portal & NRI Services",
+      "coverage": "Pan-India",
+      "official_url": "https://www.nobroker.in/nri/property-management/"
+    },
+    {
+      "excel_row": 6,
+      "source_id": "SRC-005",
+      "source_name": "Housewise",
+      "category": "NRI Property Management",
+      "coverage": "Major Cities",
+      "official_url": "https://housewise.in/nri-property-management-services-in-chennai"
+    },
+    {
+      "excel_row": 7,
+      "source_id": "SRC-006",
+      "source_name": "RentoMojo",
+      "category": "Furniture & Appliance Rental",
+      "coverage": "29 Cities",
+      "official_url": "https://www.rentomojo.com/chennai"
+    },
+    {
+      "excel_row": 8,
+      "source_id": "SRC-007",
+      "source_name": "Urban Company",
+      "category": "Home Cleaning & Repairs",
+      "coverage": "Major Cities",
+      "official_url": "https://www.urbancompany.com/chennai-professional-home-cleaning"
+    },
+    {
+      "excel_row": 9,
+      "source_id": "SRC-008",
+      "source_name": "TNRERA",
+      "category": "State RERA Portal",
+      "coverage": "Tamil Nadu",
+      "official_url": "https://www.rera.tn.gov.in"
+    },
+    {
+      "excel_row": 10,
+      "source_id": "SRC-009",
+      "source_name": "K-RERA",
+      "category": "State RERA Portal",
+      "coverage": "Karnataka",
+      "official_url": "https://www.rera.karnataka.gov.in/"
+    },
+    {
+      "excel_row": 11,
+      "source_id": "SRC-010",
+      "source_name": "MahaRERA",
+      "category": "State RERA Portal",
+      "coverage": "Maharashtra",
+      "official_url": "https://www.maharera.mahaonline.gov.in"
+    },
+    {
+      "excel_row": 12,
+      "source_id": "SRC-011",
+      "source_name": "UP-RERA",
+      "category": "State RERA Portal",
+      "coverage": "Uttar Pradesh",
+      "official_url": "https://www.up-rera.in/index"
+    },
+    {
+      "excel_row": 13,
+      "source_id": "SRC-012",
+      "source_name": "GujRERA",
+      "category": "State RERA Portal",
+      "coverage": "Gujarat",
+      "official_url": "https://www.gujrera.gujarat.gov.in/"
+    },
+    {
+      "excel_row": 14,
+      "source_id": "SRC-013",
+      "source_name": "Kerala RERA",
+      "category": "State RERA Portal",
+      "coverage": "Kerala",
+      "official_url": "https://www.rera.kerala.gov.in/"
+    },
+    {
+      "excel_row": 15,
+      "source_id": "SRC-014",
+      "source_name": "AP RERA",
+      "category": "State RERA Portal",
+      "coverage": "Andhra Pradesh",
+      "official_url": "https://www.rera.ap.gov.in/RERA/Views/Home.aspx"
+    },
+    {
+      "excel_row": 16,
+      "source_id": "SRC-015",
+      "source_name": "UKRERA",
+      "category": "State RERA Portal",
+      "coverage": "Uttarakhand",
+      "official_url": "https://www.ukrera.org.in"
+    }
+  ],
+  "links": [
+    {
+      "original_url": "https://sbi.co.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 2,
+          "id": "C001",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 5,
+          "id": "C004",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 8,
+          "id": "C007",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 11,
+          "id": "C010",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 16,
+          "id": "C015",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.hdfcbank.com/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 3,
+          "id": "C002",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 6,
+          "id": "C005",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 9,
+          "id": "C008",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 15,
+          "id": "C014",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 26,
+          "id": "C025",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.icici.bank.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "ICICI Bank - Personal, Business, Corporate and NRI Banking Online (https://www.icici.bank.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 4,
+          "id": "C003",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 7,
+          "id": "C006",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 10,
+          "id": "C009",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 18,
+          "id": "C017",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 19,
+          "id": "C018",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rbi.org.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Home | Official website of Reserve Bank of India (https://www.rbi.org.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 12,
+          "id": "C011",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 13,
+          "id": "C012",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 14,
+          "id": "C013",
+          "field": "official_link"
+        },
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 22,
+          "id": "C021",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.protean-tinpan.com/",
+      "checked_on": "2026-12-24",
+      "status": "limited_content",
+      "page_title": "Protean PAN Services - PAN Card Application & Issuance (https://www.protean-tinpan.com/ ; rewritten summary of https://tinpan.proteantech.in/)",
+      "redirect_url": "https://tinpan.proteantech.in/",
+      "notes": "Page metadata or limited text only; human browser confirmation needed.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 17,
+          "id": "C016",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://ociservices.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "limited_content",
+      "page_title": "Redirect (https://ociservices.gov.in/)",
+      "redirect_url": null,
+      "notes": "Page metadata or limited text only; human browser confirmation needed.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 20,
+          "id": "C019",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.passportindia.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "limited_content",
+      "page_title": "Passport Seva (https://www.passportindia.gov.in/ ; rewritten summary of https://www.passportindia.gov.in/psp)",
+      "redirect_url": "https://www.passportindia.gov.in/psp",
+      "notes": "Page metadata or limited text only; human browser confirmation needed.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 21,
+          "id": "C020",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://registration.telangana.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "::Telangana Registration & Stamps Department:: (https://registration.telangana.gov.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 23,
+          "id": "C022",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.mea.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 24,
+          "id": "C023",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.incometax.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Home | Income Tax Department (https://www.incometax.gov.in/ ; rewritten summary of https://www.incometax.gov.in/iec/foportal/)",
+      "redirect_url": "https://www.incometax.gov.in/iec/foportal/",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+          "sheet": "NRI Customer Register",
+          "row": 25,
+          "id": "C024",
+          "field": "official_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.99acres.com/adyar-chennai-overview-piffid",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 2,
+          "id": "LOC-001",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 2,
+          "id": "RENT-001",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 2,
+          "id": "BUY-001",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.magicbricks.com/whitefield-bangalore-overview",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 3,
+          "id": "LOC-002",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 3,
+          "id": "RENT-002",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 3,
+          "id": "BUY-002",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://housing.com/in/buy/hyderabad/gachibowli",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Flats in Gachibowli, Hyderabad | 312+ Gachibowli, Hyderabad Flats for Sale (https://housing.com/in/buy/hyderabad/gachibowli ; rewritten summary of https://housing.com/in/buy/hyderabad/gachibowli-gid/)",
+      "redirect_url": "https://housing.com/in/buy/hyderabad/gachibowli-gid/",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 4,
+          "id": "LOC-003",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 4,
+          "id": "RENT-003",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 4,
+          "id": "BUY-003",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nobroker.in/flats-for-rent-in-andheri_west_mumbai",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Flats for Rent in Andheri West Mumbai - NoBroker (https://www.nobroker.in/flats-for-rent-in-andheri_west_mumbai)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 5,
+          "id": "LOC-004",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 5,
+          "id": "RENT-004",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 5,
+          "id": "BUY-004",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.99acres.com/baner-pune-overview-piffid",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 6,
+          "id": "LOC-005",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 6,
+          "id": "RENT-005",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 6,
+          "id": "BUY-005",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.magicbricks.com/dwarka-new-delhi-overview",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 7,
+          "id": "LOC-006",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 7,
+          "id": "RENT-006",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 7,
+          "id": "BUY-006",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://housing.com/in/buy/noida/sector_150",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Flats in Sector 150, Noida | 606+ Sector 150, Noida Flats for Sale (https://housing.com/in/buy/noida/sector_150 ; rewritten summary of https://housing.com/in/buy/noida/sector-150-gid/)",
+      "redirect_url": "https://housing.com/in/buy/noida/sector-150-gid/",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 8,
+          "id": "LOC-007",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 8,
+          "id": "RENT-007",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 8,
+          "id": "BUY-007",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nobroker.in/flats-for-rent-in-sohna_road_gurgaon",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Flats for Rent in  Sohna Road, Gurgaon - NoBroker  (https://www.nobroker.in/flats-for-rent-in-sohna_road_gurgaon)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 9,
+          "id": "LOC-008",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 9,
+          "id": "RENT-008",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 9,
+          "id": "BUY-008",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.99acres.com/new-town-kolkata-overview-piffid",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 10,
+          "id": "LOC-009",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 10,
+          "id": "RENT-009",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 10,
+          "id": "BUY-009",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.magicbricks.com/kakkanad-kochi-overview",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 11,
+          "id": "LOC-010",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 11,
+          "id": "RENT-010",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 11,
+          "id": "BUY-010",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://housing.com/in/buy/trivandrum/kazhakkoottam",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 12,
+          "id": "LOC-011",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 12,
+          "id": "RENT-011",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 12,
+          "id": "BUY-011",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nobroker.in/flats-for-rent-in-peelamedu_coimbatore",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 13,
+          "id": "LOC-012",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 13,
+          "id": "RENT-012",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 13,
+          "id": "BUY-012",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.99acres.com/kk-nagar-madurai-overview-piffid",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 14,
+          "id": "LOC-013",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 14,
+          "id": "RENT-013",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 14,
+          "id": "BUY-013",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.magicbricks.com/sg-highway-ahmedabad-overview",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 15,
+          "id": "LOC-014",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 15,
+          "id": "RENT-014",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 15,
+          "id": "BUY-014",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://housing.com/in/buy/surat/vesu",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 16,
+          "id": "LOC-015",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 16,
+          "id": "RENT-015",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 16,
+          "id": "BUY-015",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nobroker.in/flats-for-rent-in-malviya_nagar_jaipur",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 17,
+          "id": "LOC-016",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 17,
+          "id": "RENT-016",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 17,
+          "id": "BUY-016",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.99acres.com/gomti-nagar-lucknow-overview-piffid",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 18,
+          "id": "LOC-017",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 18,
+          "id": "RENT-017",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 18,
+          "id": "BUY-017",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.magicbricks.com/sector-35-chandigarh-overview",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 19,
+          "id": "LOC-018",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 19,
+          "id": "RENT-018",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 19,
+          "id": "BUY-018",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://housing.com/in/buy/visakhapatnam/madhurawada",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 20,
+          "id": "LOC-019",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 20,
+          "id": "RENT-019",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 20,
+          "id": "BUY-019",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.99acres.com/benz-circle-vijayawada-overview-piffid",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 21,
+          "id": "LOC-020",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 21,
+          "id": "RENT-020",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 21,
+          "id": "BUY-020",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.magicbricks.com/patia-bhubaneswar-overview",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 22,
+          "id": "LOC-021",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 22,
+          "id": "RENT-021",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 22,
+          "id": "BUY-021",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://housing.com/in/buy/indore/vijay_nagar",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 23,
+          "id": "LOC-022",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 23,
+          "id": "RENT-022",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 23,
+          "id": "BUY-022",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.99acres.com/dharampeth-nagpur-overview-piffid",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 24,
+          "id": "LOC-023",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 24,
+          "id": "RENT-023",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 24,
+          "id": "BUY-023",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.magicbricks.com/kadri-mangalore-overview",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 25,
+          "id": "LOC-024",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 25,
+          "id": "RENT-024",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 25,
+          "id": "BUY-024",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://housing.com/in/buy/dehradun/rajpur_road",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "City and Locality Info",
+          "row": 26,
+          "id": "LOC-025",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Rental Property Details",
+          "row": 26,
+          "id": "RENT-025",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 26,
+          "id": "BUY-025",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rera.tn.gov.in",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 2,
+          "id": "BUY-001",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 13,
+          "id": "BUY-012",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 14,
+          "id": "BUY-013",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 9,
+          "id": "SRC-008",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rera.karnataka.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 3,
+          "id": "BUY-002",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 25,
+          "id": "BUY-024",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 10,
+          "id": "SRC-009",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://rera.telangana.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Home (https://rera.telangana.gov.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 4,
+          "id": "BUY-003",
+          "field": "rera_portal"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.maharera.mahaonline.gov.in",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 5,
+          "id": "BUY-004",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 6,
+          "id": "BUY-005",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 24,
+          "id": "BUY-023",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 11,
+          "id": "SRC-010",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://rera.delhi.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 7,
+          "id": "BUY-006",
+          "field": "rera_portal"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.up-rera.in/index",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "UP RERA : Uttar Pradesh Real Estate Regulatory Authority (https://www.up-rera.in/index)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 8,
+          "id": "BUY-007",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 18,
+          "id": "BUY-017",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 12,
+          "id": "SRC-011",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.hareraggm.gov.in/en/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "HARERAGGM - Haryana Real Estate Regulatory Authority Gurgaon (https://www.hareraggm.gov.in/en/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 9,
+          "id": "BUY-008",
+          "field": "rera_portal"
+        }
+      ]
+    },
+    {
+      "original_url": "https://rera.wb.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 10,
+          "id": "BUY-009",
+          "field": "rera_portal"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rera.kerala.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 11,
+          "id": "BUY-010",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 12,
+          "id": "BUY-011",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 14,
+          "id": "SRC-013",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.gujrera.gujarat.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 15,
+          "id": "BUY-014",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 16,
+          "id": "BUY-015",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 13,
+          "id": "SRC-012",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rera.rajasthan.gov.in",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 17,
+          "id": "BUY-016",
+          "field": "rera_portal"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rera.punjab.gov.in",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 19,
+          "id": "BUY-018",
+          "field": "rera_portal"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rera.ap.gov.in/RERA/Views/Home.aspx",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 20,
+          "id": "BUY-019",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 21,
+          "id": "BUY-020",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 15,
+          "id": "SRC-014",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rera.odisha.gov.in",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 22,
+          "id": "BUY-021",
+          "field": "rera_portal"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rera.mp.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 23,
+          "id": "BUY-022",
+          "field": "rera_portal"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.ukrera.org.in",
+      "checked_on": "2026-12-24",
+      "status": "unexpected_redirect",
+      "page_title": "inb.link (https://www.ukrera.org.in/ ; rewritten summary of https://inb.link/ukrera.org.in)",
+      "redirect_url": "https://inb.link/ukrera.org.in",
+      "notes": "Redirected to inb.link rather than a government authority.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Property Purchase Details",
+          "row": 26,
+          "id": "BUY-025",
+          "field": "rera_portal"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 16,
+          "id": "SRC-015",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nobroker.in/nri/property-management/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "NRI Property Management In India - NoBroker (https://www.nobroker.in/nri/property-management/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 2,
+          "id": "NRI-001",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Home Setup & Related Services",
+          "row": 5,
+          "id": "SETUP-004",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 5,
+          "id": "SRC-004",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://housewise.in/nri-property-management-services-in-chennai",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "NRI Property Management in Chennai | Housewise (https://housewise.in/nri-property-management-services-in-chennai)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 3,
+          "id": "NRI-002",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 6,
+          "id": "SRC-005",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.squareyards.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Square Yards - Property in India | Leading Real Estate Proptech Company (https://www.squareyards.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 4,
+          "id": "NRI-003",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.propertyangel.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Property Management Bangalore | Property Management Services in Bangalore | PropertyAngel (https://www.propertyangel.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 5,
+          "id": "NRI-004",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nriway.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "www.nriway.com (https://www.nriway.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 6,
+          "id": "NRI-005",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nestaway.com/",
+      "checked_on": "2026-12-24",
+      "status": "limited_content",
+      "page_title": "Flats, House, Rooms for rent at PG prices without broker | Furnished/Unfurnished Apartments for rent | Nestaway (https://www.nestaway.com/)",
+      "redirect_url": null,
+      "notes": "Page metadata or limited text only; human browser confirmation needed.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 7,
+          "id": "NRI-006",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.99acres.com/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 8,
+          "id": "NRI-007",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 2,
+          "id": "SRC-001",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.magicbricks.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Real Estate | Property in India | Buy/Sale/Rent Properties | MagicBricks (https://www.magicbricks.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 9,
+          "id": "NRI-008",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 3,
+          "id": "SRC-002",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://housing.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Search India Real Estate and Properties - Housing.com (https://housing.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 10,
+          "id": "NRI-009",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 4,
+          "id": "SRC-003",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.jll.co.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "JLL India | Commercial real estate and property investment (https://www.jll.co.in/ ; rewritten summary of https://www.jll.com/en-in/)",
+      "redirect_url": "https://www.jll.com/en-in/",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "NRI Housing & Mgmt Services",
+          "row": 11,
+          "id": "NRI-010",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rentomojo.com/chennai",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Rent Furniture & Appliances In Chennai (https://www.rentomojo.com/chennai)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Home Setup & Related Services",
+          "row": 2,
+          "id": "SETUP-001",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 7,
+          "id": "SRC-006",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.furlenco.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Find comfort & style | Buy & rent furniture online| Furlenco (https://www.furlenco.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Home Setup & Related Services",
+          "row": 3,
+          "id": "SETUP-002",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.urbancompany.com/chennai-professional-home-cleaning",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Top Full Home/ By Room Cleaning services in Chennai, India at your home (https://www.urbancompany.com/chennai-professional-home-cleaning)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Home Setup & Related Services",
+          "row": 4,
+          "id": "SETUP-003",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Research Sources & References",
+          "row": 8,
+          "id": "SRC-007",
+          "field": "official_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.airtel.in/broadband/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "www.airtel.in (https://www.airtel.in/broadband/ ; rewritten summary of https://www.airtel.in/new-connection/broadband/)",
+      "redirect_url": "https://www.airtel.in/new-connection/broadband/",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI LIST.xlsx",
+          "sheet": "Home Setup & Related Services",
+          "row": 6,
+          "id": "SETUP-005",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.oakridge.in/gachibowli/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Oakridge International School, Gachibowli | Ages 2-17 (https://www.oakridge.in/gachibowli/ ; rewritten summary of https://www.nordangliaeducation.com/oakridge-gachibowli)",
+      "redirect_url": "https://www.nordangliaeducation.com/oakridge-gachibowli",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 2,
+          "id": "EDU-001",
+          "field": "official_website"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nordangliaeducation.com/oakridge-gachibowli/admissions/tuition-fees",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Tuition Fees | Oakridge International School, Gachibowli (https://www.nordangliaeducation.com/oakridge-gachibowli/admissions/tuition-fees)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 2,
+          "id": "EDU-001",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.chirec.ac.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Top CBSE & International Schools Near You | CHIREC Hyderabad (https://www.chirec.ac.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 3,
+          "id": "EDU-002",
+          "field": "official_website"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.chirec.ac.in/fee-schedule/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "CHIREC Payment Process (https://www.chirec.ac.in/fee-schedule/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 3,
+          "id": "EDU-002",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://hpsbegumpet.org.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "The Hyderabad Public School – Be Vigilant (https://hpsbegumpet.org.in/ ; rewritten summary of https://www.hpsbegumpet.org.in/)",
+      "redirect_url": "https://www.hpsbegumpet.org.in/",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 4,
+          "id": "EDU-003",
+          "field": "official_website"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.hpsbegumpet.org.in/fee/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Fee – The Hyderabad Public School (https://www.hpsbegumpet.org.in/fee/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 4,
+          "id": "EDU-003",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.dpsnacharam.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Best CBSE & Cambridge School in Hyderabad | DPS Nacharam (https://www.dpsnacharam.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 5,
+          "id": "EDU-004",
+          "field": "official_website"
+        }
+      ]
+    },
+    {
+      "original_url": "https://dpsnacharam.in/mandatory-public-disclosure/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Mandatory Public Disclosure | DPS Nacharam (https://dpsnacharam.in/mandatory-public-disclosure/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 5,
+          "id": "EDU-004",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.glendale.edu.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Best School in Hyderabad | International School in Hyderabad |Glendale India (https://www.glendale.edu.in/ ; rewritten summary of https://glendaleschool.org/in/)",
+      "redirect_url": "https://glendaleschool.org/in/",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 6,
+          "id": "EDU-005",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 6,
+          "id": "EDU-005",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.meridianschool.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Meridian Schools Hyderabad | CBSE, IB & International School (https://www.meridianschool.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 7,
+          "id": "EDU-006",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 7,
+          "id": "EDU-006",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.sanctamaria.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Sancta Maria International: Cambridge School in Hyderabad (https://www.sanctamaria.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 8,
+          "id": "EDU-007",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 8,
+          "id": "EDU-007",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.gitanjalischools.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Home | Gitanjali Group Of Schools (https://www.gitanjalischools.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 9,
+          "id": "EDU-008",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 9,
+          "id": "EDU-008",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://jhpublicschool.com/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 10,
+          "id": "EDU-009",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 10,
+          "id": "EDU-009",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://hyderabad.indusschool.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Best International Residential School in Hyderabad | Indus International (https://hyderabad.indusschool.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 11,
+          "id": "EDU-010",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 11,
+          "id": "EDU-010",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.dpsvijayawada.org/",
+      "checked_on": "2026-12-24",
+      "status": "limited_content",
+      "page_title": "Delhi Public School Vijayawada | Excellence in Education Since 2019 (https://www.dpsvijayawada.org/)",
+      "redirect_url": null,
+      "notes": "Page metadata or limited text only; human browser confirmation needed.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 12,
+          "id": "EDU-011",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 12,
+          "id": "EDU-011",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nsmpublicschoolvijayawada.org/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "NSM PUBLIC SCHOOL – VIJAYAWADA (https://www.nsmpublicschoolvijayawada.org/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 13,
+          "id": "EDU-012",
+          "field": "official_website"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nsmpublicschoolvijayawada.org/wp-content/uploads/2026/06/Fee-Structure-2026-27.pdf",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": " (https://www.nsmpublicschoolvijayawada.org/wp-content/uploads/2026/06/Fee-Structure-2026-27.pdf)",
+      "redirect_url": null,
+      "notes": "PDF image visually inspected; the fee figures and academic year were read directly.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 13,
+          "id": "EDU-012",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.kcpsarps.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 14,
+          "id": "EDU-013",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 14,
+          "id": "EDU-013",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.vpsps.edu.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 15,
+          "id": "EDU-014",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 15,
+          "id": "EDU-014",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.stjohnsvijayawada.com/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 16,
+          "id": "EDU-015",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 16,
+          "id": "EDU-015",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.atkinsonschool.edu.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 17,
+          "id": "EDU-016",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 17,
+          "id": "EDU-016",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.nalandavidyaniketan.com/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 18,
+          "id": "EDU-017",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 18,
+          "id": "EDU-017",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://srichaitanyaschool.net/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Sri Chaitanya Schools (https://srichaitanyaschool.net/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 19,
+          "id": "EDU-018",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 19,
+          "id": "EDU-018",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.narayanaschools.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Narayana Schools | One of the Best CBSE Schools in India Since 1985 (https://www.narayanaschools.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 20,
+          "id": "EDU-019",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 20,
+          "id": "EDU-019",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://rbschools.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": ":: Welcome to Ravindra Bharathi Schools | New Concept, Old Values :: (https://rbschools.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 21,
+          "id": "EDU-020",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 21,
+          "id": "EDU-020",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.tisb.org/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Welcome to The International School Bangalore (https://www.tisb.org/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 22,
+          "id": "EDU-021",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 22,
+          "id": "EDU-021",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.npsinr.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "NPS Indiranagar | Home (https://www.npsinr.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 23,
+          "id": "EDU-022",
+          "field": "official_website"
+        }
+      ]
+    },
+    {
+      "original_url": "https://npsinr.com/Fee-Structure-of-the-school.pdf",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": " (https://npsinr.com/Fee-Structure-of-the-school.pdf)",
+      "redirect_url": null,
+      "notes": "PDF image visually inspected; the fee figures and academic year were read directly.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 23,
+          "id": "EDU-022",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.greenwoodhigh.edu.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 24,
+          "id": "EDU-023",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 24,
+          "id": "EDU-023",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.inventureacademy.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "IGCSE International School in Bangalore | Inventure Academy (https://www.inventureacademy.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 25,
+          "id": "EDU-024",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 25,
+          "id": "EDU-024",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.deensacademy.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Deens Academy – Route to Excellence (https://www.deensacademy.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 26,
+          "id": "EDU-025",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 26,
+          "id": "EDU-025",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://bishopcottonboysschool.edu.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Bishop Cotton Boys' School, Bengaluru | Bishop Cotton Boys' School (https://bishopcottonboysschool.edu.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 27,
+          "id": "EDU-026",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 27,
+          "id": "EDU-026",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.aditi.edu.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Mallya Aditi International School (https://www.aditi.edu.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 28,
+          "id": "EDU-027",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 28,
+          "id": "EDU-027",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://east.dpsbangalore.edu.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "DPS BANGALORE EAST. KG - K12 CBSE | CAMBRIDGE | NIOS - DPS EAST (https://east.dpsbangalore.edu.in/ ; rewritten summary of https://dpsbangaloreeast.edu.in/)",
+      "redirect_url": "https://dpsbangaloreeast.edu.in/",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 29,
+          "id": "EDU-028",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 29,
+          "id": "EDU-028",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://bangalore.indusschool.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Indus International School Bengaluru (IISB) (https://bangalore.indusschool.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 30,
+          "id": "EDU-029",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 30,
+          "id": "EDU-029",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.stonehill.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "www.stonehill.in (https://www.stonehill.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 31,
+          "id": "EDU-030",
+          "field": "official_website"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Education Information",
+          "row": 31,
+          "id": "EDU-030",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.ltmetro.com/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 2,
+          "id": "TRN-001",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 2,
+          "id": "TRN-001",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.tgsrtc.telangana.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "TGSRTC (https://www.tgsrtc.telangana.gov.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 3,
+          "id": "TRN-002",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 3,
+          "id": "TRN-002",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 4,
+          "id": "TRN-003",
+          "field": "official_website_booking_link"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.hyderabad.aero/to-from-airport.aspx",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 4,
+          "id": "TRN-003",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 5,
+          "id": "TRN-004",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 5,
+          "id": "TRN-004",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://scr.indianrailways.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 6,
+          "id": "TRN-005",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 6,
+          "id": "TRN-005",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.irctc.co.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 7,
+          "id": "TRN-006",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 7,
+          "id": "TRN-006",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 14,
+          "id": "TRN-013",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 14,
+          "id": "TRN-013",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 27,
+          "id": "TRN-026",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 27,
+          "id": "TRN-026",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.uber.com/in/en/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Earn Money by Driving or Get a Ride Now | Uber India (https://www.uber.com/in/en/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 8,
+          "id": "TRN-007",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 8,
+          "id": "TRN-007",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 29,
+          "id": "TRN-028",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 29,
+          "id": "TRN-028",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.rapido.bike/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Rapido - Bike taxi, Auto & Cab app (https://www.rapido.bike/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 9,
+          "id": "TRN-008",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 9,
+          "id": "TRN-008",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 17,
+          "id": "TRN-016",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 17,
+          "id": "TRN-016",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.savaari.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Reliable & Safe Cabs and Taxi Services at Affordable Prices (https://www.savaari.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 10,
+          "id": "TRN-009",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 10,
+          "id": "TRN-009",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 20,
+          "id": "TRN-019",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 20,
+          "id": "TRN-019",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.zoomcar.com/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Zoomcar Self Drive Car Rentals in India | Book Online (https://www.zoomcar.com/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 11,
+          "id": "TRN-010",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 11,
+          "id": "TRN-010",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 31,
+          "id": "TRN-030",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 31,
+          "id": "TRN-030",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.apsrtconline.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 12,
+          "id": "TRN-011",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 12,
+          "id": "TRN-011",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 15,
+          "id": "TRN-014",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 15,
+          "id": "TRN-014",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.aai.aero/en/airports/vijayawada",
+      "checked_on": "2026-12-24",
+      "status": "limited_content",
+      "page_title": "Airports Authority of India (https://www.aai.aero/en/airports/vijayawada ; rewritten summary of https://aai.aero.in/en/airports/vijayawada)",
+      "redirect_url": "https://aai.aero.in/en/airports/vijayawada",
+      "notes": "Page metadata or limited text only; human browser confirmation needed.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 13,
+          "id": "TRN-012",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 13,
+          "id": "TRN-012",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.olacabs.com/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 16,
+          "id": "TRN-015",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 16,
+          "id": "TRN-015",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.orangetravels.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Orange Tours and Travels | ONLINE BUS TICKET BOOKINGS & TRAVEL SERVICES (https://www.orangetravels.in/ ; rewritten summary of https://orangetravels.in)",
+      "redirect_url": "https://orangetravels.in",
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 18,
+          "id": "TRN-017",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 18,
+          "id": "TRN-017",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.kaveritravels.com/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 19,
+          "id": "TRN-018",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 19,
+          "id": "TRN-018",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.redbus.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Bus Booking Online and Train Tickets at Lowest Price - redBus (https://www.redbus.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 21,
+          "id": "TRN-020",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 21,
+          "id": "TRN-020",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://english.bmrc.co.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Namma Metro (https://english.bmrc.co.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 22,
+          "id": "TRN-021",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 22,
+          "id": "TRN-021",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://mybmtc.karnataka.gov.in/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 23,
+          "id": "TRN-022",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 23,
+          "id": "TRN-022",
+          "field": "source_url"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 24,
+          "id": "TRN-023",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 24,
+          "id": "TRN-023",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://ksrtc.in/",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "page_title": "Karnataka State Road Transport Corporation - KSRTC (https://ksrtc.in/)",
+      "redirect_url": null,
+      "notes": "Page text retrieved; content accuracy and official authority not automatically verified.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 25,
+          "id": "TRN-024",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 25,
+          "id": "TRN-024",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://www.bengaluruairport.com/travellers/transport-parking",
+      "checked_on": "2026-12-24",
+      "status": "limited_content",
+      "page_title": "Bangalore Airport Taxi | Airport Transportation | BLR Airport (https://www.bengaluruairport.com/travellers/transport-parking)",
+      "redirect_url": null,
+      "notes": "Page metadata or limited text only; human browser confirmation needed.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 26,
+          "id": "TRN-025",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 26,
+          "id": "TRN-025",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://nammayatri.in/",
+      "checked_on": "2026-12-24",
+      "status": "limited_content",
+      "page_title": "Namma Yatri | Home (https://nammayatri.in/)",
+      "redirect_url": null,
+      "notes": "Page metadata or limited text only; human browser confirmation needed.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 28,
+          "id": "TRN-027",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 28,
+          "id": "TRN-027",
+          "field": "source_url"
+        }
+      ]
+    },
+    {
+      "original_url": "https://blu-smart.com/",
+      "checked_on": "2026-12-24",
+      "status": "not_retrieved",
+      "page_title": "Internal Error ()",
+      "redirect_url": null,
+      "notes": "Web retrieval unavailable; not proof of a broken link.",
+      "occurrences": [
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 30,
+          "id": "TRN-029",
+          "field": "official_website_booking_link"
+        },
+        {
+          "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+          "sheet": "Transportation Information",
+          "row": 30,
+          "id": "TRN-029",
+          "field": "source_url"
+        }
+      ]
+    }
+  ]
+}

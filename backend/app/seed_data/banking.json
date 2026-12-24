@@ -1,0 +1,838 @@
+[
+  {
+    "id": "C001",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "NRE Account",
+    "city": null,
+    "details": {
+      "service_name": "NRE Account",
+      "description": "Savings account for eligible foreign income in India",
+      "eligibility": "Eligible NRI",
+      "required_documents": "Passport, visa/residence proof, PAN or applicable declaration, overseas address proof, photograph, KYC forms",
+      "application_process": "Apply online or at a bank branch; complete KYC and bank verification",
+      "fees": "Depends on bank and account variant",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://sbi.co.in/",
+      "contact_details": "Contact the chosen bank's official customer support"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 2,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://sbi.co.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "fields": [
+            "official_link"
+          ],
+          "finding": "SBI official product/application documentation found, though its original homepage could not be retrieved.",
+          "source_url": "https://sbi.co.in/documents/21077/44022/SBI_NRI_Account_Opening_Application.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C002",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "NRO Account",
+    "city": null,
+    "details": {
+      "service_name": "NRO Account",
+      "description": "Account for managing income earned in India",
+      "eligibility": "Eligible NRI",
+      "required_documents": "Passport, visa/residence proof, PAN or applicable declaration, address proof, photograph, KYC forms",
+      "application_process": "Submit account application and complete KYC",
+      "fees": "Depends on bank and account variant",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://www.hdfcbank.com/",
+      "contact_details": "Contact the chosen bank's official customer support"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 3,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.hdfcbank.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "fields": [
+            "official_link",
+            "required_documents"
+          ],
+          "finding": "HDFC official NRI KYC document confirms certain identity/status/attestation requirements; service-specific requirements still need review.",
+          "source_url": "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/dad51acf-7094-4471-89d8-baccb6c65cfe",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C003",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "FCNR Deposit",
+    "city": null,
+    "details": {
+      "service_name": "FCNR Deposit",
+      "description": "Fixed deposit maintained in an eligible foreign currency",
+      "eligibility": "Eligible NRI, subject to bank rules",
+      "required_documents": "Passport, visa/residence proof, PAN or applicable declaration, existing account details",
+      "application_process": "Choose currency and tenure; submit deposit request through the bank",
+      "fees": "Depends on bank, currency and tenure",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://www.icici.bank.in/",
+      "contact_details": "Contact the bank's NRI banking team"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 4,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.icici.bank.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "fields": [
+            "official_link",
+            "description"
+          ],
+          "finding": "ICICI official NRI banking material describes NRI account categories; specific variant availability must be confirmed.",
+          "source_url": "https://www.icici.bank.in/nri-banking/blogs/what-is-an-nri-account",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C004",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "NRE Fixed Deposit",
+    "city": null,
+    "details": {
+      "service_name": "NRE Fixed Deposit",
+      "description": "Fixed deposit funded with eligible overseas remittances or NRE funds",
+      "eligibility": "Eligible NRI",
+      "required_documents": "Passport, visa/residence proof, PAN, NRE account details",
+      "application_process": "Log in to the bank or visit a branch and place the deposit",
+      "fees": "Depends on bank, amount and tenure",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://sbi.co.in/",
+      "contact_details": "Contact the bank's deposit/customer support team"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 5,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://sbi.co.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "fields": [
+            "official_link"
+          ],
+          "finding": "SBI official product/application documentation found, though its original homepage could not be retrieved.",
+          "source_url": "https://sbi.co.in/documents/21077/44022/SBI_NRI_Account_Opening_Application.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C005",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "NRO Fixed Deposit",
+    "city": null,
+    "details": {
+      "service_name": "NRO Fixed Deposit",
+      "description": "Fixed deposit funded from eligible Indian income or NRO funds",
+      "eligibility": "Eligible NRI",
+      "required_documents": "Passport, PAN, NRO account details, KYC documents",
+      "application_process": "Submit a fixed-deposit request through the bank",
+      "fees": "Depends on bank, amount and tenure; tax may apply",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://www.hdfcbank.com/",
+      "contact_details": "Contact the bank's deposit/customer support team"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 6,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.hdfcbank.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "fields": [
+            "official_link",
+            "required_documents"
+          ],
+          "finding": "HDFC official NRI KYC document confirms certain identity/status/attestation requirements; service-specific requirements still need review.",
+          "source_url": "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/dad51acf-7094-4471-89d8-baccb6c65cfe",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C006",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "NRI Current Account",
+    "city": null,
+    "details": {
+      "service_name": "NRI Current Account",
+      "description": "Current account for eligible business or transaction needs",
+      "eligibility": "Eligibility and permitted use depend on bank and regulations",
+      "required_documents": "Passport, visa/residence proof, PAN, address proof, business documents if requested",
+      "application_process": "Check bank eligibility; submit application and complete KYC",
+      "fees": "Depends on bank and account variant",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://www.icici.bank.in/",
+      "contact_details": "Contact the bank's NRI/business banking team"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 7,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.icici.bank.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "fields": [
+            "official_link",
+            "description"
+          ],
+          "finding": "ICICI official NRI banking material describes NRI account categories; specific variant availability must be confirmed.",
+          "source_url": "https://www.icici.bank.in/nri-banking/blogs/what-is-an-nri-account",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C007",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "Joint NRE Account",
+    "city": null,
+    "details": {
+      "service_name": "Joint NRE Account",
+      "description": "NRE account operated jointly where permitted",
+      "eligibility": "Eligible NRI account holders; joint-holder rules apply",
+      "required_documents": "KYC, passport and residence documents for each applicant; PAN/declarations as applicable",
+      "application_process": "Submit joint account application and complete KYC for all holders",
+      "fees": "Depends on bank and account variant",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://sbi.co.in/",
+      "contact_details": "Contact the bank's NRI banking team"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 8,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://sbi.co.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "fields": [
+            "official_link"
+          ],
+          "finding": "SBI official product/application documentation found, though its original homepage could not be retrieved.",
+          "source_url": "https://sbi.co.in/documents/21077/44022/SBI_NRI_Account_Opening_Application.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C008",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "Joint NRO Account",
+    "city": null,
+    "details": {
+      "service_name": "Joint NRO Account",
+      "description": "NRO account operated jointly where permitted",
+      "eligibility": "Eligible applicants under bank and RBI rules",
+      "required_documents": "KYC, identity and address documents for each applicant; PAN/declarations as applicable",
+      "application_process": "Submit joint account application and complete KYC for all holders",
+      "fees": "Depends on bank and account variant",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://www.hdfcbank.com/",
+      "contact_details": "Contact the bank's NRI banking team"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 9,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.hdfcbank.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "fields": [
+            "official_link",
+            "required_documents"
+          ],
+          "finding": "HDFC official NRI KYC document confirms certain identity/status/attestation requirements; service-specific requirements still need review.",
+          "source_url": "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/dad51acf-7094-4471-89d8-baccb6c65cfe",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C009",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "NRI Home Loan",
+    "city": null,
+    "details": {
+      "service_name": "NRI Home Loan",
+      "description": "Home loan for eligible NRI/OCI borrowers to buy or construct qualifying property",
+      "eligibility": "Subject to lender, income, property and regulatory eligibility",
+      "required_documents": "Passport, visa/residence proof, income proof, bank statements, credit details, property documents",
+      "application_process": "Apply to lender; submit documents; complete credit, legal and property checks",
+      "fees": "Processing, legal and other charges vary by lender",
+      "processing_time": "Lender-dependent",
+      "official_link": "https://www.icici.bank.in/",
+      "contact_details": "Contact the lender's home-loan department"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 10,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.icici.bank.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C010",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "NRI Debit Card",
+    "city": null,
+    "details": {
+      "service_name": "NRI Debit Card",
+      "description": "Debit card linked to an eligible NRI bank account",
+      "eligibility": "Eligible account holder; card features depend on bank",
+      "required_documents": "Account details, identity/KYC documents and card request",
+      "application_process": "Request through internet banking, mobile banking or branch, as offered",
+      "fees": "Card issuance/annual and transaction charges may apply",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://sbi.co.in/",
+      "contact_details": "Contact the card-issuing bank's customer support"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 11,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://sbi.co.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_link"
+          ],
+          "finding": "SBI official product/application documentation found, though its original homepage could not be retrieved.",
+          "source_url": "https://sbi.co.in/documents/21077/44022/SBI_NRI_Account_Opening_Application.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C011",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "Foreign Remittance",
+    "city": null,
+    "details": {
+      "service_name": "Foreign Remittance",
+      "description": "Transfer funds across borders through an authorised provider",
+      "eligibility": "Eligible sender and transaction under applicable rules",
+      "required_documents": "Sender KYC, beneficiary name and bank details, purpose and source-of-funds information as requested",
+      "application_process": "Submit remittance request through bank/authorised provider; complete checks",
+      "fees": "Exchange-rate margin and transfer charges may apply",
+      "processing_time": "Provider- and destination-dependent",
+      "official_link": "https://www.rbi.org.in/",
+      "contact_details": "Contact the bank or authorised remittance provider"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 12,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.rbi.org.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C012",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "Fund Repatriation",
+    "city": null,
+    "details": {
+      "service_name": "Fund Repatriation",
+      "description": "Transfer eligible funds from India to an overseas account",
+      "eligibility": "Eligible NRI; limits, source and tax compliance rules apply",
+      "required_documents": "PAN, bank statements, source-of-funds proof, tax documents and bank forms as applicable",
+      "application_process": "Approach the bank; submit repatriation request and supporting documents",
+      "fees": "Bank charges and applicable taxes/ professional costs may apply",
+      "processing_time": "Bank- and case-dependent",
+      "official_link": "https://www.rbi.org.in/",
+      "contact_details": "Contact the bank's NRI/remittance desk or tax adviser"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 13,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.rbi.org.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C013",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "NRO to NRE Transfer",
+    "city": null,
+    "details": {
+      "service_name": "NRO to NRE Transfer",
+      "description": "Transfer eligible funds from NRO to NRE account subject to applicable limits and conditions",
+      "eligibility": "Eligible NRI; subject to tax compliance and regulatory limits",
+      "required_documents": "PAN, NRO statement, source-of-funds proof, tax payment/documentation and bank forms",
+      "application_process": "Submit transfer request to the bank with supporting documents",
+      "fees": "Bank charges and applicable taxes may apply",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://www.rbi.org.in/",
+      "contact_details": "Contact the bank's NRI banking/remittance desk"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 14,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.rbi.org.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI non-resident account FAQ provides general framework; exact eligibility, permitted transactions and documentation are subject to conditions. Bank-specific terms not fully verified.",
+          "source_url": "https://www.rbi.org.in/commonperson/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C014",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "Account KYC",
+    "city": null,
+    "details": {
+      "service_name": "Account KYC",
+      "description": "Update or verify customer identity and address details",
+      "eligibility": "Existing NRI account holder",
+      "required_documents": "Current passport, visa/residence proof, overseas address proof, PAN/declaration and bank KYC forms",
+      "application_process": "Submit updated KYC through permitted digital channel or branch",
+      "fees": "Often no separate KYC fee; confirm with bank",
+      "processing_time": "Bank-dependent",
+      "official_link": "https://www.hdfcbank.com/",
+      "contact_details": "Contact the account-holding bank"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 15,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.hdfcbank.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_link",
+            "required_documents"
+          ],
+          "finding": "HDFC official NRI KYC document confirms certain identity/status/attestation requirements; service-specific requirements still need review.",
+          "source_url": "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/dad51acf-7094-4471-89d8-baccb6c65cfe",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C015",
+    "category": "banking",
+    "record_type": "banking_service",
+    "name": "NRI Personal Banking",
+    "city": null,
+    "details": {
+      "service_name": "NRI Personal Banking",
+      "description": "General banking support and services for NRI customers",
+      "eligibility": "Eligible NRI customer",
+      "required_documents": "Passport, visa/residence proof, PAN/declaration, address proof and account details",
+      "application_process": "Contact bank's NRI desk or apply for the relevant service",
+      "fees": "Depends on selected service and bank tariff",
+      "processing_time": "Depends on selected service",
+      "official_link": "https://sbi.co.in/",
+      "contact_details": "Contact the chosen bank's NRI customer support"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 16,
+      "workbook_category": "Banking",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://sbi.co.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_link"
+          ],
+          "finding": "SBI official product/application documentation found, though its original homepage could not be retrieved.",
+          "source_url": "https://sbi.co.in/documents/21077/44022/SBI_NRI_Account_Opening_Application.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  }
+]

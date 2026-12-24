@@ -1,0 +1,1643 @@
+[
+  {
+    "id": "TRN-001",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Hyderabad Metro Rail (L&TMRHL)",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "Hyderabad Metro Rail (L&TMRHL)",
+      "transport_type": "Metro",
+      "city": "Hyderabad",
+      "service_route_details": "Red Line (Miyapur–LB Nagar), Blue Line (Nagole–Raidurg), Green Line (JBS–MGBS).",
+      "booking_process": "Tokens, smart cards at stations, or QR tickets via official mobile app / partner apps.",
+      "official_website_booking_link": "https://ltmetro.com/fare-ticketing/",
+      "contact_details": "Customer Care: 040 2333 2555 | Email: customerservice@ltmetro.com",
+      "fare_details_inr": null,
+      "source_url": "https://www.ltmetro.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 2,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.ltmetro.com/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.ltmetro.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "fare_details_inr"
+          ],
+          "finding": "2025 operator notice gives undiscounted fares of ₹12–75; later discounts or revisions may apply. Do not use this as current fixed fare.",
+          "source_url": "https://ltmetro.com/wp-content/uploads/2025/05/15-05-2025-Press-Release-Hyderabad-Metro-Rail-Fare-Revision-Effective-from-17th-May-2025-Final.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "fare_details_inr",
+          "original_value": "INR 10 (min, 0-2 km) to INR 60 (max, >26 km); 10% discount on Smart Card / QR tickets.",
+          "replacement_value": null,
+          "evidence_url": "https://ltmetro.com/wp-content/uploads/2025/05/15-05-2025-Press-Release-Hyderabad-Metro-Rail-Fare-Revision-Effective-from-17th-May-2025-Final.pdf",
+          "reason": "Workbook ₹10–60 range conflicts with the operator’s May 2025 fare revision; current fare must be checked via calculator."
+        },
+        {
+          "field": "official_website_booking_link",
+          "original_value": "https://www.ltmetro.com/",
+          "replacement_value": "https://ltmetro.com/fare-ticketing/",
+          "evidence_url": "https://ltmetro.com/fare-ticketing/",
+          "reason": "Operator fare calculator is the more relevant link."
+        }
+      ]
+    }
+  },
+  {
+    "id": "TRN-002",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "TGSRTC City & Intercity Buses",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "TGSRTC City & Intercity Buses",
+      "transport_type": "Bus",
+      "city": "Hyderabad",
+      "service_route_details": "City buses, Metro Express, and intercity/state services across Telangana and neighboring states.",
+      "booking_process": "Buy tickets onboard/at bus stands; book intercity tickets online via official website.",
+      "official_website_booking_link": "https://www.tgsrtc.telangana.gov.in/",
+      "contact_details": "Helpline: 040 6944 0000 / 040 2345 0033 | Email: online.support@tgsrtc.telangana.gov.in",
+      "fare_details_inr": "City Ordinary/Metro Express: INR 10 - INR 45; Intercity AC/Sleeper: INR 400 - INR 1,800+.",
+      "source_url": "https://www.tgsrtc.telangana.gov.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 3,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.tgsrtc.telangana.gov.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.tgsrtc.telangana.gov.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-003",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "TGSRTC Pushpak Airport Express",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "TGSRTC Pushpak Airport Express",
+      "transport_type": "Airport Bus",
+      "city": "Hyderabad",
+      "service_route_details": "Direct AC shuttles from RGIA (Shamshabad) to Gachibowli, Hi-Tech City, Secunderabad, JBS, LB Nagar.",
+      "booking_process": "Buy tickets at airport Arrivals counter or book online via TGSRTC portal.",
+      "official_website_booking_link": "https://www.tgsrtc.telangana.gov.in/",
+      "contact_details": "Helpline: 040 6944 0000",
+      "fare_details_inr": "INR 250 - INR 400 depending on boarding/drop zone.",
+      "source_url": "https://www.hyderabad.aero/to-and-from-airport"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 4,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.tgsrtc.telangana.gov.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.hyderabad.aero/to-from-airport.aspx",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "service_route_details"
+          ],
+          "finding": "Airport official transport page lists Pushpak and prepaid cabs; quoted charges not confirmed.",
+          "source_url": "https://www.hyderabad.aero/to-and-from-airport",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "source_url",
+          "original_value": "https://www.hyderabad.aero/to-from-airport.aspx",
+          "replacement_value": "https://www.hyderabad.aero/to-and-from-airport",
+          "evidence_url": "https://www.hyderabad.aero/to-and-from-airport",
+          "reason": "Current airport transport page confirms Pushpak and prepaid taxi options."
+        }
+      ]
+    }
+  },
+  {
+    "id": "TRN-004",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "RGIA Prepaid Airport Taxi",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "RGIA Prepaid Airport Taxi",
+      "transport_type": "Airport Cab",
+      "city": "Hyderabad",
+      "service_route_details": "Official 24/7 prepaid taxis from Rajiv Gandhi International Airport to all Hyderabad localities.",
+      "booking_process": "Book at official prepaid taxi counter at Arrivals level.",
+      "official_website_booking_link": "https://www.hyderabad.aero/to-and-from-airport",
+      "contact_details": "Airport Helpline: +91 40 6654 6370",
+      "fare_details_inr": "Approx. INR 750 - INR 1,400 depending on city distance.",
+      "source_url": "https://www.hyderabad.aero/to-and-from-airport"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 5,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.hyderabad.aero/to-from-airport.aspx",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.hyderabad.aero/to-from-airport.aspx",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "service_route_details"
+          ],
+          "finding": "Airport official transport page lists Pushpak and prepaid cabs; quoted charges not confirmed.",
+          "source_url": "https://www.hyderabad.aero/to-and-from-airport",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "source_url",
+          "original_value": "https://www.hyderabad.aero/to-from-airport.aspx",
+          "replacement_value": "https://www.hyderabad.aero/to-and-from-airport",
+          "evidence_url": "https://www.hyderabad.aero/to-and-from-airport",
+          "reason": "Current airport transport page confirms Pushpak and prepaid taxi options."
+        },
+        {
+          "field": "official_website_booking_link",
+          "original_value": "https://www.hyderabad.aero/to-from-airport.aspx",
+          "replacement_value": "https://www.hyderabad.aero/to-and-from-airport",
+          "evidence_url": "https://www.hyderabad.aero/to-and-from-airport",
+          "reason": "Current airport transport page."
+        }
+      ]
+    }
+  },
+  {
+    "id": "TRN-005",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "MMTS Hyderabad Suburban Rail",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "MMTS Hyderabad Suburban Rail",
+      "transport_type": "Train",
+      "city": "Hyderabad",
+      "service_route_details": "Local commuter rail connecting Lingampally, Secunderabad, Hyderabad Deccan, Falaknuma, and HITEC City.",
+      "booking_process": "Buy unreserved tickets at station counters or via UTS mobile app.",
+      "official_website_booking_link": "https://scr.indianrailways.gov.in/",
+      "contact_details": "Railway Enquiry: 139",
+      "fare_details_inr": "INR 5 - INR 15 for single journey depending on distance.",
+      "source_url": "https://scr.indianrailways.gov.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 6,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://scr.indianrailways.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://scr.indianrailways.gov.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-006",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "IRCTC / South Central Railway (Hyderabad)",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "IRCTC / South Central Railway (Hyderabad)",
+      "transport_type": "Train",
+      "city": "Hyderabad",
+      "service_route_details": "Long-distance & intercity trains from Secunderabad (SC), Hyderabad (HYB), and Kacheguda (KCG).",
+      "booking_process": "Book e-tickets via official IRCTC website or Rail Connect app.",
+      "official_website_booking_link": "https://www.irctc.co.in/",
+      "contact_details": "IRCTC Helpline: 14646 | Enquiry: 139",
+      "fare_details_inr": "HYB-BZA sample: 2S ~INR 140-165; SL ~INR 235; 3AC ~INR 625; Vande Bharat CC ~INR 905.",
+      "source_url": "https://www.irctc.co.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 7,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.irctc.co.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.irctc.co.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website_booking_link"
+          ],
+          "finding": "Railways press release identifies IRCTC booking portal; current train fares and operator details not confirmed.",
+          "source_url": "https://indianrailways.gov.in/public/cms/downloadCmsDoc?filePath=%2Fopt%2Fmount%2FIndianRailways%2FuploadedFile%2F178417960176815JUL2026-2.pdf#page=1",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-007",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Uber / Ola Cabs (Hyderabad)",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "Uber / Ola Cabs (Hyderabad)",
+      "transport_type": "Taxi",
+      "city": "Hyderabad",
+      "service_route_details": "On-demand city sedans, hatchbacks, SUVs, and airport pickup/drop services.",
+      "booking_process": "Book via Uber or Ola mobile apps (UPI, card, or cash).",
+      "official_website_booking_link": "https://www.uber.com/in/en/",
+      "contact_details": "In-app 24/7 customer support",
+      "fare_details_inr": "Base fare ~INR 60 - INR 100 + INR 12 - INR 22/km (dynamic pricing).",
+      "source_url": "https://www.uber.com/in/en/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 8,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.uber.com/in/en/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.uber.com/in/en/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change.",
+        "Combined Uber/Ola row has only one operator source. Verify both separately or split into individual records."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-008",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Rapido Auto & Bike Taxi (Hyderabad)",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "Rapido Auto & Bike Taxi (Hyderabad)",
+      "transport_type": "Taxi / Auto",
+      "city": "Hyderabad",
+      "service_route_details": "Last-mile bike taxis and auto-rickshaws across all Hyderabad neighborhoods and metro stations.",
+      "booking_process": "Book via Rapido mobile app (UPI, wallet, or cash).",
+      "official_website_booking_link": "https://www.rapido.bike/",
+      "contact_details": "In-app customer support",
+      "fare_details_inr": "Bike taxi starts ~INR 20 - INR 30; Auto starts ~INR 30 - INR 40 for first 2 km.",
+      "source_url": "https://www.rapido.bike/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 9,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.rapido.bike/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.rapido.bike/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-009",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Savaari Car Rentals (Hyderabad)",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "Savaari Car Rentals (Hyderabad)",
+      "transport_type": "Taxi",
+      "city": "Hyderabad",
+      "service_route_details": "Chauffeur-driven local full-day rentals, airport transfers, and outstation cabs.",
+      "booking_process": "Online booking via official website or mobile app.",
+      "official_website_booking_link": "https://www.savaari.com/",
+      "contact_details": "Customer Care: 090454 50000",
+      "fare_details_inr": "Local 8 hr/80 km package starts ~INR 1,800 - INR 2,500; outstation ~INR 11 - INR 15/km.",
+      "source_url": "https://www.savaari.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 10,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.savaari.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.savaari.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-010",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Zoomcar Self-Drive (Hyderabad)",
+    "city": "Hyderabad",
+    "details": {
+      "transport_service_name": "Zoomcar Self-Drive (Hyderabad)",
+      "transport_type": "Self-drive car rental",
+      "city": "Hyderabad",
+      "service_route_details": "Self-drive rental cars available near airport, Gachibowli, Banjara Hills, and Secunderabad.",
+      "booking_process": "Book online via Zoomcar app/website with valid driver's license.",
+      "official_website_booking_link": "https://www.zoomcar.com/",
+      "contact_details": "In-app support",
+      "fare_details_inr": "Starts ~INR 1,200 - INR 3,500/day depending on car model and fuel plan.",
+      "source_url": "https://www.zoomcar.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 11,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.zoomcar.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.zoomcar.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": [
+        {
+          "field": "transport_type",
+          "original_value": "Taxi / Self-Drive",
+          "replacement_value": "Self-drive car rental",
+          "evidence_url": "https://www.zoomcar.com/",
+          "reason": "Operator identifies its service as self-drive car rentals, not a taxi."
+        }
+      ]
+    }
+  },
+  {
+    "id": "TRN-011",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "APSRTC City & Intercity Buses",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "APSRTC City & Intercity Buses",
+      "transport_type": "Bus",
+      "city": "Vijayawada",
+      "service_route_details": "City buses from Pandit Nehru Bus Station (PNBS) and intercity buses across AP, TS, TN, KA.",
+      "booking_process": "Buy onboard or reserve intercity seats via official APSRTC Online portal/app.",
+      "official_website_booking_link": "https://www.apsrtconline.in/oprs-web/guest/home.do?h=1&loadIn=defaultBrowser",
+      "contact_details": "Helpline: 0866 257 0005 / 149 | Email: customercare@apsrtconline.in",
+      "fare_details_inr": "City Bus: INR 10 - INR 40; VJA-HYD intercity (Super Luxury / Amaravati AC): INR 450 - INR 950.",
+      "source_url": "https://www.apsrtconline.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 12,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.apsrtconline.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.apsrtconline.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website_booking_link"
+          ],
+          "finding": "Official APSRTC reservation site located; local route fares not verified.",
+          "source_url": "https://www.apsrtconline.in/oprs-web/guest/home.do?h=1&loadIn=defaultBrowser",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website_booking_link",
+          "original_value": "https://www.apsrtconline.in/",
+          "replacement_value": "https://www.apsrtconline.in/oprs-web/guest/home.do?h=1&loadIn=defaultBrowser",
+          "evidence_url": "https://www.apsrtconline.in/oprs-web/guest/home.do?h=1&loadIn=defaultBrowser",
+          "reason": "Official APSRTC booking page found; local services may have different booking arrangements."
+        }
+      ]
+    }
+  },
+  {
+    "id": "TRN-012",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Vijayawada Airport (VGA) Prepaid Taxi",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "Vijayawada Airport (VGA) Prepaid Taxi",
+      "transport_type": "Airport Cab",
+      "city": "Vijayawada",
+      "service_route_details": "Connects Gannavaram Airport (VGA) to Benz Circle, city center, Amaravati, and Guntur.",
+      "booking_process": "Prepaid taxi desk inside Arrivals terminal.",
+      "official_website_booking_link": "https://www.aai.aero/en/airports/vijayawada",
+      "contact_details": "Airport Info Desk: +91 866 284 6777",
+      "fare_details_inr": "To Vijayawada City (~20 km): ~INR 600 - INR 950; to Amaravati/Guntur: ~INR 1,200 - INR 1,800.",
+      "source_url": "https://www.aai.aero/en/airports/vijayawada"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 13,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.aai.aero/en/airports/vijayawada",
+        "status": "limited_content"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.aai.aero/en/airports/vijayawada",
+        "status": "limited_content"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: limited_content; see link audit.",
+        "Original source_url status: limited_content; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-013",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "IRCTC / South Central Railway (Vijayawada Jn)",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "IRCTC / South Central Railway (Vijayawada Jn)",
+      "transport_type": "Train",
+      "city": "Vijayawada",
+      "service_route_details": "Major rail hub (BZA) connecting Hyderabad, Chennai, Visakhapatnam, Bengaluru, and Delhi.",
+      "booking_process": "Book e-tickets via official IRCTC website or Rail Connect app.",
+      "official_website_booking_link": "https://www.irctc.co.in/",
+      "contact_details": "IRCTC Helpline: 14646 | Enquiry: 139",
+      "fare_details_inr": "BZA-HYD: SL ~INR 235; 3AC ~INR 625; BZA-MAS Vande Bharat CC ~INR 1,200+.",
+      "source_url": "https://www.irctc.co.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 14,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.irctc.co.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.irctc.co.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website_booking_link"
+          ],
+          "finding": "Railways press release identifies IRCTC booking portal; current train fares and operator details not confirmed.",
+          "source_url": "https://indianrailways.gov.in/public/cms/downloadCmsDoc?filePath=%2Fopt%2Fmount%2FIndianRailways%2FuploadedFile%2F178417960176815JUL2026-2.pdf#page=1",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-014",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "APSRTC Metro Express / Pallevelugu (Local)",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "APSRTC Metro Express / Pallevelugu (Local)",
+      "transport_type": "Bus",
+      "city": "Vijayawada",
+      "service_route_details": "Frequent commuter routes linking Vijayawada to Guntur, Tenali, Mangalagiri, and Eluru.",
+      "booking_process": "Pay onboard via cash or UPI; monthly student/commuter passes at PNBS.",
+      "official_website_booking_link": "https://www.apsrtconline.in/oprs-web/guest/home.do?h=1&loadIn=defaultBrowser",
+      "contact_details": "Helpline: 0866 257 0005",
+      "fare_details_inr": "Stage-based fares: approx. INR 15 - INR 65 depending on distance.",
+      "source_url": "https://www.apsrtconline.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 15,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.apsrtconline.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.apsrtconline.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website_booking_link"
+          ],
+          "finding": "Official APSRTC reservation site located; local route fares not verified.",
+          "source_url": "https://www.apsrtconline.in/oprs-web/guest/home.do?h=1&loadIn=defaultBrowser",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website_booking_link",
+          "original_value": "https://www.apsrtconline.in/",
+          "replacement_value": "https://www.apsrtconline.in/oprs-web/guest/home.do?h=1&loadIn=defaultBrowser",
+          "evidence_url": "https://www.apsrtconline.in/oprs-web/guest/home.do?h=1&loadIn=defaultBrowser",
+          "reason": "Official APSRTC booking page found; local services may have different booking arrangements."
+        }
+      ]
+    }
+  },
+  {
+    "id": "TRN-015",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Uber / Ola Cabs (Vijayawada)",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "Uber / Ola Cabs (Vijayawada)",
+      "transport_type": "Taxi",
+      "city": "Vijayawada",
+      "service_route_details": "On-demand city cabs and autos across Benz Circle, Patamata, Gunadala, and Gannavaram.",
+      "booking_process": "Book via Uber or Ola mobile apps (UPI, card, or cash).",
+      "official_website_booking_link": "https://www.olacabs.com/",
+      "contact_details": "In-app 24/7 customer support",
+      "fare_details_inr": "Auto base ~INR 30 - INR 40; Cab base ~INR 60 - INR 90 + INR 12 - INR 18/km.",
+      "source_url": "https://www.olacabs.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 16,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.olacabs.com/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.olacabs.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change.",
+        "Combined Uber/Ola row has only one operator source. Verify both separately or split into individual records."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-016",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Rapido Auto & Bike Taxi (Vijayawada)",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "Rapido Auto & Bike Taxi (Vijayawada)",
+      "transport_type": "Taxi / Auto",
+      "city": "Vijayawada",
+      "service_route_details": "Quick point-to-point bike and auto rides near railway station, PNBS, and colleges.",
+      "booking_process": "Book via Rapido mobile app.",
+      "official_website_booking_link": "https://www.rapido.bike/",
+      "contact_details": "In-app customer support",
+      "fare_details_inr": "Bike starts ~INR 15 - INR 25; Auto starts ~INR 30 for first 2 km.",
+      "source_url": "https://www.rapido.bike/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 17,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.rapido.bike/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.rapido.bike/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-017",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Orange Tours & Travels (Vijayawada)",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "Orange Tours & Travels (Vijayawada)",
+      "transport_type": "Bus",
+      "city": "Vijayawada",
+      "service_route_details": "Private AC Volvo/Sleeper intercity buses to Hyderabad, Bengaluru, Chennai, and Visakhapatnam.",
+      "booking_process": "Book online via official website or partner portals like redBus.",
+      "official_website_booking_link": "https://www.orangetravels.in/",
+      "contact_details": "Customer Care: 040 4815 9999",
+      "fare_details_inr": "Approx. INR 500 - INR 1,800 depending on route and sleeper/seater class.",
+      "source_url": "https://www.orangetravels.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 18,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.orangetravels.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.orangetravels.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-018",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Kaveri Travels (Vijayawada)",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "Kaveri Travels (Vijayawada)",
+      "transport_type": "Bus",
+      "city": "Vijayawada",
+      "service_route_details": "Private intercity AC sleeper/semi-sleeper services connecting Vijayawada to major South Indian cities.",
+      "booking_process": "Book online via official website or bus booking apps.",
+      "official_website_booking_link": "https://www.kaveritravels.com/",
+      "contact_details": "Customer Care: 0866 247 3333",
+      "fare_details_inr": "Approx. INR 550 - INR 1,700 depending on route and bus type.",
+      "source_url": "https://www.kaveritravels.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 19,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.kaveritravels.com/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.kaveritravels.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change.",
+        "Multiple similarly named Kaveri operators found. Confirm legal/operator identity before replacing URL."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website_booking_link"
+          ],
+          "finding": "Potential operator pages found; supplied domain not retrieved.",
+          "source_url": "https://www.kaveritourist.com/",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-019",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Savaari Car Rentals (Vijayawada)",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "Savaari Car Rentals (Vijayawada)",
+      "transport_type": "Taxi",
+      "city": "Vijayawada",
+      "service_route_details": "Local full-day chauffeur cabs, airport transfers, and outstation trips to Amaravati/Guntur.",
+      "booking_process": "Book via official website or mobile app.",
+      "official_website_booking_link": "https://www.savaari.com/",
+      "contact_details": "Customer Care: 090454 50000",
+      "fare_details_inr": "Local 8 hr/80 km starts ~INR 1,700 - INR 2,400; outstation ~INR 11 - INR 14/km.",
+      "source_url": "https://www.savaari.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 20,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.savaari.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.savaari.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-020",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "RedBus Intercity Hub (Vijayawada)",
+    "city": "Vijayawada",
+    "details": {
+      "transport_service_name": "RedBus Intercity Hub (Vijayawada)",
+      "transport_type": "Bus",
+      "city": "Vijayawada",
+      "service_route_details": "Aggregator platform for comparing APSRTC and private AC/non-AC buses departing from Vijayawada.",
+      "booking_process": "Book e-tickets via redBus website or mobile app.",
+      "official_website_booking_link": "https://www.redbus.in/",
+      "contact_details": "In-app 24/7 customer support",
+      "fare_details_inr": "Varies by operator and route: ~INR 350 - INR 2,200.",
+      "source_url": "https://www.redbus.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 21,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.redbus.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.redbus.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change.",
+        "redBus is a booking marketplace, not a bus operator; clarify classification."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-021",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Namma Metro (BMRCL)",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "Namma Metro (BMRCL)",
+      "transport_type": "Metro",
+      "city": "Bengaluru",
+      "service_route_details": "Purple Line (Challaghatta–Whitefield/Kadugodi) and Green Line (Nagasandra/Madavara–Silk Institute).",
+      "booking_process": "Station counters, Smart Cards, NCMC cards, or QR tickets via official BMRCL WhatsApp/app.",
+      "official_website_booking_link": "https://english.bmrc.co.in/",
+      "contact_details": "Toll-Free Helpline: 1800 425 12345 | Email: bmrcl@bmrc.co.in",
+      "fare_details_inr": null,
+      "source_url": "https://english.bmrc.co.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 22,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://english.bmrc.co.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://english.bmrc.co.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": [
+        {
+          "field": "fare_details_inr",
+          "original_value": "INR 11 (min, 0-2 km) to INR 95 (max, >25 km); 5% peak & 10% off-peak Smart Card discount.",
+          "replacement_value": null,
+          "evidence_url": "https://english.bmrc.co.in/",
+          "reason": "Official site advertises fare revision information; workbook range and peak discount not confirmed."
+        }
+      ]
+    }
+  },
+  {
+    "id": "TRN-022",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "BMTC City & Vajra AC Buses",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "BMTC City & Vajra AC Buses",
+      "transport_type": "Bus",
+      "city": "Bengaluru",
+      "service_route_details": "Extensive city network including Ordinary, Vajra AC, and feeder buses to Metro stations.",
+      "booking_process": "Buy onboard or purchase daily/monthly passes via BMTC/Tummoc app.",
+      "official_website_booking_link": "https://mybmtc.karnataka.gov.in/",
+      "contact_details": "Helpline: 080 2248 3777 | Email: complaint@mybmtc.com",
+      "fare_details_inr": "City Non-AC: INR 6 - INR 32; Vajra AC: INR 15 - INR 65.",
+      "source_url": "https://mybmtc.karnataka.gov.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 23,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://mybmtc.karnataka.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://mybmtc.karnataka.gov.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-023",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "BMTC Vayu Vajra Airport Shuttle",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "BMTC Vayu Vajra Airport Shuttle",
+      "transport_type": "Airport Bus",
+      "city": "Bengaluru",
+      "service_route_details": "24/7 Volvo AC shuttles connecting Kempegowda Airport (BLR) to Whitefield, Electronic City, Hebbal, Majestic.",
+      "booking_process": "Board directly at KIA airport bays or buy tickets onboard/via Tummoc app.",
+      "official_website_booking_link": "https://mybmtc.karnataka.gov.in/",
+      "contact_details": "Helpline: 080 2248 3777",
+      "fare_details_inr": "Approx. INR 210 - INR 335 depending on route zone.",
+      "source_url": "https://mybmtc.karnataka.gov.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 24,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://mybmtc.karnataka.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://mybmtc.karnataka.gov.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "service_route_details"
+          ],
+          "finding": "BMTC airport service site located; current fare and timetable remain to be verified.",
+          "source_url": "https://kias.mybmtc.com/index.php",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-024",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "KSRTC Intercity Buses (Bengaluru)",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "KSRTC Intercity Buses (Bengaluru)",
+      "transport_type": "Bus",
+      "city": "Bengaluru",
+      "service_route_details": "Intercity buses connecting Bengaluru to Mysuru, Mangaluru, Hyderabad, Vijayawada, Chennai.",
+      "booking_process": "Online reservation via official KSRTC portal/app or at Majestic/Shanthinagar terminals.",
+      "official_website_booking_link": "https://ksrtc.in/",
+      "contact_details": "Call Center: 080 2625 2625 | Email: awatar@ksrtc.org",
+      "fare_details_inr": "BLR-Mysuru: INR 170 - INR 450; BLR-HYD (Airavat / Ambari): INR 1,100 - INR 2,100.",
+      "source_url": "https://ksrtc.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 25,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://ksrtc.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://ksrtc.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-025",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Kempegowda Airport (BLR) Taxis & KSTDC",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "Kempegowda Airport (BLR) Taxis & KSTDC",
+      "transport_type": "Airport Cab",
+      "city": "Bengaluru",
+      "service_route_details": "Official airport taxi services connecting BLR Airport (Devanahalli) to all Bengaluru areas.",
+      "booking_process": "Book at official taxi kiosks outside Arrivals or via operator websites/apps.",
+      "official_website_booking_link": "https://www.bengaluruairport.com/travellers/transport-parking",
+      "contact_details": "Airport Helpline: +91 80 2201 2001",
+      "fare_details_inr": "Official metered/zone airport cabs: approx. INR 1,100 - INR 1,800.",
+      "source_url": "https://www.bengaluruairport.com/travellers/transport-parking"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 26,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.bengaluruairport.com/travellers/transport-parking",
+        "status": "limited_content"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.bengaluruairport.com/travellers/transport-parking",
+        "status": "limited_content"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: limited_content; see link audit.",
+        "Original source_url status: limited_content; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-026",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "IRCTC / South Western Railway (Bengaluru)",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "IRCTC / South Western Railway (Bengaluru)",
+      "transport_type": "Train",
+      "city": "Bengaluru",
+      "service_route_details": "Major stations: KSR Bengaluru (SBC), Yesvantpur (YPR), SMVT Bengaluru (SMVB), Bengaluru Cantt (BNC).",
+      "booking_process": "Book e-tickets via official IRCTC website or Rail Connect app.",
+      "official_website_booking_link": "https://www.irctc.co.in/",
+      "contact_details": "IRCTC Helpline: 14646 | Enquiry: 139",
+      "fare_details_inr": "SBC-MYS: ~INR 70 - INR 500; SBC-HYD Vande Bharat CC: ~INR 1,500+.",
+      "source_url": "https://www.irctc.co.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 27,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.irctc.co.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.irctc.co.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website_booking_link"
+          ],
+          "finding": "Railways press release identifies IRCTC booking portal; current train fares and operator details not confirmed.",
+          "source_url": "https://indianrailways.gov.in/public/cms/downloadCmsDoc?filePath=%2Fopt%2Fmount%2FIndianRailways%2FuploadedFile%2F178417960176815JUL2026-2.pdf#page=1",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-027",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Namma Yatri (Bengaluru)",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "Namma Yatri (Bengaluru)",
+      "transport_type": "Taxi / Auto",
+      "city": "Bengaluru",
+      "service_route_details": "Open-network zero-commission auto-rickshaw and cab hailing across Bengaluru.",
+      "booking_process": "Book via Namma Yatri mobile app (UPI or cash directly to driver).",
+      "official_website_booking_link": "https://nammayatri.in/",
+      "contact_details": "In-app customer support",
+      "fare_details_inr": "Official government-approved auto meter fare: INR 30 for first 2 km + INR 15/km.",
+      "source_url": "https://nammayatri.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 28,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://nammayatri.in/",
+        "status": "limited_content"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://nammayatri.in/",
+        "status": "limited_content"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: limited_content; see link audit.",
+        "Original source_url status: limited_content; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-028",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Uber / Ola Cabs (Bengaluru)",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "Uber / Ola Cabs (Bengaluru)",
+      "transport_type": "Taxi",
+      "city": "Bengaluru",
+      "service_route_details": "On-demand city cabs, airport pickups/drops, and hourly rentals across Bengaluru.",
+      "booking_process": "Book via Uber or Ola mobile apps (UPI, card, or cash).",
+      "official_website_booking_link": "https://www.uber.com/in/en/",
+      "contact_details": "In-app 24/7 customer support",
+      "fare_details_inr": "Base fare ~INR 75 - INR 100 + INR 14 - INR 24/km (dynamic pricing).",
+      "source_url": "https://www.uber.com/in/en/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 29,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.uber.com/in/en/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.uber.com/in/en/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change.",
+        "Combined Uber/Ola row has only one operator source. Verify both separately or split into individual records."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "TRN-029",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "BluSmart Electric Cabs (Bengaluru)",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "BluSmart Electric Cabs (Bengaluru)",
+      "transport_type": "Airport Cab / Taxi",
+      "city": "Bengaluru",
+      "service_route_details": "Zero-emission all-electric airport transfers and scheduled city rides.",
+      "booking_process": "Pre-book via BluSmart mobile app (zero driver cancellation policy).",
+      "official_website_booking_link": null,
+      "contact_details": "In-app customer support",
+      "fare_details_inr": null,
+      "source_url": "https://blu-smart.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 30,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://blu-smart.com/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://blu-smart.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "hold",
+      "publishable": false,
+      "issues": [
+        "Original official_website_booking_link status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change.",
+        "Exclude from public UI and active services until current operation is independently established."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "service_route_details"
+          ],
+          "finding": "Reuters reported suspension and insolvency in 2025. No evidence of resumed service was established during this review.",
+          "source_url": "https://www.reuters.com/world/india/indian-e-cab-provider-blusmart-enters-insolvency-amid-corporate-governance-2025-07-29/",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website_booking_link",
+          "original_value": "https://blu-smart.com/",
+          "replacement_value": null,
+          "evidence_url": "https://www.reuters.com/world/india/indian-e-cab-provider-blusmart-enters-insolvency-amid-corporate-governance-2025-07-29/",
+          "reason": "Service availability unconfirmed after reported suspension and insolvency proceedings."
+        },
+        {
+          "field": "fare_details_inr",
+          "original_value": "Fixed upfront fare (no surge); BLR airport rides typically ~INR 1,100 - INR 1,600.",
+          "replacement_value": null,
+          "evidence_url": "https://www.reuters.com/world/india/indian-e-cab-provider-blusmart-enters-insolvency-amid-corporate-governance-2025-07-29/",
+          "reason": "Do not present current fares or availability while service status unconfirmed."
+        }
+      ]
+    }
+  },
+  {
+    "id": "TRN-030",
+    "category": "transportation",
+    "record_type": "transport_service",
+    "name": "Zoomcar Self-Drive (Bengaluru)",
+    "city": "Bengaluru",
+    "details": {
+      "transport_service_name": "Zoomcar Self-Drive (Bengaluru)",
+      "transport_type": "Self-drive car rental",
+      "city": "Bengaluru",
+      "service_route_details": "Self-drive rental cars available across Indiranagar, Whitefield, Koramangala, and BLR Airport.",
+      "booking_process": "Book online via Zoomcar app/website with valid driver's license.",
+      "official_website_booking_link": "https://www.zoomcar.com/",
+      "contact_details": "In-app support",
+      "fare_details_inr": "Starts ~INR 1,300 - INR 3,800/day depending on vehicle class.",
+      "source_url": "https://www.zoomcar.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Transportation Information",
+      "excel_row": 31,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website_booking_link",
+        "original_url": "https://www.zoomcar.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.zoomcar.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current route, fares, contacts, hours and service availability with operator; prices are indicative and may change."
+      ],
+      "evidence": [],
+      "corrections": [
+        {
+          "field": "transport_type",
+          "original_value": "Taxi / Self-Drive",
+          "replacement_value": "Self-drive car rental",
+          "evidence_url": "https://www.zoomcar.com/",
+          "reason": "Operator identifies its service as self-drive car rentals, not a taxi."
+        }
+      ]
+    }
+  }
+]

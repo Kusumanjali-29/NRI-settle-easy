@@ -1,0 +1,4810 @@
+[
+  {
+    "id": "LOC-001",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Adyar",
+    "city": "Chennai",
+    "details": {
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "locality": "Adyar",
+      "residential_environment": "Established South Chennai residential hub",
+      "property_types_available": "Apartments, Independent Houses",
+      "nearby_hospitals": "Fortis Malar Hospital",
+      "nearby_schools": "Sishya / Bala Vidya Mandir",
+      "supermarkets_and_malls": "Grand Mall / Nilgiris",
+      "public_transport": "Chennai Metro / MTC Bus",
+      "airport_connectivity": "Chennai International Airport (MAA)",
+      "nearby_employment_hubs": "IT Corridor (OMR/Guindy)",
+      "source_url": "https://www.99acres.com/adyar-chennai-overview-piffid"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 2,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/adyar-chennai-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-002",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Whitefield",
+    "city": "Bengaluru",
+    "details": {
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "locality": "Whitefield",
+      "residential_environment": "Major IT hub with gated townships",
+      "property_types_available": "Gated Apartments, Villas",
+      "nearby_hospitals": "Manipal Hospital Whitefield",
+      "nearby_schools": "Deens Academy",
+      "supermarkets_and_malls": "Phoenix Marketcity / Nexus",
+      "public_transport": "Purple Line Metro",
+      "airport_connectivity": "Kempegowda International Airport (BLR)",
+      "nearby_employment_hubs": "ITPL / EPIP Zone",
+      "source_url": "https://www.magicbricks.com/whitefield-bangalore-overview"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 3,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/whitefield-bangalore-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-003",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Gachibowli",
+    "city": "Hyderabad",
+    "details": {
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "locality": "Gachibowli",
+      "residential_environment": "Premier IT & financial district hub",
+      "property_types_available": "High-rise Gated Apartments, Villas",
+      "nearby_hospitals": "AIG Hospitals / Continental",
+      "nearby_schools": "Oakridge International",
+      "supermarkets_and_malls": "Sarath City / Atrium Mall",
+      "public_transport": "TSRTC / Outer Ring Road",
+      "airport_connectivity": "Rajiv Gandhi International Airport (HYD)",
+      "nearby_employment_hubs": "Financial District / HITEC City",
+      "source_url": "https://housing.com/in/buy/hyderabad/gachibowli"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 4,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/hyderabad/gachibowli",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-004",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Andheri West",
+    "city": "Mumbai",
+    "details": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "locality": "Andheri West",
+      "residential_environment": "Vibrant suburban residential & media hub",
+      "property_types_available": "High-rise Apartments, Gated Societies",
+      "nearby_hospitals": "Kokilaben Dhirubhai Ambani",
+      "nearby_schools": "Jamnabai Narsee (nearby)",
+      "supermarkets_and_malls": "Infiniti Mall / Citi Mall",
+      "public_transport": "Mumbai Metro Line 1 / Local Rail",
+      "airport_connectivity": "Chhatrapati Shivaji Maharaj Intl Airport (BOM)",
+      "nearby_employment_hubs": "Andheri / Bandra Kurla Complex",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-andheri_west_mumbai"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 5,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-andheri_west_mumbai",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-005",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Baner",
+    "city": "Pune",
+    "details": {
+      "city": "Pune",
+      "state": "Maharashtra",
+      "locality": "Baner",
+      "residential_environment": "Popular West Pune IT-friendly locality",
+      "property_types_available": "Gated Apartments, Row Houses",
+      "nearby_hospitals": "Jupiter Hospital Baner",
+      "nearby_schools": "Vibgyor High",
+      "supermarkets_and_malls": "Westend Mall (nearby)",
+      "public_transport": "PMPML / Upcoming Metro",
+      "airport_connectivity": "Pune International Airport (PNQ)",
+      "nearby_employment_hubs": "Hinjewadi / Balewadi High Street",
+      "source_url": "https://www.99acres.com/baner-pune-overview-piffid"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 6,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/baner-pune-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-006",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Dwarka",
+    "city": "Delhi",
+    "details": {
+      "city": "Delhi",
+      "state": "Delhi NCR",
+      "locality": "Dwarka",
+      "residential_environment": "Planned sub-city near IGI Airport",
+      "property_types_available": "DDA & CGHS Gated Apartments",
+      "nearby_hospitals": "Manipal Hospital Dwarka",
+      "nearby_schools": "Delhi Public School Dwarka",
+      "supermarkets_and_malls": "Vegas Mall",
+      "public_transport": "Blue & Airport Express Metro",
+      "airport_connectivity": "Indira Gandhi International Airport (DEL)",
+      "nearby_employment_hubs": "Aerocity / Gurugram Border",
+      "source_url": "https://www.magicbricks.com/dwarka-new-delhi-overview"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 7,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/dwarka-new-delhi-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-007",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Sector 150",
+    "city": "Noida",
+    "details": {
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "locality": "Sector 150",
+      "residential_environment": "Low-density green sports-city corridor",
+      "property_types_available": "Luxury High-rise Gated Apartments",
+      "nearby_hospitals": "Yatharth / Jaypee Hospital",
+      "nearby_schools": "RP Public School",
+      "supermarkets_and_malls": "Sector 18 / Local Plaza",
+      "public_transport": "Sector 148 Aqua Line Metro",
+      "airport_connectivity": "Indira Gandhi Intl Airport (DEL) / Jewar",
+      "nearby_employment_hubs": "Noida-Greater Noida Expressway",
+      "source_url": "https://housing.com/in/buy/noida/sector_150"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 8,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/noida/sector_150",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-008",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Sohna Road",
+    "city": "Gurugram",
+    "details": {
+      "city": "Gurugram",
+      "state": "Haryana",
+      "locality": "Sohna Road",
+      "residential_environment": "Established residential & commercial belt",
+      "property_types_available": "Gated Apartments, Villas",
+      "nearby_hospitals": "Medanta – The Medicity",
+      "nearby_schools": "GD Goenka Public School",
+      "supermarkets_and_malls": "Omaxe Celebration Mall",
+      "public_transport": "HUDA City Centre Metro (nearby)",
+      "airport_connectivity": "Indira Gandhi International Airport (DEL)",
+      "nearby_employment_hubs": "Sector 48 / Cyber Hub",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-sohna_road_gurgaon"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 9,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-sohna_road_gurgaon",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-009",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "New Town (Rajarhat)",
+    "city": "Kolkata",
+    "details": {
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "locality": "New Town (Rajarhat)",
+      "residential_environment": "Planned modern IT & residential township",
+      "property_types_available": "High-rise Gated Apartments",
+      "nearby_hospitals": "Tata Medical Center / Ohio",
+      "nearby_schools": "DPS New Town",
+      "supermarkets_and_malls": "Axis Mall / City Centre 2",
+      "public_transport": "Upcoming Metro / Bus",
+      "airport_connectivity": "Netaji Subhas Chandra Bose Intl Airport (CCU)",
+      "nearby_employment_hubs": "Sector V Salt Lake / EcoSpace",
+      "source_url": "https://www.99acres.com/new-town-kolkata-overview-piffid"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 10,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/new-town-kolkata-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-010",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Kakkanad",
+    "city": "Kochi",
+    "details": {
+      "city": "Kochi",
+      "state": "Kerala",
+      "locality": "Kakkanad",
+      "residential_environment": "Major IT & residential suburb",
+      "property_types_available": "Gated Apartments, Villas",
+      "nearby_hospitals": "Sunrise Hospital",
+      "nearby_schools": "Rajagiri Public School",
+      "supermarkets_and_malls": "Infopark Retail / Lulu (nearby)",
+      "public_transport": "Kochi Water Metro / Bus",
+      "airport_connectivity": "Cochin International Airport (COK)",
+      "nearby_employment_hubs": "Infopark / SmartCity",
+      "source_url": "https://www.magicbricks.com/kakkanad-kochi-overview"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 11,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/kakkanad-kochi-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-011",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Kazhakkoottam",
+    "city": "Thiruvananthapuram",
+    "details": {
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "locality": "Kazhakkoottam",
+      "residential_environment": "IT hub adjacent to Technopark",
+      "property_types_available": "Gated Apartments, Villas",
+      "nearby_hospitals": "KIMSHealth (nearby)",
+      "nearby_schools": "Trivandrum International",
+      "supermarkets_and_malls": "Lulu Mall (nearby)",
+      "public_transport": "KSRTC / NH 66",
+      "airport_connectivity": "Trivandrum International Airport (TRV)",
+      "nearby_employment_hubs": "Technopark Phases I-III",
+      "source_url": "https://housing.com/in/buy/trivandrum/kazhakkoottam"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 12,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/trivandrum/kazhakkoottam",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-012",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Peelamedu",
+    "city": "Coimbatore",
+    "details": {
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "locality": "Peelamedu",
+      "residential_environment": "Educational, hospital & IT corridor",
+      "property_types_available": "Gated Apartments, Villas",
+      "nearby_hospitals": "PSG Hospitals / KMCH",
+      "nearby_schools": "PSG Public Schools",
+      "supermarkets_and_malls": "Fun Republic Mall",
+      "public_transport": "Avinashi Road Bus",
+      "airport_connectivity": "Coimbatore International Airport (CJB)",
+      "nearby_employment_hubs": "TIDEL Park Coimbatore",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-peelamedu_coimbatore"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 13,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-peelamedu_coimbatore",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-013",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "KK Nagar",
+    "city": "Madurai",
+    "details": {
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "locality": "KK Nagar",
+      "residential_environment": "Planned upscale residential neighbourhood",
+      "property_types_available": "Apartments, Independent Houses",
+      "nearby_hospitals": "Apollo Speciality Hospital",
+      "nearby_schools": "Mahatma Montessori",
+      "supermarkets_and_malls": "Milan'em Mall",
+      "public_transport": "TNSTC City Bus",
+      "airport_connectivity": "Madurai Airport (IXM)",
+      "nearby_employment_hubs": "Anna Nagar / Mattuthavani",
+      "source_url": "https://www.99acres.com/kk-nagar-madurai-overview-piffid"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 14,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/kk-nagar-madurai-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-014",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "SG Highway",
+    "city": "Ahmedabad",
+    "details": {
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "locality": "SG Highway",
+      "residential_environment": "Premier modern residential & IT spine",
+      "property_types_available": "High-rise Gated Apartments, Villas",
+      "nearby_hospitals": "Zydus Hospital",
+      "nearby_schools": "Udgam School",
+      "supermarkets_and_malls": "Ahmedabad One (nearby)",
+      "public_transport": "BRTS / SG Highway",
+      "airport_connectivity": "Sardar Vallabhbhai Patel Intl Airport (AMD)",
+      "nearby_employment_hubs": "SG Highway Corporate Parks",
+      "source_url": "https://www.magicbricks.com/sg-highway-ahmedabad-overview"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 15,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/sg-highway-ahmedabad-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-015",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Vesu",
+    "city": "Surat",
+    "details": {
+      "city": "Surat",
+      "state": "Gujarat",
+      "locality": "Vesu",
+      "residential_environment": "Upscale modern residential hub near airport",
+      "property_types_available": "Luxury High-rise Apartments",
+      "nearby_hospitals": "Sunshine Global Hospital",
+      "nearby_schools": "SD Jain Modern School",
+      "supermarkets_and_malls": "VR Surat Mall",
+      "public_transport": "BRTS / City Bus",
+      "airport_connectivity": "Surat International Airport (STV)",
+      "nearby_employment_hubs": "Dumas Road / Airport Corridor",
+      "source_url": "https://housing.com/in/buy/surat/vesu"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 16,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/surat/vesu",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-016",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Malviya Nagar",
+    "city": "Jaipur",
+    "details": {
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "locality": "Malviya Nagar",
+      "residential_environment": "Well-connected hub near Jaipur Airport",
+      "property_types_available": "Gated Apartments, Villas",
+      "nearby_hospitals": "Fortis Escorts Hospital",
+      "nearby_schools": "St. Anselm's School",
+      "supermarkets_and_malls": "World Trade Park / GT Central",
+      "public_transport": "JCTSL Bus / Near Airport",
+      "airport_connectivity": "Jaipur International Airport (JAI)",
+      "nearby_employment_hubs": "Sitapura Industrial Area",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-malviya_nagar_jaipur"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 17,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-malviya_nagar_jaipur",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-017",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Gomti Nagar",
+    "city": "Lucknow",
+    "details": {
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "locality": "Gomti Nagar",
+      "residential_environment": "Prime modern residential & IT corridor",
+      "property_types_available": "Gated Apartments, Villas",
+      "nearby_hospitals": "Sahara Hospital / Medanta",
+      "nearby_schools": "City Montessori School",
+      "supermarkets_and_malls": "Phoenix Palassio / Riverside",
+      "public_transport": "Lucknow Metro (nearby) / Bus",
+      "airport_connectivity": "Chaudhary Charan Singh Intl Airport (LKO)",
+      "nearby_employment_hubs": "Vibhuti Khand / IT City",
+      "source_url": "https://www.99acres.com/gomti-nagar-lucknow-overview-piffid"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 18,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/gomti-nagar-lucknow-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-018",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Sector 35",
+    "city": "Chandigarh",
+    "details": {
+      "city": "Chandigarh",
+      "state": "Chandigarh (UT)",
+      "locality": "Sector 35",
+      "residential_environment": "Lively, well-connected residential sector",
+      "property_types_available": "Independent Houses, Builder Floors",
+      "nearby_hospitals": "GMCH Sector 32 (nearby)",
+      "nearby_schools": "St. Anne's Convent",
+      "supermarkets_and_malls": "Sector 35 Market",
+      "public_transport": "CTU Bus",
+      "airport_connectivity": "Shaheed Bhagat Singh Intl Airport (IXC)",
+      "nearby_employment_hubs": "Central Chandigarh",
+      "source_url": "https://www.magicbricks.com/sector-35-chandigarh-overview"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 19,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/sector-35-chandigarh-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-019",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Madhurawada",
+    "city": "Visakhapatnam",
+    "details": {
+      "city": "Visakhapatnam",
+      "state": "Andhra Pradesh",
+      "locality": "Madhurawada",
+      "residential_environment": "Rapidly growing IT & gated suburb",
+      "property_types_available": "Gated Apartments, Villas",
+      "nearby_hospitals": "Gayatri Vidya Parishad",
+      "nearby_schools": "Oakridge / DPS (nearby)",
+      "supermarkets_and_malls": "Local Plazas",
+      "public_transport": "APSRTC / NH 16",
+      "airport_connectivity": "Visakhapatnam International Airport (VTZ)",
+      "nearby_employment_hubs": "Rushikonda IT SEZ",
+      "source_url": "https://housing.com/in/buy/visakhapatnam/madhurawada"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 20,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/visakhapatnam/madhurawada",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-020",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Benz Circle",
+    "city": "Vijayawada",
+    "details": {
+      "city": "Vijayawada",
+      "state": "Andhra Pradesh",
+      "locality": "Benz Circle",
+      "residential_environment": "Prime central commercial-residential hub",
+      "property_types_available": "Apartments, Independent Houses",
+      "nearby_hospitals": "Andhra Hospitals",
+      "nearby_schools": "KCP Siddhartha School",
+      "supermarkets_and_malls": "Trendset Mall",
+      "public_transport": "APSRTC City Bus",
+      "airport_connectivity": "Vijayawada International Airport (VGA)",
+      "nearby_employment_hubs": "MG Road / CBD",
+      "source_url": "https://www.99acres.com/benz-circle-vijayawada-overview-piffid"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 21,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/benz-circle-vijayawada-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-021",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Patia",
+    "city": "Bhubaneswar",
+    "details": {
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "locality": "Patia",
+      "residential_environment": "Major IT, education & residential hub",
+      "property_types_available": "Gated High-rise Apartments",
+      "nearby_hospitals": "KIMS Hospital",
+      "nearby_schools": "SAI International / KIIT",
+      "supermarkets_and_malls": "Esplanade One (nearby)",
+      "public_transport": "Mo Bus",
+      "airport_connectivity": "Biju Patnaik International Airport (BBI)",
+      "nearby_employment_hubs": "Infocity IT Park",
+      "source_url": "https://www.magicbricks.com/patia-bhubaneswar-overview"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 22,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/patia-bhubaneswar-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-022",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Vijay Nagar",
+    "city": "Indore",
+    "details": {
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "locality": "Vijay Nagar",
+      "residential_environment": "Premier modern commercial & residential hub",
+      "property_types_available": "Gated Apartments, Villas",
+      "nearby_hospitals": "Bombay Hospital / Medanta",
+      "nearby_schools": "DPS Indore (nearby)",
+      "supermarkets_and_malls": "C21 / Malhar Mega Mall",
+      "public_transport": "iBus BRTS",
+      "airport_connectivity": "Devi Ahilyabai Holkar Airport (IDR)",
+      "nearby_employment_hubs": "Vijay Nagar IT/Corp Hub",
+      "source_url": "https://housing.com/in/buy/indore/vijay_nagar"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 23,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/indore/vijay_nagar",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-023",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Dharampeth",
+    "city": "Nagpur",
+    "details": {
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "locality": "Dharampeth",
+      "residential_environment": "Prime central upscale residential locality",
+      "property_types_available": "Apartments, Independent Houses",
+      "nearby_hospitals": "Wockhardt Hospital",
+      "nearby_schools": "Centre Point School",
+      "supermarkets_and_malls": "Dharampeth High-street",
+      "public_transport": "Nagpur Metro (nearby)",
+      "airport_connectivity": "Dr. Babasaheb Ambedkar Intl Airport (NAG)",
+      "nearby_employment_hubs": "CBD / Sitabuldi",
+      "source_url": "https://www.99acres.com/dharampeth-nagpur-overview-piffid"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 24,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/dharampeth-nagpur-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-024",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Kadri",
+    "city": "Mangaluru",
+    "details": {
+      "city": "Mangaluru",
+      "state": "Karnataka",
+      "locality": "Kadri",
+      "residential_environment": "Prime central green residential area",
+      "property_types_available": "Apartments, Independent Houses",
+      "nearby_hospitals": "KMC Hospital (nearby)",
+      "nearby_schools": "St. Aloysius",
+      "supermarkets_and_malls": "City Centre Mall (nearby)",
+      "public_transport": "City Bus",
+      "airport_connectivity": "Mangaluru International Airport (IXE)",
+      "nearby_employment_hubs": "CBD / Hampankatta",
+      "source_url": "https://www.magicbricks.com/kadri-mangalore-overview"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 25,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/kadri-mangalore-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "LOC-025",
+    "category": "housing",
+    "record_type": "locality",
+    "name": "Rajpur Road",
+    "city": "Dehradun",
+    "details": {
+      "city": "Dehradun",
+      "state": "Uttarakhand",
+      "locality": "Rajpur Road",
+      "residential_environment": "Prime upscale foothill residential strip",
+      "property_types_available": "Luxury Apartments, Villas",
+      "nearby_hospitals": "Max Super Speciality",
+      "nearby_schools": "St. Joseph's / Welham",
+      "supermarkets_and_malls": "Pacific Mall Dehradun",
+      "public_transport": "City Bus / Vikram",
+      "airport_connectivity": "Jolly Grant Airport (DED)",
+      "nearby_employment_hubs": "Rajpur Rd / Clock Tower",
+      "source_url": "https://housing.com/in/buy/dehradun/rajpur_road"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "City and Locality Info",
+      "excel_row": 26,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/dehradun/rajpur_road",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Verify neighbourhood amenities, school/hospital names and actual travel connectivity independently; market portal is not official local-government evidence."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-001",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — Adyar",
+    "city": "Chennai",
+    "details": {
+      "city": "Chennai",
+      "locality": "Adyar",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1050 - 1250 sq.ft.",
+      "monthly_rent_inr": 28000,
+      "deposit_inr": 112000,
+      "maintenance_inr": 3500,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.99acres.com/adyar-chennai-overview-piffid",
+      "locality_id": "LOC-001",
+      "state": "Tamil Nadu"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 2,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/adyar-chennai-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-002",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Gated Apartment — Whitefield",
+    "city": "Bengaluru",
+    "details": {
+      "city": "Bengaluru",
+      "locality": "Whitefield",
+      "property_type": "Gated Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Furnished",
+      "area": "1550 - 1850 sq.ft.",
+      "monthly_rent_inr": 54000,
+      "deposit_inr": 216000,
+      "maintenance_inr": 6000,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.magicbricks.com/whitefield-bangalore-overview",
+      "locality_id": "LOC-002",
+      "state": "Karnataka"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 3,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/whitefield-bangalore-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-003",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Villa / Gated Community — Gachibowli",
+    "city": "Hyderabad",
+    "details": {
+      "city": "Hyderabad",
+      "locality": "Gachibowli",
+      "property_type": "Villa / Gated Community",
+      "bhk": "3BHK",
+      "furnishing": "Furnished",
+      "area": "2100 - 2400 sq.ft.",
+      "monthly_rent_inr": 62000,
+      "deposit_inr": 186000,
+      "maintenance_inr": 6500,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://housing.com/in/buy/hyderabad/gachibowli",
+      "locality_id": "LOC-003",
+      "state": "Telangana"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 4,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/hyderabad/gachibowli",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a purchase search, not a rental listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-004",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — Andheri West",
+    "city": "Mumbai",
+    "details": {
+      "city": "Mumbai",
+      "locality": "Andheri West",
+      "property_type": "Apartment",
+      "bhk": "1BHK",
+      "furnishing": "Furnished",
+      "area": "500 - 650 sq.ft.",
+      "monthly_rent_inr": 36000,
+      "deposit_inr": 108000,
+      "maintenance_inr": 3500,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-andheri_west_mumbai",
+      "locality_id": "LOC-004",
+      "state": "Maharashtra"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 5,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-andheri_west_mumbai",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-005",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — Baner",
+    "city": "Pune",
+    "details": {
+      "city": "Pune",
+      "locality": "Baner",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "980 - 1150 sq.ft.",
+      "monthly_rent_inr": 24000,
+      "deposit_inr": 72000,
+      "maintenance_inr": 3200,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.99acres.com/baner-pune-overview-piffid",
+      "locality_id": "LOC-005",
+      "state": "Maharashtra"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 6,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/baner-pune-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-006",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "CGHS Society Apartment — Dwarka",
+    "city": "Delhi",
+    "details": {
+      "city": "Delhi",
+      "locality": "Dwarka",
+      "property_type": "CGHS Society Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Unfurnished",
+      "area": "1500 - 1750 sq.ft.",
+      "monthly_rent_inr": 34000,
+      "deposit_inr": 68000,
+      "maintenance_inr": 4000,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.magicbricks.com/dwarka-new-delhi-overview",
+      "locality_id": "LOC-006",
+      "state": "Delhi NCR"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 7,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/dwarka-new-delhi-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-007",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "High-rise Apartment — Sector 150",
+    "city": "Noida",
+    "details": {
+      "city": "Noida",
+      "locality": "Sector 150",
+      "property_type": "High-rise Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1600 - 1900 sq.ft.",
+      "monthly_rent_inr": 36000,
+      "deposit_inr": 72000,
+      "maintenance_inr": 4800,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://housing.com/in/buy/noida/sector_150",
+      "locality_id": "LOC-007",
+      "state": "Uttar Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 8,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/noida/sector_150",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a purchase search, not a rental listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-008",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Gated Apartment — Sohna Road",
+    "city": "Gurugram",
+    "details": {
+      "city": "Gurugram",
+      "locality": "Sohna Road",
+      "property_type": "Gated Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Furnished",
+      "area": "1150 - 1350 sq.ft.",
+      "monthly_rent_inr": 32000,
+      "deposit_inr": 64000,
+      "maintenance_inr": 4200,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-sohna_road_gurgaon",
+      "locality_id": "LOC-008",
+      "state": "Haryana"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 9,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-sohna_road_gurgaon",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-009",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — New Town (Rajarhat)",
+    "city": "Kolkata",
+    "details": {
+      "city": "Kolkata",
+      "locality": "New Town (Rajarhat)",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Unfurnished",
+      "area": "950 - 1100 sq.ft.",
+      "monthly_rent_inr": 15000,
+      "deposit_inr": 30000,
+      "maintenance_inr": 2200,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.99acres.com/new-town-kolkata-overview-piffid",
+      "locality_id": "LOC-009",
+      "state": "West Bengal"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 10,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/new-town-kolkata-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-010",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Villa — Kakkanad",
+    "city": "Kochi",
+    "details": {
+      "city": "Kochi",
+      "locality": "Kakkanad",
+      "property_type": "Villa",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1750 - 2050 sq.ft.",
+      "monthly_rent_inr": 32000,
+      "deposit_inr": 96000,
+      "maintenance_inr": 3500,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.magicbricks.com/kakkanad-kochi-overview",
+      "locality_id": "LOC-010",
+      "state": "Kerala"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 11,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/kakkanad-kochi-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-011",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — Kazhakkoottam",
+    "city": "Thiruvananthapuram",
+    "details": {
+      "city": "Thiruvananthapuram",
+      "locality": "Kazhakkoottam",
+      "property_type": "Apartment",
+      "bhk": "1BHK",
+      "furnishing": "Furnished",
+      "area": "600 - 750 sq.ft.",
+      "monthly_rent_inr": 11000,
+      "deposit_inr": 33000,
+      "maintenance_inr": 1800,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://housing.com/in/buy/trivandrum/kazhakkoottam",
+      "locality_id": "LOC-011",
+      "state": "Kerala"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 12,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/trivandrum/kazhakkoottam",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a purchase search, not a rental listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-012",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Independent House — Peelamedu",
+    "city": "Coimbatore",
+    "details": {
+      "city": "Coimbatore",
+      "locality": "Peelamedu",
+      "property_type": "Independent House",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1600 - 1850 sq.ft.",
+      "monthly_rent_inr": 26000,
+      "deposit_inr": 104000,
+      "maintenance_inr": 2000,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-peelamedu_coimbatore",
+      "locality_id": "LOC-012",
+      "state": "Tamil Nadu"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 13,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-peelamedu_coimbatore",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-013",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Independent House — KK Nagar",
+    "city": "Madurai",
+    "details": {
+      "city": "Madurai",
+      "locality": "KK Nagar",
+      "property_type": "Independent House",
+      "bhk": "2BHK",
+      "furnishing": "Unfurnished",
+      "area": "1100 - 1300 sq.ft.",
+      "monthly_rent_inr": 12000,
+      "deposit_inr": 48000,
+      "maintenance_inr": 1000,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.99acres.com/kk-nagar-madurai-overview-piffid",
+      "locality_id": "LOC-013",
+      "state": "Tamil Nadu"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 14,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/kk-nagar-madurai-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-014",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "High-rise Apartment — SG Highway",
+    "city": "Ahmedabad",
+    "details": {
+      "city": "Ahmedabad",
+      "locality": "SG Highway",
+      "property_type": "High-rise Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Furnished",
+      "area": "1550 - 1800 sq.ft.",
+      "monthly_rent_inr": 35000,
+      "deposit_inr": 70000,
+      "maintenance_inr": 3800,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.magicbricks.com/sg-highway-ahmedabad-overview",
+      "locality_id": "LOC-014",
+      "state": "Gujarat"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 15,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/sg-highway-ahmedabad-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-015",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — Vesu",
+    "city": "Surat",
+    "details": {
+      "city": "Surat",
+      "locality": "Vesu",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1100 - 1250 sq.ft.",
+      "monthly_rent_inr": 16000,
+      "deposit_inr": 32000,
+      "maintenance_inr": 2500,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://housing.com/in/buy/surat/vesu",
+      "locality_id": "LOC-015",
+      "state": "Gujarat"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 16,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/surat/vesu",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a purchase search, not a rental listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-016",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — Malviya Nagar",
+    "city": "Jaipur",
+    "details": {
+      "city": "Jaipur",
+      "locality": "Malviya Nagar",
+      "property_type": "Apartment",
+      "bhk": "1BHK",
+      "furnishing": "Furnished",
+      "area": "550 - 700 sq.ft.",
+      "monthly_rent_inr": 11500,
+      "deposit_inr": 23000,
+      "maintenance_inr": 1500,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-malviya_nagar_jaipur",
+      "locality_id": "LOC-016",
+      "state": "Rajasthan"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 17,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-malviya_nagar_jaipur",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-017",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Villa — Gomti Nagar",
+    "city": "Lucknow",
+    "details": {
+      "city": "Lucknow",
+      "locality": "Gomti Nagar",
+      "property_type": "Villa",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1800 - 2100 sq.ft.",
+      "monthly_rent_inr": 30000,
+      "deposit_inr": 60000,
+      "maintenance_inr": 3200,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.99acres.com/gomti-nagar-lucknow-overview-piffid",
+      "locality_id": "LOC-017",
+      "state": "Uttar Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 18,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/gomti-nagar-lucknow-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-018",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Builder Floor / House — Sector 35",
+    "city": "Chandigarh",
+    "details": {
+      "city": "Chandigarh",
+      "locality": "Sector 35",
+      "property_type": "Builder Floor / House",
+      "bhk": "2BHK",
+      "furnishing": "Furnished",
+      "area": "1100 - 1300 sq.ft.",
+      "monthly_rent_inr": 26000,
+      "deposit_inr": 52000,
+      "maintenance_inr": 2000,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.magicbricks.com/sector-35-chandigarh-overview",
+      "locality_id": "LOC-018",
+      "state": "Chandigarh (UT)"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 19,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/sector-35-chandigarh-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-019",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Gated Apartment — Madhurawada",
+    "city": "Visakhapatnam",
+    "details": {
+      "city": "Visakhapatnam",
+      "locality": "Madhurawada",
+      "property_type": "Gated Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Unfurnished",
+      "area": "1050 - 1200 sq.ft.",
+      "monthly_rent_inr": 11000,
+      "deposit_inr": 22000,
+      "maintenance_inr": 2000,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://housing.com/in/buy/visakhapatnam/madhurawada",
+      "locality_id": "LOC-019",
+      "state": "Andhra Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 20,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/visakhapatnam/madhurawada",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a purchase search, not a rental listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-020",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — Benz Circle",
+    "city": "Vijayawada",
+    "details": {
+      "city": "Vijayawada",
+      "locality": "Benz Circle",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1100 - 1250 sq.ft.",
+      "monthly_rent_inr": 14000,
+      "deposit_inr": 28000,
+      "maintenance_inr": 2200,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.99acres.com/benz-circle-vijayawada-overview-piffid",
+      "locality_id": "LOC-020",
+      "state": "Andhra Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 21,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/benz-circle-vijayawada-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-021",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Gated Apartment — Patia",
+    "city": "Bhubaneswar",
+    "details": {
+      "city": "Bhubaneswar",
+      "locality": "Patia",
+      "property_type": "Gated Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1450 - 1650 sq.ft.",
+      "monthly_rent_inr": 24000,
+      "deposit_inr": 48000,
+      "maintenance_inr": 3000,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.magicbricks.com/patia-bhubaneswar-overview",
+      "locality_id": "LOC-021",
+      "state": "Odisha"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 22,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/patia-bhubaneswar-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-022",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — Vijay Nagar",
+    "city": "Indore",
+    "details": {
+      "city": "Indore",
+      "locality": "Vijay Nagar",
+      "property_type": "Apartment",
+      "bhk": "1BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "580 - 700 sq.ft.",
+      "monthly_rent_inr": 9500,
+      "deposit_inr": 19000,
+      "maintenance_inr": 1500,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://housing.com/in/buy/indore/vijay_nagar",
+      "locality_id": "LOC-022",
+      "state": "Madhya Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 23,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/indore/vijay_nagar",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a purchase search, not a rental listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-023",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Independent House — Dharampeth",
+    "city": "Nagpur",
+    "details": {
+      "city": "Nagpur",
+      "locality": "Dharampeth",
+      "property_type": "Independent House",
+      "bhk": "3BHK",
+      "furnishing": "Unfurnished",
+      "area": "1600 - 1850 sq.ft.",
+      "monthly_rent_inr": 28000,
+      "deposit_inr": 56000,
+      "maintenance_inr": 1500,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.99acres.com/dharampeth-nagpur-overview-piffid",
+      "locality_id": "LOC-023",
+      "state": "Maharashtra"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 24,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/dharampeth-nagpur-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-024",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Apartment — Kadri",
+    "city": "Mangaluru",
+    "details": {
+      "city": "Mangaluru",
+      "locality": "Kadri",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1050 - 1200 sq.ft.",
+      "monthly_rent_inr": 14000,
+      "deposit_inr": 56000,
+      "maintenance_inr": 2200,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://www.magicbricks.com/kadri-mangalore-overview",
+      "locality_id": "LOC-024",
+      "state": "Karnataka"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 25,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/kadri-mangalore-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "RENT-025",
+    "category": "housing",
+    "record_type": "rental_estimate",
+    "name": "Villa / Gated Apartment — Rajpur Road",
+    "city": "Dehradun",
+    "details": {
+      "city": "Dehradun",
+      "locality": "Rajpur Road",
+      "property_type": "Villa / Gated Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Furnished",
+      "area": "1800 - 2100 sq.ft.",
+      "monthly_rent_inr": 38000,
+      "deposit_inr": 76000,
+      "maintenance_inr": 4200,
+      "parking": "1 Covered Parking",
+      "nri_online_enquiry": "Available on Portal",
+      "source_url": "https://housing.com/in/buy/dehradun/rajpur_road",
+      "locality_id": "LOC-025",
+      "state": "Uttarakhand"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Rental Property Details",
+      "excel_row": 26,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/dehradun/rajpur_road",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a purchase search, not a rental listing."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "BUY-001",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — Adyar",
+    "city": "Chennai",
+    "details": {
+      "city": "Chennai",
+      "locality": "Adyar",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1050 - 1250 sq.ft.",
+      "price_per_sqft_inr": 14500,
+      "est_purchase_price_inr": 16675000,
+      "maintenance_inr": 3500,
+      "rera_portal": "https://rera.tn.gov.in/",
+      "source_url": "https://www.99acres.com/adyar-chennai-overview-piffid",
+      "locality_id": "LOC-001",
+      "state": "Tamil Nadu"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 2,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.tn.gov.in",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/adyar-chennai-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.tn.gov.in",
+          "replacement_value": "https://rera.tn.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-002",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Gated Apartment — Whitefield",
+    "city": "Bengaluru",
+    "details": {
+      "city": "Bengaluru",
+      "locality": "Whitefield",
+      "property_type": "Gated Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Furnished",
+      "area": "1550 - 1850 sq.ft.",
+      "price_per_sqft_inr": 10800,
+      "est_purchase_price_inr": 17820000,
+      "maintenance_inr": 6000,
+      "rera_portal": "https://rera.karnataka.gov.in/",
+      "source_url": "https://www.magicbricks.com/whitefield-bangalore-overview",
+      "locality_id": "LOC-002",
+      "state": "Karnataka"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 3,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.karnataka.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/whitefield-bangalore-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.karnataka.gov.in/",
+          "replacement_value": "https://rera.karnataka.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-003",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Villa / Gated Community — Gachibowli",
+    "city": "Hyderabad",
+    "details": {
+      "city": "Hyderabad",
+      "locality": "Gachibowli",
+      "property_type": "Villa / Gated Community",
+      "bhk": "3BHK",
+      "furnishing": "Furnished",
+      "area": "2100 - 2400 sq.ft.",
+      "price_per_sqft_inr": 10200,
+      "est_purchase_price_inr": 22440000,
+      "maintenance_inr": 6500,
+      "rera_portal": "https://rera.telangana.gov.in/",
+      "source_url": "https://housing.com/in/buy/hyderabad/gachibowli",
+      "locality_id": "LOC-003",
+      "state": "Telangana"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 4,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://rera.telangana.gov.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/hyderabad/gachibowli",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "BUY-004",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — Andheri West",
+    "city": "Mumbai",
+    "details": {
+      "city": "Mumbai",
+      "locality": "Andheri West",
+      "property_type": "Apartment",
+      "bhk": "1BHK",
+      "furnishing": "Furnished",
+      "area": "500 - 650 sq.ft.",
+      "price_per_sqft_inr": 32000,
+      "est_purchase_price_inr": 17600000,
+      "maintenance_inr": 3500,
+      "rera_portal": "https://maharera.maharashtra.gov.in/",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-andheri_west_mumbai",
+      "locality_id": "LOC-004",
+      "state": "Maharashtra"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 5,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.maharera.mahaonline.gov.in",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-andheri_west_mumbai",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a rental search, not a sale listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.maharera.mahaonline.gov.in",
+          "replacement_value": "https://maharera.maharashtra.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-005",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — Baner",
+    "city": "Pune",
+    "details": {
+      "city": "Pune",
+      "locality": "Baner",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "980 - 1150 sq.ft.",
+      "price_per_sqft_inr": 9800,
+      "est_purchase_price_inr": 10290000,
+      "maintenance_inr": 3200,
+      "rera_portal": "https://maharera.maharashtra.gov.in/",
+      "source_url": "https://www.99acres.com/baner-pune-overview-piffid",
+      "locality_id": "LOC-005",
+      "state": "Maharashtra"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 6,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.maharera.mahaonline.gov.in",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/baner-pune-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.maharera.mahaonline.gov.in",
+          "replacement_value": "https://maharera.maharashtra.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-006",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "CGHS Society Apartment — Dwarka",
+    "city": "Delhi",
+    "details": {
+      "city": "Delhi",
+      "locality": "Dwarka",
+      "property_type": "CGHS Society Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Unfurnished",
+      "area": "1500 - 1750 sq.ft.",
+      "price_per_sqft_inr": 12500,
+      "est_purchase_price_inr": 20000000,
+      "maintenance_inr": 4000,
+      "rera_portal": "https://www.rera.delhi.gov.in/",
+      "source_url": "https://www.magicbricks.com/dwarka-new-delhi-overview",
+      "locality_id": "LOC-006",
+      "state": "Delhi NCR"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 7,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://rera.delhi.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/dwarka-new-delhi-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://rera.delhi.gov.in/",
+          "replacement_value": "https://www.rera.delhi.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-007",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "High-rise Apartment — Sector 150",
+    "city": "Noida",
+    "details": {
+      "city": "Noida",
+      "locality": "Sector 150",
+      "property_type": "High-rise Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1600 - 1900 sq.ft.",
+      "price_per_sqft_inr": 9500,
+      "est_purchase_price_inr": 16150000,
+      "maintenance_inr": 4800,
+      "rera_portal": "https://www.up-rera.in/index",
+      "source_url": "https://housing.com/in/buy/noida/sector_150",
+      "locality_id": "LOC-007",
+      "state": "Uttar Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 8,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.up-rera.in/index",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/noida/sector_150",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "BUY-008",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Gated Apartment — Sohna Road",
+    "city": "Gurugram",
+    "details": {
+      "city": "Gurugram",
+      "locality": "Sohna Road",
+      "property_type": "Gated Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Furnished",
+      "area": "1150 - 1350 sq.ft.",
+      "price_per_sqft_inr": 11500,
+      "est_purchase_price_inr": 14375000,
+      "maintenance_inr": 4200,
+      "rera_portal": "https://haryanarera.gov.in/",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-sohna_road_gurgaon",
+      "locality_id": "LOC-008",
+      "state": "Haryana"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 9,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.hareraggm.gov.in/en/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-sohna_road_gurgaon",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a rental search, not a sale listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.hareraggm.gov.in/en/",
+          "replacement_value": "https://haryanarera.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-009",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — New Town (Rajarhat)",
+    "city": "Kolkata",
+    "details": {
+      "city": "Kolkata",
+      "locality": "New Town (Rajarhat)",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Unfurnished",
+      "area": "950 - 1100 sq.ft.",
+      "price_per_sqft_inr": 5600,
+      "est_purchase_price_inr": 5600000,
+      "maintenance_inr": 2200,
+      "rera_portal": "https://rera.wb.gov.in/",
+      "source_url": "https://www.99acres.com/new-town-kolkata-overview-piffid",
+      "locality_id": "LOC-009",
+      "state": "West Bengal"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 10,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://rera.wb.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/new-town-kolkata-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "BUY-010",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Villa — Kakkanad",
+    "city": "Kochi",
+    "details": {
+      "city": "Kochi",
+      "locality": "Kakkanad",
+      "property_type": "Villa",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1750 - 2050 sq.ft.",
+      "price_per_sqft_inr": 6400,
+      "est_purchase_price_inr": 12160000,
+      "maintenance_inr": 3500,
+      "rera_portal": "https://rera.kerala.gov.in/",
+      "source_url": "https://www.magicbricks.com/kakkanad-kochi-overview",
+      "locality_id": "LOC-010",
+      "state": "Kerala"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 11,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.kerala.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/kakkanad-kochi-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.kerala.gov.in/",
+          "replacement_value": "https://rera.kerala.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-011",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — Kazhakkoottam",
+    "city": "Thiruvananthapuram",
+    "details": {
+      "city": "Thiruvananthapuram",
+      "locality": "Kazhakkoottam",
+      "property_type": "Apartment",
+      "bhk": "1BHK",
+      "furnishing": "Furnished",
+      "area": "600 - 750 sq.ft.",
+      "price_per_sqft_inr": 5400,
+      "est_purchase_price_inr": 3510000,
+      "maintenance_inr": 1800,
+      "rera_portal": "https://rera.kerala.gov.in/",
+      "source_url": "https://housing.com/in/buy/trivandrum/kazhakkoottam",
+      "locality_id": "LOC-011",
+      "state": "Kerala"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 12,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.kerala.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/trivandrum/kazhakkoottam",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.kerala.gov.in/",
+          "replacement_value": "https://rera.kerala.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-012",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Independent House — Peelamedu",
+    "city": "Coimbatore",
+    "details": {
+      "city": "Coimbatore",
+      "locality": "Peelamedu",
+      "property_type": "Independent House",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1600 - 1850 sq.ft.",
+      "price_per_sqft_inr": 6800,
+      "est_purchase_price_inr": 11560000,
+      "maintenance_inr": 2000,
+      "rera_portal": "https://rera.tn.gov.in/",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-peelamedu_coimbatore",
+      "locality_id": "LOC-012",
+      "state": "Tamil Nadu"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 13,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.tn.gov.in",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-peelamedu_coimbatore",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a rental search, not a sale listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.tn.gov.in",
+          "replacement_value": "https://rera.tn.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-013",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Independent House — KK Nagar",
+    "city": "Madurai",
+    "details": {
+      "city": "Madurai",
+      "locality": "KK Nagar",
+      "property_type": "Independent House",
+      "bhk": "2BHK",
+      "furnishing": "Unfurnished",
+      "area": "1100 - 1300 sq.ft.",
+      "price_per_sqft_inr": 5400,
+      "est_purchase_price_inr": 6480000,
+      "maintenance_inr": 1000,
+      "rera_portal": "https://rera.tn.gov.in/",
+      "source_url": "https://www.99acres.com/kk-nagar-madurai-overview-piffid",
+      "locality_id": "LOC-013",
+      "state": "Tamil Nadu"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 14,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.tn.gov.in",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/kk-nagar-madurai-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.tn.gov.in",
+          "replacement_value": "https://rera.tn.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-014",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "High-rise Apartment — SG Highway",
+    "city": "Ahmedabad",
+    "details": {
+      "city": "Ahmedabad",
+      "locality": "SG Highway",
+      "property_type": "High-rise Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Furnished",
+      "area": "1550 - 1800 sq.ft.",
+      "price_per_sqft_inr": 6200,
+      "est_purchase_price_inr": 10230000,
+      "maintenance_inr": 3800,
+      "rera_portal": "https://gujrera.gujarat.gov.in/",
+      "source_url": "https://www.magicbricks.com/sg-highway-ahmedabad-overview",
+      "locality_id": "LOC-014",
+      "state": "Gujarat"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 15,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.gujrera.gujarat.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/sg-highway-ahmedabad-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.gujrera.gujarat.gov.in/",
+          "replacement_value": "https://gujrera.gujarat.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-015",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — Vesu",
+    "city": "Surat",
+    "details": {
+      "city": "Surat",
+      "locality": "Vesu",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1100 - 1250 sq.ft.",
+      "price_per_sqft_inr": 5800,
+      "est_purchase_price_inr": 6670000,
+      "maintenance_inr": 2500,
+      "rera_portal": "https://gujrera.gujarat.gov.in/",
+      "source_url": "https://housing.com/in/buy/surat/vesu",
+      "locality_id": "LOC-015",
+      "state": "Gujarat"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 16,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.gujrera.gujarat.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/surat/vesu",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.gujrera.gujarat.gov.in/",
+          "replacement_value": "https://gujrera.gujarat.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-016",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — Malviya Nagar",
+    "city": "Jaipur",
+    "details": {
+      "city": "Jaipur",
+      "locality": "Malviya Nagar",
+      "property_type": "Apartment",
+      "bhk": "1BHK",
+      "furnishing": "Furnished",
+      "area": "550 - 700 sq.ft.",
+      "price_per_sqft_inr": 5800,
+      "est_purchase_price_inr": 3480000,
+      "maintenance_inr": 1500,
+      "rera_portal": "http://rera.rajasthan.gov.in/",
+      "source_url": "https://www.nobroker.in/flats-for-rent-in-malviya_nagar_jaipur",
+      "locality_id": "LOC-016",
+      "state": "Rajasthan"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 17,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.rajasthan.gov.in",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/flats-for-rent-in-malviya_nagar_jaipur",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Source is a rental search, not a sale listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property.",
+        "MoHUA directory lists an HTTP URL. Verify a secure official HTTPS endpoint before entering any personal or transaction information."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.rajasthan.gov.in",
+          "replacement_value": "http://rera.rajasthan.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-017",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Villa — Gomti Nagar",
+    "city": "Lucknow",
+    "details": {
+      "city": "Lucknow",
+      "locality": "Gomti Nagar",
+      "property_type": "Villa",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1800 - 2100 sq.ft.",
+      "price_per_sqft_inr": 6500,
+      "est_purchase_price_inr": 12350000,
+      "maintenance_inr": 3200,
+      "rera_portal": "https://www.up-rera.in/index",
+      "source_url": "https://www.99acres.com/gomti-nagar-lucknow-overview-piffid",
+      "locality_id": "LOC-017",
+      "state": "Uttar Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 18,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.up-rera.in/index",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/gomti-nagar-lucknow-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "BUY-018",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Builder Floor / House — Sector 35",
+    "city": "Chandigarh",
+    "details": {
+      "city": "Chandigarh",
+      "locality": "Sector 35",
+      "property_type": "Builder Floor / House",
+      "bhk": "2BHK",
+      "furnishing": "Furnished",
+      "area": "1100 - 1300 sq.ft.",
+      "price_per_sqft_inr": 12800,
+      "est_purchase_price_inr": 15360000,
+      "maintenance_inr": 2000,
+      "rera_portal": null,
+      "source_url": "https://www.magicbricks.com/sector-35-chandigarh-overview",
+      "locality_id": "LOC-018",
+      "state": "Chandigarh (UT)"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 19,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.punjab.gov.in",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/sector-35-chandigarh-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "Chandigarh Administration identifies its own RERA secretary; ask that office for the current direct portal.",
+          "source_url": "https://chandigarh.gov.in/whos-who",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.punjab.gov.in",
+          "replacement_value": null,
+          "evidence_url": "https://chandigarh.gov.in/whos-who",
+          "reason": "Punjab authority URL cannot be presented as the Chandigarh UT authority; direct UT portal not confirmed."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-019",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Gated Apartment — Madhurawada",
+    "city": "Visakhapatnam",
+    "details": {
+      "city": "Visakhapatnam",
+      "locality": "Madhurawada",
+      "property_type": "Gated Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Unfurnished",
+      "area": "1050 - 1200 sq.ft.",
+      "price_per_sqft_inr": 4400,
+      "est_purchase_price_inr": 4840000,
+      "maintenance_inr": 2000,
+      "rera_portal": "https://www.rera.ap.gov.in/",
+      "source_url": "https://housing.com/in/buy/visakhapatnam/madhurawada",
+      "locality_id": "LOC-019",
+      "state": "Andhra Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 20,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.ap.gov.in/RERA/Views/Home.aspx",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/visakhapatnam/madhurawada",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.ap.gov.in/RERA/Views/Home.aspx",
+          "replacement_value": "https://www.rera.ap.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-020",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — Benz Circle",
+    "city": "Vijayawada",
+    "details": {
+      "city": "Vijayawada",
+      "locality": "Benz Circle",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1100 - 1250 sq.ft.",
+      "price_per_sqft_inr": 5400,
+      "est_purchase_price_inr": 6210000,
+      "maintenance_inr": 2200,
+      "rera_portal": "https://www.rera.ap.gov.in/",
+      "source_url": "https://www.99acres.com/benz-circle-vijayawada-overview-piffid",
+      "locality_id": "LOC-020",
+      "state": "Andhra Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 21,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.ap.gov.in/RERA/Views/Home.aspx",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/benz-circle-vijayawada-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.ap.gov.in/RERA/Views/Home.aspx",
+          "replacement_value": "https://www.rera.ap.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-021",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Gated Apartment — Patia",
+    "city": "Bhubaneswar",
+    "details": {
+      "city": "Bhubaneswar",
+      "locality": "Patia",
+      "property_type": "Gated Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1450 - 1650 sq.ft.",
+      "price_per_sqft_inr": 4800,
+      "est_purchase_price_inr": 7440000,
+      "maintenance_inr": 3000,
+      "rera_portal": "https://rera.odisha.gov.in/home",
+      "source_url": "https://www.magicbricks.com/patia-bhubaneswar-overview",
+      "locality_id": "LOC-021",
+      "state": "Odisha"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 22,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.odisha.gov.in",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/patia-bhubaneswar-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.odisha.gov.in",
+          "replacement_value": "https://rera.odisha.gov.in/home",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-022",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — Vijay Nagar",
+    "city": "Indore",
+    "details": {
+      "city": "Indore",
+      "locality": "Vijay Nagar",
+      "property_type": "Apartment",
+      "bhk": "1BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "580 - 700 sq.ft.",
+      "price_per_sqft_inr": 5200,
+      "est_purchase_price_inr": 3380000,
+      "maintenance_inr": 1500,
+      "rera_portal": "https://www.rera.mp.gov.in/",
+      "source_url": "https://housing.com/in/buy/indore/vijay_nagar",
+      "locality_id": "LOC-022",
+      "state": "Madhya Pradesh"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 23,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.mp.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/indore/vijay_nagar",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "BUY-023",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Independent House — Dharampeth",
+    "city": "Nagpur",
+    "details": {
+      "city": "Nagpur",
+      "locality": "Dharampeth",
+      "property_type": "Independent House",
+      "bhk": "3BHK",
+      "furnishing": "Unfurnished",
+      "area": "1600 - 1850 sq.ft.",
+      "price_per_sqft_inr": 6200,
+      "est_purchase_price_inr": 10540000,
+      "maintenance_inr": 1500,
+      "rera_portal": "https://maharera.maharashtra.gov.in/",
+      "source_url": "https://www.99acres.com/dharampeth-nagpur-overview-piffid",
+      "locality_id": "LOC-023",
+      "state": "Maharashtra"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 24,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.maharera.mahaonline.gov.in",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/dharampeth-nagpur-overview-piffid",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.maharera.mahaonline.gov.in",
+          "replacement_value": "https://maharera.maharashtra.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-024",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Apartment — Kadri",
+    "city": "Mangaluru",
+    "details": {
+      "city": "Mangaluru",
+      "locality": "Kadri",
+      "property_type": "Apartment",
+      "bhk": "2BHK",
+      "furnishing": "Semi-Furnished",
+      "area": "1050 - 1200 sq.ft.",
+      "price_per_sqft_inr": 5600,
+      "est_purchase_price_inr": 6440000,
+      "maintenance_inr": 2200,
+      "rera_portal": "https://rera.karnataka.gov.in/",
+      "source_url": "https://www.magicbricks.com/kadri-mangalore-overview",
+      "locality_id": "LOC-024",
+      "state": "Karnataka"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 25,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.rera.karnataka.gov.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/kadri-mangalore-overview",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "State authority URL listed in MoHUA directory; not a project registration check.",
+          "source_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.rera.karnataka.gov.in/",
+          "replacement_value": "https://rera.karnataka.gov.in/",
+          "evidence_url": "https://www.mohua.gov.in/documents/acts-and-policies/rera-YDM4EzMtQWa",
+          "reason": "Use the authority URL listed by the Ministry of Housing and Urban Affairs."
+        }
+      ]
+    }
+  },
+  {
+    "id": "BUY-025",
+    "category": "housing",
+    "record_type": "purchase_estimate",
+    "name": "Villa / Gated Apartment — Rajpur Road",
+    "city": "Dehradun",
+    "details": {
+      "city": "Dehradun",
+      "locality": "Rajpur Road",
+      "property_type": "Villa / Gated Apartment",
+      "bhk": "3BHK",
+      "furnishing": "Furnished",
+      "area": "1800 - 2100 sq.ft.",
+      "price_per_sqft_inr": 7800,
+      "est_purchase_price_inr": 14820000,
+      "maintenance_inr": 4200,
+      "rera_portal": null,
+      "source_url": "https://housing.com/in/buy/dehradun/rajpur_road",
+      "locality_id": "LOC-025",
+      "state": "Uttarakhand"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Property Purchase Details",
+      "excel_row": 26,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "rera_portal",
+        "original_url": "https://www.ukrera.org.in",
+        "status": "unexpected_redirect"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/in/buy/dehradun/rajpur_road",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original rera_portal status: unexpected_redirect; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Illustrative area-level price and property configuration; no individual property listing ID, owner, availability or quote. Do not represent as a live listing.",
+        "Verify any specific project and registration number directly with the appropriate RERA; the portal alone does not certify the property."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "rera_portal"
+          ],
+          "finding": "Government housing authority homepage provides a RERA reference; use as a starting point, not a confirmed direct portal.",
+          "source_url": "https://uhuda.uk.gov.in/",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "rera_portal",
+          "original_value": "https://www.ukrera.org.in",
+          "replacement_value": null,
+          "evidence_url": "https://uhuda.uk.gov.in/",
+          "reason": "Input redirects to unrelated inb.link; official UH UDA lists a RERA entry but direct RERA destination could not be confirmed."
+        }
+      ]
+    }
+  },
+  {
+    "id": "NRI-001",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "NoBroker NRI Property Management",
+    "city": null,
+    "details": {
+      "provider_name": "NoBroker NRI Property Management",
+      "service_category": "End-to-End Property Mgmt & Marketplace",
+      "cities_covered": "Pan-India (Major Cities)",
+      "key_services_offered": "Tenant search, rent collection, inspections, rental agreement, painting, cleaning, interiors",
+      "nri_property_management": "Yes (Dedicated RM)",
+      "documentation_assistance": "Yes (PoA, Lower TDS, Khata, ITR)",
+      "pricing_notes": "Approx. 8%–12% of monthly rent",
+      "source_url": "https://www.nobroker.in/nri/property-management/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 2,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/nri/property-management/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "NRI-002",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "Housewise",
+    "city": null,
+    "details": {
+      "provider_name": "Housewise",
+      "service_category": "NRI Rental & Property Management",
+      "cities_covered": "Chennai, Pune, Bengaluru, Hyderabad, Gurugram, Ahmedabad",
+      "key_services_offered": "Tenant verification, agreement drafting, 4-month inspections, repairs with approval, owner dashboard",
+      "nri_property_management": "Yes (5,500+ NRI owners)",
+      "documentation_assistance": "Yes (Agreement, police verification)",
+      "pricing_notes": "1.25x 1 month rent + 18% GST/yr",
+      "source_url": "https://housewise.in/nri-property-management-services-in-chennai"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 3,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housewise.in/nri-property-management-services-in-chennai",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "NRI-003",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "Square Yards (Azuro & PropsAMC)",
+    "city": null,
+    "details": {
+      "provider_name": "Square Yards (Azuro & PropsAMC)",
+      "service_category": "Proptech & Asset Management",
+      "cities_covered": "Pan-India (Major Metros)",
+      "key_services_offered": "End-to-end rental management, asset tracking, buying/selling, home loans",
+      "nri_property_management": "Yes (Azuro)",
+      "documentation_assistance": "Yes (Legal verification)",
+      "pricing_notes": "Not Available",
+      "source_url": "https://www.squareyards.com/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 4,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.squareyards.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "NRI-004",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "PropertyAngel",
+    "city": null,
+    "details": {
+      "provider_name": "PropertyAngel",
+      "service_category": "Full-Service Rental Management",
+      "cities_covered": "Bengaluru",
+      "key_services_offered": "Tenant verification, rent collection, video tour onboarding, bi-annual photo inspections",
+      "nri_property_management": "Yes (Bengaluru-focused)",
+      "documentation_assistance": "Yes (Lease & verification)",
+      "pricing_notes": "No signup fee advertised",
+      "source_url": "https://www.propertyangel.in/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 5,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.propertyangel.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "NRI-005",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "NRIWAY",
+    "city": null,
+    "details": {
+      "provider_name": "NRIWAY",
+      "service_category": "Tiered Property & Document Mgmt",
+      "cities_covered": "Selected Indian cities",
+      "key_services_offered": "Tenant screening, rent collection, Encumbrance Certificate, property tax, utility bills",
+      "nri_property_management": "Yes (Tiered plans)",
+      "documentation_assistance": "Yes (EC, property tax, agreements)",
+      "pricing_notes": "Docs from 5,000; full mgmt 1 mo rent",
+      "source_url": "https://www.nriway.com/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 6,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nriway.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "NRI-006",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "Nestaway NRI Property Management",
+    "city": null,
+    "details": {
+      "provider_name": "Nestaway NRI Property Management",
+      "service_category": "Rental Management",
+      "cities_covered": "Selected Indian cities",
+      "key_services_offered": "Tenant screening, documentation, property updates, move-in/out support",
+      "nri_property_management": "Yes (Selected cities)",
+      "documentation_assistance": "Yes (Rental documentation)",
+      "pricing_notes": "Not Available",
+      "source_url": "https://www.nestaway.com/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 7,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nestaway.com/",
+        "status": "limited_content"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: limited_content; see link audit.",
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "NRI-007",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "99acres.com",
+    "city": null,
+    "details": {
+      "provider_name": "99acres.com",
+      "service_category": "Real Estate Portal",
+      "cities_covered": "Pan-India (All 25 cities)",
+      "key_services_offered": "Verified listings, locality overviews, price trends, builder projects",
+      "nri_property_management": "No (Marketplace only)",
+      "documentation_assistance": "Basic guides",
+      "pricing_notes": "Free browsing",
+      "source_url": "https://www.99acres.com/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 8,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.99acres.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "NRI-008",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "Magicbricks",
+    "city": null,
+    "details": {
+      "provider_name": "Magicbricks",
+      "service_category": "Real Estate Portal",
+      "cities_covered": "Pan-India (All 25 cities)",
+      "key_services_offered": "Property search, locality insights, PropWorth trends, home loans",
+      "nri_property_management": "No (Marketplace only)",
+      "documentation_assistance": "Partnered agreement services",
+      "pricing_notes": "Free browsing",
+      "source_url": "https://www.magicbricks.com/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 9,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.magicbricks.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "NRI-009",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "Housing.com",
+    "city": null,
+    "details": {
+      "provider_name": "Housing.com",
+      "service_category": "Real Estate Portal",
+      "cities_covered": "Pan-India (All 25 cities)",
+      "key_services_offered": "Map search, verified listings, rent pay, online rent agreements",
+      "nri_property_management": "No (Marketplace only)",
+      "documentation_assistance": "Online rent agreements",
+      "pricing_notes": "Free browsing",
+      "source_url": "https://housing.com/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 10,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://housing.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "NRI-010",
+    "category": "housing",
+    "record_type": "property_management",
+    "name": "JLL India",
+    "city": null,
+    "details": {
+      "provider_name": "JLL India",
+      "service_category": "Property & Facilities Management",
+      "cities_covered": "Pan-India (Commercial/Select Res.)",
+      "key_services_offered": "Building operations, facilities management, advisory",
+      "nri_property_management": "Commercial/Portfolio focus",
+      "documentation_assistance": "Corporate advisory",
+      "pricing_notes": "Custom quote",
+      "source_url": "https://www.jll.co.in/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "NRI Housing & Mgmt Services",
+      "excel_row": 11,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.jll.co.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "SETUP-001",
+    "category": "housing",
+    "record_type": "home_setup",
+    "name": "RentoMojo",
+    "city": null,
+    "details": {
+      "service_category": "Furniture & Appliance Rental",
+      "provider_name": "RentoMojo",
+      "cities_covered": "29 Indian cities",
+      "services_offered": "Furniture, fridge, washing machine, AC, TV; free relocation & maintenance",
+      "pricing_notes": "Starting ~223/mo per item",
+      "source_url": "https://www.rentomojo.com/chennai"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Home Setup & Related Services",
+      "excel_row": 2,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.rentomojo.com/chennai",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "SETUP-002",
+    "category": "housing",
+    "record_type": "home_setup",
+    "name": "Furlenco",
+    "city": null,
+    "details": {
+      "service_category": "Furniture & Appliance Rental",
+      "provider_name": "Furlenco",
+      "cities_covered": "Major Indian metros",
+      "services_offered": "Curated furniture & appliance packages on subscription or purchase",
+      "pricing_notes": "Varies by package",
+      "source_url": "https://www.furlenco.com/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Home Setup & Related Services",
+      "excel_row": 3,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.furlenco.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "SETUP-003",
+    "category": "housing",
+    "record_type": "home_setup",
+    "name": "Urban Company",
+    "city": null,
+    "details": {
+      "service_category": "Home Cleaning & Repairs",
+      "provider_name": "Urban Company",
+      "cities_covered": "Major Indian cities",
+      "services_offered": "Deep cleaning (apt/bungalow), sofa/carpet, AC & appliance repair",
+      "pricing_notes": "Starts at 3,199 (unfurnished apt)",
+      "source_url": "https://www.urbancompany.com/chennai-professional-home-cleaning"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Home Setup & Related Services",
+      "excel_row": 4,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.urbancompany.com/chennai-professional-home-cleaning",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "SETUP-004",
+    "category": "housing",
+    "record_type": "home_setup",
+    "name": "NoBroker Home Services",
+    "city": null,
+    "details": {
+      "service_category": "Painting, Cleaning & Interiors",
+      "provider_name": "NoBroker Home Services",
+      "cities_covered": "Major Indian metros",
+      "services_offered": "Painting, deep cleaning, packers & movers, interiors, inspections",
+      "pricing_notes": "Custom quote",
+      "source_url": "https://www.nobroker.in/nri/property-management/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Home Setup & Related Services",
+      "excel_row": 5,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.nobroker.in/nri/property-management/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "SETUP-005",
+    "category": "housing",
+    "record_type": "home_setup",
+    "name": "JioFiber / Airtel Xstream",
+    "city": null,
+    "details": {
+      "service_category": "Fiber Broadband Internet",
+      "provider_name": "JioFiber / Airtel Xstream",
+      "cities_covered": "Pan-India (All 25 cities)",
+      "services_offered": "High-speed fiber broadband, router installation, OTT bundles",
+      "pricing_notes": "Varies by Mbps plan",
+      "source_url": "https://www.airtel.in/broadband/"
+    },
+    "provenance": {
+      "workbook": "NRI LIST.xlsx",
+      "sheet": "Home Setup & Related Services",
+      "excel_row": 6,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "source_url",
+        "original_url": "https://www.airtel.in/broadband/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm provider services, city coverage and quoted pricing directly; provider marketing pages do not guarantee coverage or fees.",
+        "Combined JioFiber/Airtel row has only an Airtel source; obtain separate Jio source or split the providers."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C021",
+    "category": "housing",
+    "record_type": "property_guidance",
+    "name": "Property Purchase",
+    "city": null,
+    "details": {
+      "service_name": "Property Purchase",
+      "description": "Purchase permitted immovable property in India",
+      "eligibility": "NRI/OCI eligibility depends on property type and applicable law; restrictions apply to certain properties",
+      "required_documents": "Passport, PAN, funds/source proof, title documents, sale agreement and due-diligence papers",
+      "application_process": "Check eligibility; conduct legal/title due diligence; complete payment and conveyance formalities",
+      "fees": "Property price, stamp duty, registration and legal costs vary by location",
+      "processing_time": "Transaction-dependent",
+      "official_link": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=117",
+      "contact_details": "Consult the state registration authority and a qualified property lawyer"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 22,
+      "workbook_category": "Property",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.rbi.org.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "eligibility"
+          ],
+          "finding": "RBI explains NRI/OCI property-transfer framework and conditions; obtain case-specific professional due diligence.",
+          "source_url": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=117",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_link",
+          "original_value": "https://www.rbi.org.in/",
+          "replacement_value": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=117",
+          "evidence_url": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=117",
+          "reason": "Use RBI FAQ specific to immovable property transfers."
+        }
+      ]
+    }
+  },
+  {
+    "id": "C024",
+    "category": "housing",
+    "record_type": "property_guidance",
+    "name": "Property Sale by NRI",
+    "city": null,
+    "details": {
+      "service_name": "Property Sale by NRI",
+      "description": "Sell property in India and complete related tax and reporting obligations",
+      "eligibility": "NRI/OCI owner with legal title; property and buyer eligibility rules apply",
+      "required_documents": "Passport, PAN, title deed, sale agreement, buyer details, tax/TDS documents and bank details",
+      "application_process": "Verify title; execute sale; ensure applicable TDS/tax compliance; receive proceeds through permitted banking channels",
+      "fees": "Tax, TDS, legal, brokerage and registration-related costs may apply",
+      "processing_time": "Transaction- and tax-compliance-dependent",
+      "official_link": "https://www.incometax.gov.in/iec/foportal/",
+      "contact_details": "Contact Income Tax Department helpdesk and a qualified tax adviser"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 25,
+      "workbook_category": "Property",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.incometax.gov.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description"
+          ],
+          "finding": "RBI property transfer FAQ gives regulatory context; specific tax treatment remains unverified.",
+          "source_url": "https://www.rbi.org.in/scripts/FS_FAQs.aspx?Id=117",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_link",
+          "original_value": "https://www.incometax.gov.in/",
+          "replacement_value": "https://www.incometax.gov.in/iec/foportal/",
+          "evidence_url": "https://www.incometax.gov.in/",
+          "reason": "Official income tax portal redirect. No specific tax treatment validated."
+        }
+      ]
+    }
+  }
+]

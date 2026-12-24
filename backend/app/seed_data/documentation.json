@@ -1,0 +1,441 @@
+[
+  {
+    "id": "C016",
+    "category": "documentation",
+    "record_type": "documentation_service",
+    "name": "PAN Card Application",
+    "city": null,
+    "details": {
+      "service_name": "PAN Card Application",
+      "description": "Apply for an Indian Permanent Account Number for tax and financial identification",
+      "eligibility": "Applicant eligible under Indian PAN rules, including eligible non-residents",
+      "required_documents": "Proof of identity, proof of address, date-of-birth proof and prescribed application details",
+      "application_process": "Apply through an authorised PAN service provider; submit documents and fee",
+      "fees": "Government/portal fee varies by application and delivery address",
+      "processing_time": "Provider- and verification-dependent",
+      "official_link": "https://tinpan.proteantech.in/",
+      "contact_details": "Use the official PAN service provider helpdesk"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 17,
+      "workbook_category": "Documentation",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.protean-tinpan.com/",
+        "status": "limited_content"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: limited_content; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [],
+      "corrections": [
+        {
+          "field": "official_link",
+          "original_value": "https://www.protean-tinpan.com/",
+          "replacement_value": "https://tinpan.proteantech.in/",
+          "evidence_url": "https://www.protean-tinpan.com/",
+          "reason": "Original Protean PAN site redirects to new PAN services domain; application details need browser verification."
+        }
+      ]
+    }
+  },
+  {
+    "id": "C017",
+    "category": "documentation",
+    "record_type": "documentation_service",
+    "name": "FATCA Declaration",
+    "city": null,
+    "details": {
+      "service_name": "FATCA Declaration",
+      "description": "Provide required foreign tax residency and related information to a financial institution",
+      "eligibility": "Customer requested to provide declaration by the institution",
+      "required_documents": "Tax residency details, tax identification number where applicable, citizenship and address information",
+      "application_process": "Complete and submit the bank/institution's FATCA self-certification form",
+      "fees": "Usually no separate standard declaration fee; institution-specific charges may apply",
+      "processing_time": "Institution-dependent",
+      "official_link": "https://www.icici.bank.in/nri-banking/documents-form?ITM=nli_cms_help_support_doc_form_header_nav",
+      "contact_details": "Contact the requesting bank or financial institution"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 18,
+      "workbook_category": "Documentation",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.icici.bank.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "official_link"
+          ],
+          "finding": "ICICI document page identifies FATCA/CRS declaration forms; specific declarations and fees remain institution-specific.",
+          "source_url": "https://www.icici.bank.in/nri-banking/documents-form?ITM=nli_cms_help_support_doc_form_header_nav",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_link",
+          "original_value": "https://www.icici.bank.in/",
+          "replacement_value": "https://www.icici.bank.in/nri-banking/documents-form?ITM=nli_cms_help_support_doc_form_header_nav",
+          "evidence_url": "https://www.icici.bank.in/nri-banking/documents-form?ITM=nli_cms_help_support_doc_form_header_nav",
+          "reason": "Bank publishes FATCA/CRS forms for NRI customers."
+        }
+      ]
+    }
+  },
+  {
+    "id": "C018",
+    "category": "documentation",
+    "record_type": "documentation_service",
+    "name": "CRS Declaration",
+    "city": null,
+    "details": {
+      "service_name": "CRS Declaration",
+      "description": "Self-certify tax residency information for Common Reporting Standard compliance",
+      "eligibility": "Customer subject to institution's CRS due-diligence requirements",
+      "required_documents": "Tax residency country/countries, TIN where applicable, address and identity details",
+      "application_process": "Complete and submit the institution's CRS self-certification form",
+      "fees": "Usually no separate standard declaration fee",
+      "processing_time": "Institution-dependent",
+      "official_link": "https://www.icici.bank.in/nri-banking/documents-form?ITM=nli_cms_help_support_doc_form_header_nav",
+      "contact_details": "Contact the requesting financial institution"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 19,
+      "workbook_category": "Documentation",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.icici.bank.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "description",
+            "official_link"
+          ],
+          "finding": "ICICI document page identifies FATCA/CRS declaration forms; specific declarations and fees remain institution-specific.",
+          "source_url": "https://www.icici.bank.in/nri-banking/documents-form?ITM=nli_cms_help_support_doc_form_header_nav",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_link",
+          "original_value": "https://www.icici.bank.in/",
+          "replacement_value": "https://www.icici.bank.in/nri-banking/documents-form?ITM=nli_cms_help_support_doc_form_header_nav",
+          "evidence_url": "https://www.icici.bank.in/nri-banking/documents-form?ITM=nli_cms_help_support_doc_form_header_nav",
+          "reason": "Bank publishes FATCA/CRS forms for NRI customers."
+        }
+      ]
+    }
+  },
+  {
+    "id": "C019",
+    "category": "documentation",
+    "record_type": "documentation_service",
+    "name": "OCI Verification",
+    "city": null,
+    "details": {
+      "service_name": "OCI Verification",
+      "description": "Verify Overseas Citizen of India status and related particulars",
+      "eligibility": "OCI cardholder or eligible applicant, depending on service",
+      "required_documents": "Current passport, OCI card and supporting documents requested for the service",
+      "application_process": "Use the official OCI portal or the relevant Indian mission/FRRO process",
+      "fees": "Depends on the OCI service requested",
+      "processing_time": "Service- and case-dependent",
+      "official_link": "https://www.ociservices.gov.in/",
+      "contact_details": "Contact the relevant Indian mission/consulate or OCI helpdesk"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 20,
+      "workbook_category": "Documentation",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://ociservices.gov.in/",
+        "status": "limited_content"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: limited_content; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_link"
+          ],
+          "finding": "Government OCI portal confirmed; use the relevant service and official current instructions.",
+          "source_url": "https://www.ociservices.gov.in/",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_link",
+          "original_value": "https://ociservices.gov.in/",
+          "replacement_value": "https://www.ociservices.gov.in/",
+          "evidence_url": "https://www.ociservices.gov.in/",
+          "reason": "Official OCI portal page retrieved in targeted search."
+        }
+      ]
+    }
+  },
+  {
+    "id": "C020",
+    "category": "documentation",
+    "record_type": "documentation_service",
+    "name": "Passport Verification",
+    "city": null,
+    "details": {
+      "service_name": "Passport Verification",
+      "description": "Passport-related verification or service request",
+      "eligibility": "Passport holder applying for a relevant passport service",
+      "required_documents": "Passport, application/reference details and supporting documents required for the service",
+      "application_process": "Apply through Passport Seva or the relevant Indian mission if overseas",
+      "fees": "Depends on service and applicable fee schedule",
+      "processing_time": "Service- and appointment-dependent",
+      "official_link": "https://www.passportindia.gov.in/psp",
+      "contact_details": "Contact Passport Seva or the relevant Indian mission"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 21,
+      "workbook_category": "Documentation",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.passportindia.gov.in/",
+        "status": "limited_content"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: limited_content; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [],
+      "corrections": [
+        {
+          "field": "official_link",
+          "original_value": "https://www.passportindia.gov.in/",
+          "replacement_value": "https://www.passportindia.gov.in/psp",
+          "evidence_url": "https://www.passportindia.gov.in/psp/contactUs",
+          "reason": "Passport Seva official redirected address; current service requirements still need review."
+        }
+      ]
+    }
+  },
+  {
+    "id": "C022",
+    "category": "documentation",
+    "record_type": "property_guidance",
+    "name": "Property Registration",
+    "city": null,
+    "details": {
+      "service_name": "Property Registration",
+      "description": "Register a property transfer with the competent state registration authority",
+      "eligibility": "Buyer/seller and transaction eligible under state law",
+      "required_documents": "Executed sale deed, identity/PAN documents, title/supporting records, photographs and prescribed forms",
+      "application_process": "Pay applicable stamp duty; book appointment; present deed and complete registration",
+      "fees": "State-specific stamp duty and registration fees",
+      "processing_time": "Appointment- and authority-dependent",
+      "official_link": "https://registration.telangana.gov.in/",
+      "contact_details": "Contact the relevant Sub-Registrar Office; link is Telangana-specific"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 23,
+      "workbook_category": "Property",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://registration.telangana.gov.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution.",
+        "Telangana-only URL; use the competent state/UT authority for other properties."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_link",
+            "application_process"
+          ],
+          "finding": "Telangana Registration and Stamps portal lists property registration, pre-registration and slot booking; applies only to Telangana.",
+          "source_url": "https://registration.telangana.gov.in/",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "C023",
+    "category": "documentation",
+    "record_type": "property_guidance",
+    "name": "Power of Attorney",
+    "city": null,
+    "details": {
+      "service_name": "Power of Attorney",
+      "description": "Authorise a representative to perform specified property-related acts",
+      "eligibility": "Principal legally capable of granting authority; execution/attestation rules apply",
+      "required_documents": "Passport/ID, POA draft, property details and witness/attestation documents as required",
+      "application_process": "Prepare POA; execute and notarise/attest as applicable; complete stamping/registration requirements in India",
+      "fees": "Consular, notary, stamp duty and registration charges may apply",
+      "processing_time": "Depends on country, consulate and state process",
+      "official_link": "https://www.mea.gov.in/apostille-menu.htm",
+      "contact_details": "Contact the relevant Indian Embassy/Consulate and local registration authority"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 24,
+      "workbook_category": "Property",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.mea.gov.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [],
+      "corrections": [
+        {
+          "field": "official_link",
+          "original_value": "https://www.mea.gov.in/",
+          "replacement_value": "https://www.mea.gov.in/apostille-menu.htm",
+          "evidence_url": "https://www.mea.gov.in/apostille-menu.htm",
+          "reason": "MEA page addresses apostille/attestation, including power of attorney; execution rules depend on transaction and country."
+        }
+      ]
+    }
+  },
+  {
+    "id": "C025",
+    "category": "documentation",
+    "record_type": "property_guidance",
+    "name": "Property Loan Documentation",
+    "city": null,
+    "details": {
+      "service_name": "Property Loan Documentation",
+      "description": "Prepare and submit documents for a loan secured by or used to purchase property",
+      "eligibility": "Subject to lender policy, borrower status, income and property eligibility",
+      "required_documents": "Passport, visa/residence proof, income proof, bank statements, credit information, title and property papers",
+      "application_process": "Submit lender application; complete credit, legal and valuation checks; sign loan documents if approved",
+      "fees": "Lender processing, legal, valuation and other charges may apply",
+      "processing_time": "Lender-dependent",
+      "official_link": "https://www.hdfcbank.com/",
+      "contact_details": "Contact the selected lender's home-loan department"
+    },
+    "provenance": {
+      "workbook": "NRI_Customer_Register_25_Rows.xlsx",
+      "sheet": "NRI Customer Register",
+      "excel_row": 26,
+      "workbook_category": "Property",
+      "workbook_declared_date": "23-12-2026"
+    },
+    "original_links": [
+      {
+        "field": "official_link",
+        "original_url": "https://www.hdfcbank.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_link status: not_retrieved; see link audit.",
+        "Illustrative service entry, not a real customer profile. Workbook declared date is preparation date, not independent verification. Confirm rules, eligibility, documentation, charges and processing times with the authority or institution."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_link",
+            "required_documents"
+          ],
+          "finding": "HDFC official NRI KYC document confirms certain identity/status/attestation requirements; service-specific requirements still need review.",
+          "source_url": "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/dad51acf-7094-4471-89d8-baccb6c65cfe",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  }
+]

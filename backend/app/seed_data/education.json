@@ -1,0 +1,1735 @@
+[
+  {
+    "id": "EDU-001",
+    "category": "education",
+    "record_type": "school",
+    "name": "Oakridge International School, Gachibowli",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "Oakridge International School, Gachibowli",
+      "city": "Hyderabad",
+      "location_address": "Khajaguda, Nanakramguda Road, Cyberabad, Hyderabad, Telangana 500008",
+      "school_board": "IB (PYP, MYP, DP), CBSE, Cambridge",
+      "classes_available": "Nursery to Grade 12",
+      "admission_process": "Online inquiry, campus tour, interaction/assessment, document submission, and fee payment.",
+      "required_documents": "Birth certificate, TC, previous school report cards, passport/OCI copy (for NRIs), photos, immunization record.",
+      "annual_tuition_fee_inr": "3,38,000 - 12,00,000 / year",
+      "fee_breakdown_notes": "Published range (Early Years to Grade 12; varies by grade & curriculum); paid in 3 instalments (Apr, Aug, Dec).",
+      "official_website": "https://www.nordangliaeducation.com/oakridge-gachibowli",
+      "contact_details": "Phone: +91 40 2980 2888 | Email: admissions.gachibowli@oakridge.in",
+      "source_url": "https://www.nordangliaeducation.com/oakridge-gachibowli/admissions/tuition-fees",
+      "fee_academic_year": "2026-27"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 2,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.oakridge.in/gachibowli/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.nordangliaeducation.com/oakridge-gachibowli/admissions/tuition-fees",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "annual_tuition_fee_inr"
+          ],
+          "finding": "School publishes ₹338,000–₹1,200,000 annually for 2026–27, varying by grade and curriculum.",
+          "source_url": "https://www.nordangliaeducation.com/oakridge-gachibowli/admissions/tuition-fees",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website",
+          "original_value": "https://www.oakridge.in/gachibowli/",
+          "replacement_value": "https://www.nordangliaeducation.com/oakridge-gachibowli",
+          "evidence_url": "https://www.oakridge.in/gachibowli/",
+          "reason": "Original directs to Nord Anglia campus page."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EDU-002",
+    "category": "education",
+    "record_type": "school",
+    "name": "Chirec International School",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "Chirec International School",
+      "city": "Hyderabad",
+      "location_address": "1-55/12, Chirec Avenue, Kondapur, Kothaguda, Hyderabad, Telangana 500084",
+      "school_board": "CBSE, IB (DP), Cambridge (IGCSE)",
+      "classes_available": "Pre-Primary to Grade 12",
+      "admission_process": "Online application form, interaction/entrance assessment, review by admissions committee, and enrollment.",
+      "required_documents": "Birth certificate, previous academic records, TC, passport/visa/OCI copy for NRI students, photos, address proof.",
+      "annual_tuition_fee_inr": "2,42,000 - 4,91,200 / year",
+      "fee_breakdown_notes": "Pre-Primary ~INR 2.42L-2.56L; Primary ~INR 2.63L-3.11L; Middle/Sec ~INR 3.27L-3.51L; Senior Sec up to ~INR 4.91L.",
+      "official_website": "https://www.chirec.ac.in/",
+      "contact_details": "Phone: +91 40 4476 0997 | Email: office.kp@chirec.ac.in",
+      "source_url": "https://www.chirec.ac.in/fee-schedule/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 3,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.chirec.ac.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.chirec.ac.in/fee-schedule/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition.",
+        "The official website separates the Kondapur CBSE and Serilingampally Cambridge/IBDP campuses. Workbook combines curricula at Kondapur; confirm campus and detailed fees."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "school_board",
+            "location_address"
+          ],
+          "finding": "Official site identifies distinct campuses and curricula; combined workbook row is not campus-specific.",
+          "source_url": "https://www.chirec.ac.in/fee-schedule/",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-003",
+    "category": "education",
+    "record_type": "school",
+    "name": "The Hyderabad Public School, Begumpet",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "The Hyderabad Public School, Begumpet",
+      "city": "Hyderabad",
+      "location_address": "1-11-87 & 88, Sardar Patel Road, Begumpet, Hyderabad, Telangana 500016",
+      "school_board": "ICSE & ISC (CISCE)",
+      "classes_available": "PP1 to Class 12",
+      "admission_process": "Online registration as per annual admission notification, interaction/selection process, and confirmation.",
+      "required_documents": "Birth certificate, TC, previous report cards, residence proof, photos, OCI/passport copy if applicable.",
+      "annual_tuition_fee_inr": "1,71,000 - 2,40,000 / year",
+      "fee_breakdown_notes": "Pre-Primary ~INR 1.71L; Primary/Middle ~INR 1.91L-2.40L/year. Collected in 3 instalments (Mar, Jul, Nov).",
+      "official_website": "https://hpsbegumpet.org.in/",
+      "contact_details": "Phone: +91 40 2776 1546 | Email: principal@hpsbegumpet.org.in",
+      "source_url": "https://www.hpsbegumpet.org.in/fee/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 4,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://hpsbegumpet.org.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.hpsbegumpet.org.in/fee/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition.",
+        "Fee web page contains an image and instalment information, but exact annual fee range was not verified."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-004",
+    "category": "education",
+    "record_type": "school",
+    "name": "Delhi Public School, Nacharam",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "Delhi Public School, Nacharam",
+      "city": "Hyderabad",
+      "location_address": "Plot No. 44, 42A, Behind Nacharam Telephone Exchange, Nacharam, Hyderabad, Telangana 500076",
+      "school_board": "CBSE",
+      "classes_available": "Nursery to Class 12",
+      "admission_process": "Online registration, written assessment/interaction, document verification, and fee payment.",
+      "required_documents": "Birth certificate, TC, previous year marksheets, Aadhaar/passport/OCI copy, photos.",
+      "annual_tuition_fee_inr": "2,17,980 - 2,43,817+ / year",
+      "fee_breakdown_notes": "Pre-Primary INR 2,17,980/annum; Classes I to IV INR 2,43,817/annum (higher classes scale accordingly).",
+      "official_website": "https://www.dpsnacharam.in/",
+      "contact_details": "Phone: +91 40 2717 1106 | Email: info@dpsnacharam.in",
+      "source_url": "https://dpsnacharam.in/mandatory-public-disclosure/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 5,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.dpsnacharam.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://dpsnacharam.in/mandatory-public-disclosure/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition.",
+        "Mandatory-disclosure page links to fee document; quoted tuition figures not confirmed from that page."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-005",
+    "category": "education",
+    "record_type": "school",
+    "name": "Glendale Academy International",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "Glendale Academy International",
+      "city": "Hyderabad",
+      "location_address": "Sun City, Bandlaguda Jagir, Hyderabad, Telangana 500086",
+      "school_board": "CBSE & Cambridge (IGCSE)",
+      "classes_available": "Pre-Primary to Grade 12",
+      "admission_process": "Online enquiry, campus tour, interaction/placement assessment, document verification, and admission offer.",
+      "required_documents": "Birth certificate, TC, previous school report cards, passport/OCI copy, address proof, photos.",
+      "annual_tuition_fee_inr": "1,80,000 - 3,60,000 / year",
+      "fee_breakdown_notes": "Varies by grade and board (CBSE vs Cambridge); transport and meal fees optional.",
+      "official_website": "https://www.glendale.edu.in/",
+      "contact_details": "Phone: +91 40 2402 4565 | Email: info@glendale.edu.in",
+      "source_url": "https://www.glendale.edu.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 6,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.glendale.edu.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.glendale.edu.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-006",
+    "category": "education",
+    "record_type": "school",
+    "name": "Meridian School, Banjara Hills",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "Meridian School, Banjara Hills",
+      "city": "Hyderabad",
+      "location_address": "Road No. 7, Banjara Hills, Hyderabad, Telangana 500034",
+      "school_board": "CBSE",
+      "classes_available": "Nursery to Class 12",
+      "admission_process": "Online/offline application, interaction or entrance test, document submission, and enrollment.",
+      "required_documents": "Birth certificate, TC, previous year report card, Aadhaar/passport copy, passport-size photos.",
+      "annual_tuition_fee_inr": "1,45,000 - 2,50,000 / year",
+      "fee_breakdown_notes": "Grade-wise annual tuition; exact fee sheet shared on official portal during admission cycle.",
+      "official_website": "https://www.meridianschool.in/",
+      "contact_details": "Phone: +91 40 2335 0178 | Email: info@meridianschool.in",
+      "source_url": "https://www.meridianschool.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 7,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.meridianschool.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.meridianschool.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-007",
+    "category": "education",
+    "record_type": "school",
+    "name": "Sancta Maria International School",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "Sancta Maria International School",
+      "city": "Hyderabad",
+      "location_address": "Survey No. 107 & 108, Serilingampally, Hyderabad, Telangana 500019",
+      "school_board": "Cambridge (IGCSE, A-Levels) & IB",
+      "classes_available": "Early Years to Grade 12",
+      "admission_process": "Online inquiry, student assessment, parent interview, review, and offer of admission.",
+      "required_documents": "Birth certificate, TC, past 2 years reports, passport/OCI/visa copy, immunization record, photos.",
+      "annual_tuition_fee_inr": "2,90,000 - 5,80,000 / year",
+      "fee_breakdown_notes": "Varies by stage (Early Years, Primary, Secondary, A-Levels); one-time admission fee applicable.",
+      "official_website": "https://www.sanctamaria.in/",
+      "contact_details": "Phone: +91 40 6785 2000 | Email: admissions@sanctamaria.in",
+      "source_url": "https://www.sanctamaria.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 8,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.sanctamaria.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.sanctamaria.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-008",
+    "category": "education",
+    "record_type": "school",
+    "name": "Gitanjali Senior School, Begumpet",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "Gitanjali Senior School, Begumpet",
+      "city": "Hyderabad",
+      "location_address": "1-11-249, Begumpet, Hyderabad, Telangana 500016",
+      "school_board": "ICSE & ISC (CISCE)",
+      "classes_available": "Classes 1 to 12",
+      "admission_process": "Application submission when portal opens, entrance assessment, interview, and fee payment.",
+      "required_documents": "Birth certificate, TC, previous academic records, residence proof, passport-size photos.",
+      "annual_tuition_fee_inr": "1,20,000 - 2,00,000 / year",
+      "fee_breakdown_notes": "Annual tuition varies by grade level; payable term-wise as per school circular.",
+      "official_website": "https://www.gitanjalischools.com/",
+      "contact_details": "Phone: +91 40 2776 3401 | Email: info@gitanjalischools.com",
+      "source_url": "https://www.gitanjalischools.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 9,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.gitanjalischools.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.gitanjalischools.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-009",
+    "category": "education",
+    "record_type": "school",
+    "name": "Jubilee Hills Public School",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "Jubilee Hills Public School",
+      "city": "Hyderabad",
+      "location_address": "Road No. 71, Jubilee Hills, Hyderabad, Telangana 500033",
+      "school_board": "CBSE",
+      "classes_available": "LKG to Class 12",
+      "admission_process": "Online registration, interaction/written assessment, document verification, and admission confirmation.",
+      "required_documents": "Birth certificate, TC, previous report cards, Aadhaar/passport copy, passport-size photos.",
+      "annual_tuition_fee_inr": "1,10,000 - 1,85,000 / year",
+      "fee_breakdown_notes": "Standard CBSE fee schedule published via official mandatory disclosure.",
+      "official_website": "https://jhpublicschool.com/",
+      "contact_details": "Phone: +91 40 2354 8584 | Email: info@jhpublicschool.com",
+      "source_url": "https://jhpublicschool.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 10,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://jhpublicschool.com/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://jhpublicschool.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "school_name",
+            "location_address",
+            "school_board",
+            "official_website"
+          ],
+          "finding": "CBSE affiliation record supports identity, Jubilee Hills location and secondary-level affiliation. Fees not established.",
+          "source_url": "https://saras.cbse.gov.in/SARAS/AffiliatedList/AfflicationDetails/3630020",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-010",
+    "category": "education",
+    "record_type": "school",
+    "name": "Indus International School, Hyderabad",
+    "city": "Hyderabad",
+    "details": {
+      "school_name": "Indus International School, Hyderabad",
+      "city": "Hyderabad",
+      "location_address": "Shankarpally, Ranga Reddy District, Hyderabad, Telangana 501203",
+      "school_board": "IB (PYP, MYP, DP)",
+      "classes_available": "Prep to Grade 12 (Day & Boarding)",
+      "admission_process": "Online application, entrance assessment, parent/student interaction, and offer letter.",
+      "required_documents": "Birth certificate, TC, last 2 years report cards, passport/OCI copy, medical record, photos.",
+      "annual_tuition_fee_inr": "5,50,000 - 11,50,000 / year",
+      "fee_breakdown_notes": "Varies by day scholar vs weekly/full boarding; exact fee schedule provided by admissions office.",
+      "official_website": "https://hyderabad.indusschool.com/",
+      "contact_details": "Phone: +91 8417 242 200 | Email: admissions@indusschoolhyderabad.com",
+      "source_url": "https://hyderabad.indusschool.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 11,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://hyderabad.indusschool.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://hyderabad.indusschool.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-011",
+    "category": "education",
+    "record_type": "school",
+    "name": "Delhi Public School, Vijayawada",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "Delhi Public School, Vijayawada",
+      "city": "Vijayawada",
+      "location_address": "NH-16, Nidamanuru, Vijayawada, Andhra Pradesh 521104",
+      "school_board": "CBSE",
+      "classes_available": "Nursery to Class 12",
+      "admission_process": "Online/offline application submission, interaction or entrance test, document verification, and enrollment.",
+      "required_documents": "Birth certificate, TC, previous school progress report, passport-size photos, address proof.",
+      "annual_tuition_fee_inr": "96,000 - 1,24,000 / year (Day)",
+      "fee_breakdown_notes": "Pre-Primary ~INR 96,000/yr; Classes 1-5 ~INR 1,14,000/yr; Classes 6-12 ~INR 1,24,000/yr. Boarding ~INR 2,40,000/yr.",
+      "official_website": "https://www.dpsvijayawada.org/",
+      "contact_details": "Phone: +91 866 284 2222 | Email: info@dpsvijayawada.org",
+      "source_url": "https://www.dpsvijayawada.org/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 12,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.dpsvijayawada.org/",
+        "status": "limited_content"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.dpsvijayawada.org/",
+        "status": "limited_content"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website status: limited_content; see link audit.",
+        "Original source_url status: limited_content; see link audit.",
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-012",
+    "category": "education",
+    "record_type": "school",
+    "name": "N. St. Mathew's Public School",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "N. St. Mathew's Public School",
+      "city": "Vijayawada",
+      "location_address": "Patamata, Vijayawada, Andhra Pradesh 520010",
+      "school_board": "CBSE / CISCE",
+      "classes_available": "Pre-Primary to Class 12",
+      "admission_process": "Registration at school office/online notification, entrance test/interaction, and fee payment.",
+      "required_documents": "Birth certificate, TC, previous report cards, passport-size photos, parent ID proof.",
+      "annual_tuition_fee_inr": "60,000 - 63,300 / year (Classes 1–10)",
+      "fee_breakdown_notes": "Class 1: INR 61,500; Classes 2–4: INR 60,000; Classes 5–7: INR 60,900; Class 8: INR 62,400; Classes 9–10: INR 63,300. Instalments not established by this PDF.",
+      "official_website": "https://www.nsmpublicschoolvijayawada.org/",
+      "contact_details": "Phone: +91 866 247 6519 | Email: nsmschoolvja@gmail.com",
+      "source_url": "https://www.nsmpublicschoolvijayawada.org/wp-content/uploads/2026/06/Fee-Structure-2026-27.pdf",
+      "fee_academic_year": "2026-27"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 13,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.nsmpublicschoolvijayawada.org/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.nsmpublicschoolvijayawada.org/wp-content/uploads/2026/06/Fee-Structure-2026-27.pdf",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "annual_tuition_fee_inr",
+            "fee_breakdown_notes",
+            "fee_academic_year"
+          ],
+          "finding": "Official signed fee table visually inspected, covering classes 1–10.",
+          "source_url": "https://www.nsmpublicschoolvijayawada.org/wp-content/uploads/2026/06/Fee-Structure-2026-27.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "annual_tuition_fee_inr",
+          "original_value": "57,000 - 61,500 / year",
+          "replacement_value": "60,000 - 63,300 / year (Classes 1–10)",
+          "evidence_url": "https://www.nsmpublicschoolvijayawada.org/wp-content/uploads/2026/06/Fee-Structure-2026-27.pdf",
+          "reason": "Official 2026–27 PDF lists a different range."
+        },
+        {
+          "field": "fee_breakdown_notes",
+          "original_value": "Class 1 INR 61,500/yr; Classes 2-8 INR 57,000-60,000/yr; paid in 3 equal instalments.",
+          "replacement_value": "Class 1: INR 61,500; Classes 2–4: INR 60,000; Classes 5–7: INR 60,900; Class 8: INR 62,400; Classes 9–10: INR 63,300. Instalments not established by this PDF.",
+          "evidence_url": "https://www.nsmpublicschoolvijayawada.org/wp-content/uploads/2026/06/Fee-Structure-2026-27.pdf",
+          "reason": "Transcribed published yearly-fee table."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EDU-013",
+    "category": "education",
+    "record_type": "school",
+    "name": "KCP Siddhartha Adarsh Residential Public School",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "KCP Siddhartha Adarsh Residential Public School",
+      "city": "Vijayawada",
+      "location_address": "Kanuru, Vijayawada, Andhra Pradesh 520007",
+      "school_board": "CBSE",
+      "classes_available": "Class 1 to Class 12",
+      "admission_process": "Application submission, entrance examination/interaction, counseling, and admission confirmation.",
+      "required_documents": "Birth certificate, TC, previous academic records, Aadhaar/passport copy, passport-size photos.",
+      "annual_tuition_fee_inr": "78,000 - 1,84,500 / year",
+      "fee_breakdown_notes": "Day Scholar starts ~INR 78,000-93,000/yr; Residential package INR 1,25,000-1,84,500/yr + INR 10,000 admission fee.",
+      "official_website": "https://www.kcpsarpschool.org/",
+      "contact_details": "Phone: +91 866 258 2126 | Email: principal@kcpsarps.in",
+      "source_url": "https://www.kcpsarps.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 14,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.kcpsarps.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.kcpsarps.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website"
+          ],
+          "finding": "School identity or matching campus/contact link corroborated; tuition and other fields not thereby confirmed.",
+          "source_url": "https://saras.cbse.gov.in/saras/AffiliatedList/AfflicationDetails/130111",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website",
+          "original_value": "https://www.kcpsarps.in/",
+          "replacement_value": "https://www.kcpsarpschool.org/",
+          "evidence_url": "https://saras.cbse.gov.in/saras/AffiliatedList/AfflicationDetails/130111",
+          "reason": "Matching school or campus page located in targeted verification."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EDU-014",
+    "category": "education",
+    "record_type": "school",
+    "name": "VP Siddhartha Public School",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "VP Siddhartha Public School",
+      "city": "Vijayawada",
+      "location_address": "Moghalrajpuram, Vijayawada, Andhra Pradesh 520010",
+      "school_board": "CBSE",
+      "classes_available": "LKG to Class 12",
+      "admission_process": "Application form at school office, entrance test for higher grades, and fee payment upon selection.",
+      "required_documents": "Birth certificate, TC, previous year marksheets, address proof, passport-size photos.",
+      "annual_tuition_fee_inr": "65,000 - 1,05,000 / year",
+      "fee_breakdown_notes": "Varies by grade level; bus transport and uniform charges billed separately.",
+      "official_website": "https://vpspsvja.ac.in/contact",
+      "contact_details": "Phone: +91 866 247 4181 | Email: info@vpsps.edu.in",
+      "source_url": "https://www.vpsps.edu.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 15,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.vpsps.edu.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.vpsps.edu.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website"
+          ],
+          "finding": "School identity or matching campus/contact link corroborated; tuition and other fields not thereby confirmed.",
+          "source_url": "https://saras.cbse.gov.in/saras/AffiliatedList/AfflicationDetails/130009",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website",
+          "original_value": "https://www.vpsps.edu.in/",
+          "replacement_value": "https://vpspsvja.ac.in/contact",
+          "evidence_url": "https://saras.cbse.gov.in/saras/AffiliatedList/AfflicationDetails/130009",
+          "reason": "Matching school or campus page located in targeted verification."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EDU-015",
+    "category": "education",
+    "record_type": "school",
+    "name": "St. John's High School, Vijayawada",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "St. John's High School, Vijayawada",
+      "city": "Vijayawada",
+      "location_address": "Near NTR University of Health Sciences, Gunadala, Vijayawada, Andhra Pradesh 520008",
+      "school_board": "ICSE & State Board",
+      "classes_available": "Nursery to Class 10",
+      "admission_process": "Registration at school admissions desk, interaction/assessment, document check, and confirmation.",
+      "required_documents": "Birth certificate, TC, previous school report card, Aadhaar/ID proof, photos.",
+      "annual_tuition_fee_inr": "45,000 - 75,000 / year",
+      "fee_breakdown_notes": "Affordable annual tuition payable in 3 term instalments; contact office for exact grade fee.",
+      "official_website": "https://www.stjohnsemhighschool.com/contact.html",
+      "contact_details": "Phone: +91 866 245 2233 | Email: info@stjohnsvijayawada.com",
+      "source_url": "https://www.stjohnsvijayawada.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 16,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.stjohnsvijayawada.com/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.stjohnsvijayawada.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website"
+          ],
+          "finding": "School identity or matching campus/contact link corroborated; tuition and other fields not thereby confirmed.",
+          "source_url": "https://saras.cbse.gov.in/SARAS/AffiliatedList/AfflicationDetails/130444",
+          "checked_on": "2026-12-24"
+        },
+        {
+          "fields": [
+            "location_address",
+            "school_board"
+          ],
+          "finding": "CBSE record identifies St. Johns English Medium High School, secondary level, Gunadala.",
+          "source_url": "https://saras.cbse.gov.in/SARAS/AffiliatedList/AfflicationDetails/130444",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website",
+          "original_value": "https://www.stjohnsvijayawada.com/",
+          "replacement_value": "https://www.stjohnsemhighschool.com/contact.html",
+          "evidence_url": "https://saras.cbse.gov.in/SARAS/AffiliatedList/AfflicationDetails/130444",
+          "reason": "Matching school or campus page located in targeted verification."
+        },
+        {
+          "field": "location_address",
+          "original_value": "Gunadala, Vijayawada, Andhra Pradesh 520004",
+          "replacement_value": "Near NTR University of Health Sciences, Gunadala, Vijayawada, Andhra Pradesh 520008",
+          "evidence_url": "https://www.stjohnsemhighschool.com/contact.html",
+          "reason": "Official school and CBSE match Gunadala and postal code 520008."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EDU-016",
+    "category": "education",
+    "record_type": "school",
+    "name": "Atkinson Senior Secondary School",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "Atkinson Senior Secondary School",
+      "city": "Vijayawada",
+      "location_address": "Gollapudi, Vijayawada, Andhra Pradesh 521225",
+      "school_board": "CBSE",
+      "classes_available": "LKG to Class 12",
+      "admission_process": "Application form submission, student interaction/entrance test, document verification, and admission.",
+      "required_documents": "Birth certificate, TC, previous report cards, parent ID proof, passport-size photos.",
+      "annual_tuition_fee_inr": "55,000 - 95,000 / year",
+      "fee_breakdown_notes": "Term-wise tuition structure; exact fee available at school office and website disclosure.",
+      "official_website": null,
+      "contact_details": "Phone: +91 866 241 6456 | Email: principal@atkinsonschool.edu.in",
+      "source_url": "https://www.atkinsonschool.edu.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 17,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.atkinsonschool.edu.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.atkinsonschool.edu.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition.",
+        "Do not merge distinct Atkinson campuses. The Gollapudi affiliation record lists Atkinson High School; Tarapet Senior Secondary School disclosure lists a different address."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "school_name",
+            "location_address",
+            "official_website"
+          ],
+          "finding": "Gollapudi CBSE affiliation record has a different school name and URL.",
+          "source_url": "https://saras.cbse.gov.in/SARAS/AffiliatedList/AfflicationDetails/130170%20",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website",
+          "original_value": "https://www.atkinsonschool.edu.in/",
+          "replacement_value": null,
+          "evidence_url": "https://atkinsonvijayawada.edu.in/mandatory-public-disclosure/",
+          "reason": "Atkinson Senior Secondary School in Tarapet is distinct from Atkinson High School in Gollapudi; confirm intended campus."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EDU-017",
+    "category": "education",
+    "record_type": "school",
+    "name": "Nalanda Vidya Niketan",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "Nalanda Vidya Niketan",
+      "city": "Vijayawada",
+      "location_address": "Benz Circle / Siddhartha Nagar, Vijayawada, Andhra Pradesh 520010",
+      "school_board": "CBSE",
+      "classes_available": "Nursery to Class 12",
+      "admission_process": "Online/offline inquiry, entrance assessment, parent interaction, and admission confirmation.",
+      "required_documents": "Birth certificate, TC, previous academic records, Aadhaar/passport copy, photos.",
+      "annual_tuition_fee_inr": "70,000 - 1,25,000 / year",
+      "fee_breakdown_notes": "Varies by grade and optional foundation/coaching programs for senior classes.",
+      "official_website": "https://www.nvn.edu.in/",
+      "contact_details": "Phone: +91 866 247 1111 | Email: info@nalandavidyaniketan.com",
+      "source_url": "https://www.nalandavidyaniketan.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 18,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.nalandavidyaniketan.com/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.nalandavidyaniketan.com/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition.",
+        "Official contact page lists primary, secondary and Vasantha campuses. Confirm intended grades and campus address."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website"
+          ],
+          "finding": "School identity or matching campus/contact link corroborated; tuition and other fields not thereby confirmed.",
+          "source_url": "https://www.nvn.edu.in/contact-us/",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website",
+          "original_value": "https://www.nalandavidyaniketan.com/",
+          "replacement_value": "https://www.nvn.edu.in/",
+          "evidence_url": "https://www.nvn.edu.in/contact-us/",
+          "reason": "Matching school or campus page located in targeted verification."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EDU-018",
+    "category": "education",
+    "record_type": "school",
+    "name": "Sri Chaitanya Techno School, Vijayawada",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "Sri Chaitanya Techno School, Vijayawada",
+      "city": "Vijayawada",
+      "location_address": "Poranki / Benz Circle, Vijayawada, Andhra Pradesh 521137",
+      "school_board": "CBSE & State Board",
+      "classes_available": "Nursery to Class 10",
+      "admission_process": "Campus visit, registration form, basic assessment, and fee payment.",
+      "required_documents": "Birth certificate, TC, previous school report card, photos, parent ID proof.",
+      "annual_tuition_fee_inr": "60,000 - 1,10,000 / year",
+      "fee_breakdown_notes": "Depends on branch and curriculum track (regular vs techno/olympiad stream).",
+      "official_website": "https://srichaitanyaschool.net/",
+      "contact_details": "Phone: +91 40 6615 1515 | Email: info@srichaitanyaschool.net",
+      "source_url": "https://srichaitanyaschool.net/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 19,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://srichaitanyaschool.net/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://srichaitanyaschool.net/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-019",
+    "category": "education",
+    "record_type": "school",
+    "name": "Narayana e-Techno School, Vijayawada",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "Narayana e-Techno School, Vijayawada",
+      "city": "Vijayawada",
+      "location_address": "Moghalrajpuram / Patamata, Vijayawada, Andhra Pradesh 520010",
+      "school_board": "CBSE & State Board",
+      "classes_available": "Pre-Primary to Class 10",
+      "admission_process": "Inquiry via website or branch office, registration, assessment, and enrollment.",
+      "required_documents": "Birth certificate, TC, previous report cards, Aadhaar/passport copy, photos.",
+      "annual_tuition_fee_inr": "65,000 - 1,15,000 / year",
+      "fee_breakdown_notes": "Varies by grade and campus; instalments available across the academic year.",
+      "official_website": "https://www.narayanaschools.in/",
+      "contact_details": "Phone: +91 1800 102 3344 | Email: info@narayanaschools.in",
+      "source_url": "https://www.narayanaschools.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 20,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.narayanaschools.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.narayanaschools.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-020",
+    "category": "education",
+    "record_type": "school",
+    "name": "Ravindra Bharathi Public School, Vijayawada",
+    "city": "Vijayawada",
+    "details": {
+      "school_name": "Ravindra Bharathi Public School, Vijayawada",
+      "city": "Vijayawada",
+      "location_address": "Tadepalli / Vijayawada Region, Andhra Pradesh 522501",
+      "school_board": "CBSE & State Board",
+      "classes_available": "Nursery to Class 10",
+      "admission_process": "Application at school campus, interaction/test, document check, and fee payment.",
+      "required_documents": "Birth certificate, TC, previous progress report, passport-size photos, ID proof.",
+      "annual_tuition_fee_inr": "50,000 - 90,000 / year",
+      "fee_breakdown_notes": "Standard annual fee; transport charges depend on route distance.",
+      "official_website": "https://rbschools.in/",
+      "contact_details": "Phone: +91 866 247 8999 | Email: info@rbschools.in",
+      "source_url": "https://rbschools.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 21,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://rbschools.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://rbschools.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-021",
+    "category": "education",
+    "record_type": "school",
+    "name": "The International School Bangalore (TISB)",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "The International School Bangalore (TISB)",
+      "city": "Bengaluru",
+      "location_address": "NAFL Valley, Whitefield - Sarjapur Road, Bengaluru, Karnataka 560099",
+      "school_board": "IB (DP) & Cambridge (IGCSE)",
+      "classes_available": "Grade 1 to Grade 12 (Day & Boarding)",
+      "admission_process": "Online inquiry and application, entrance assessment, interview, document verification, and offer.",
+      "required_documents": "Birth certificate, passport/OCI/visa copies, last 2 years school reports, TC, immunization record, photos.",
+      "annual_tuition_fee_inr": "10,60,000 - 10,90,000 / year",
+      "fee_breakdown_notes": "Day ~INR 10.60L/yr; Boarding ~INR 10.90L/yr. One-time app INR 15k + admission INR 1.95L + deposit INR 1.50L.",
+      "official_website": "https://www.tisb.org/",
+      "contact_details": "Phone: +91 80 6723 5900 | Email: admission@tisb.org",
+      "source_url": "https://www.tisb.org/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 22,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.tisb.org/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.tisb.org/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-022",
+    "category": "education",
+    "record_type": "school",
+    "name": "National Public School, Indiranagar",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "National Public School, Indiranagar",
+      "city": "Bengaluru",
+      "location_address": "12 A Main, HAL II Stage, Indiranagar, Bengaluru, Karnataka 560038",
+      "school_board": "CBSE",
+      "classes_available": "Pre-Primary to Class 12",
+      "admission_process": "Online registration form submission when portal opens, document review, interaction/test, and offer.",
+      "required_documents": "Birth certificate, TC, previous report cards, residence proof, photos, passport/OCI if applicable.",
+      "annual_tuition_fee_inr": null,
+      "fee_breakdown_notes": "Current academic-year fee not established. Historical 2025–26 official PDF lists INR 241,875 for primary/middle/secondary and INR 226,078 for senior secondary; admission fee shown as dash.",
+      "official_website": "https://www.npsinr.com/",
+      "contact_details": "Phone: +91 80 2528 0611 | Email: info@npsinr.com",
+      "source_url": "https://npsinr.com/Fee-Structure-of-the-school.pdf"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 23,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.npsinr.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://npsinr.com/Fee-Structure-of-the-school.pdf",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "annual_tuition_fee_inr",
+            "fee_breakdown_notes"
+          ],
+          "finding": "2025–26 fee disclosure visually inspected. Need a current 2026–27 schedule.",
+          "source_url": "https://npsinr.com/Fee-Structure-of-the-school.pdf",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "annual_tuition_fee_inr",
+          "original_value": "1,40,000 - 1,70,000 / year",
+          "replacement_value": null,
+          "evidence_url": "https://npsinr.com/Fee-Structure-of-the-school.pdf",
+          "reason": "Linked official PDF is for 2025–26 and its historical tuition does not match the workbook; current year range unconfirmed."
+        },
+        {
+          "field": "fee_breakdown_notes",
+          "original_value": "Annual tuition + recurring fees INR 1.40L-1.70L/yr plus INR 15,000 one-time admission fee.",
+          "replacement_value": "Current academic-year fee not established. Historical 2025–26 official PDF lists INR 241,875 for primary/middle/secondary and INR 226,078 for senior secondary; admission fee shown as dash.",
+          "evidence_url": "https://npsinr.com/Fee-Structure-of-the-school.pdf",
+          "reason": "Avoid reporting historical figures as current."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EDU-023",
+    "category": "education",
+    "record_type": "school",
+    "name": "Greenwood High International School",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "Greenwood High International School",
+      "city": "Bengaluru",
+      "location_address": "Varthur Sarjapur Road, Gunjur Post, Bengaluru, Karnataka 560087",
+      "school_board": "ICSE, ISC, IB (PYP, DP), IGCSE",
+      "classes_available": "Pre-Primary to Grade 12",
+      "admission_process": "Online application, campus visit, entrance test/interaction, offer letter, and fee payment.",
+      "required_documents": "Birth certificate, TC, previous report cards, passport/OCI copy (for NRIs), photos, medical form.",
+      "annual_tuition_fee_inr": "3,00,000 - 8,00,000 / year",
+      "fee_breakdown_notes": "Primary INR 3.0L-4.5L; Middle INR 4.0L-5.5L; IGCSE INR 5.0L-6.5L; IBDP INR 6.5L-8.0L+ (boarding extra).",
+      "official_website": "https://greenwoodhigh.edu.in/academics/main-schools/sarjapur-ib-school/contact-us/",
+      "contact_details": "Phone: +91 80 2201 0500 | Email: admissions@greenwoodhigh.edu.in",
+      "source_url": "https://www.greenwoodhigh.edu.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 24,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.greenwoodhigh.edu.in/",
+        "status": "not_retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.greenwoodhigh.edu.in/",
+        "status": "not_retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Original official_website status: not_retrieved; see link audit.",
+        "Original source_url status: not_retrieved; see link audit.",
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "official_website"
+          ],
+          "finding": "School identity or matching campus/contact link corroborated; tuition and other fields not thereby confirmed.",
+          "source_url": "https://greenwoodhigh.edu.in/contact-us/",
+          "checked_on": "2026-12-24"
+        }
+      ],
+      "corrections": [
+        {
+          "field": "official_website",
+          "original_value": "https://www.greenwoodhigh.edu.in/",
+          "replacement_value": "https://greenwoodhigh.edu.in/academics/main-schools/sarjapur-ib-school/contact-us/",
+          "evidence_url": "https://greenwoodhigh.edu.in/contact-us/",
+          "reason": "Matching school or campus page located in targeted verification."
+        }
+      ]
+    }
+  },
+  {
+    "id": "EDU-024",
+    "category": "education",
+    "record_type": "school",
+    "name": "Inventure Academy",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "Inventure Academy",
+      "city": "Bengaluru",
+      "location_address": "Whitefield - Sarjapur Road, Chikkavaderapura, Bengaluru, Karnataka 562125",
+      "school_board": "Cambridge (IGCSE, A-Levels) & CISCE",
+      "classes_available": "Pre-K to Grade 12",
+      "admission_process": "Online application, campus tour, student interaction/assessment, parent meeting, and admission offer.",
+      "required_documents": "Birth certificate, TC, past 2 years reports, passport/OCI copy, immunization record, photos.",
+      "annual_tuition_fee_inr": "3,50,000 - 6,50,000 / year",
+      "fee_breakdown_notes": "Varies by grade level and board; transport, meals, and one-time admission fee billed separately.",
+      "official_website": "https://www.inventureacademy.com/",
+      "contact_details": "Phone: +91 80 7110 7000 | Email: admissions@inventureacademy.com",
+      "source_url": "https://www.inventureacademy.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 25,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.inventureacademy.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.inventureacademy.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-025",
+    "category": "education",
+    "record_type": "school",
+    "name": "Deens Academy, Whitefield",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "Deens Academy, Whitefield",
+      "city": "Bengaluru",
+      "location_address": "ECC Road, Dodsworth Layout, Whitefield, Bengaluru, Karnataka 560066",
+      "school_board": "CBSE & IB",
+      "classes_available": "Playgroup to Grade 12",
+      "admission_process": "Online inquiry, application form, interaction/entrance assessment, document verification, and fee payment.",
+      "required_documents": "Birth certificate, TC, previous school report cards, Aadhaar/passport/OCI copy, photos.",
+      "annual_tuition_fee_inr": "1,80,000 - 3,20,000 / year",
+      "fee_breakdown_notes": "Standard annual fee structure published on official website; varies by grade and campus.",
+      "official_website": "https://www.deensacademy.com/",
+      "contact_details": "Phone: +91 80 2845 4660 | Email: info@deensacademy.com",
+      "source_url": "https://www.deensacademy.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 26,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.deensacademy.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.deensacademy.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-026",
+    "category": "education",
+    "record_type": "school",
+    "name": "Bishop Cotton Boys' School",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "Bishop Cotton Boys' School",
+      "city": "Bengaluru",
+      "location_address": "15, Residency Road, Bengaluru, Karnataka 560025",
+      "school_board": "ICSE & ISC (CISCE)",
+      "classes_available": "LKG to Class 12",
+      "admission_process": "Online application as per annual notification, entrance test/interaction, interview, and enrollment.",
+      "required_documents": "Birth certificate, TC, previous marksheets, residence proof, photos, passport/OCI if applicable.",
+      "annual_tuition_fee_inr": "1,10,000 - 1,90,000 / year",
+      "fee_breakdown_notes": "Heritage day & boarding school; tuition varies by grade and day/boarding option.",
+      "official_website": "https://bishopcottonboysschool.edu.in/",
+      "contact_details": "Phone: +91 80 4052 7888 | Email: principal@bishopcottonboysschool.edu.in",
+      "source_url": "https://bishopcottonboysschool.edu.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 27,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://bishopcottonboysschool.edu.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://bishopcottonboysschool.edu.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-027",
+    "category": "education",
+    "record_type": "school",
+    "name": "Mallya Aditi International School",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "Mallya Aditi International School",
+      "city": "Bengaluru",
+      "location_address": "Yelahanka New Town, Bengaluru, Karnataka 560064",
+      "school_board": "ICSE, ISC & Cambridge (IGCSE, A-Levels)",
+      "classes_available": "Grade 1 to Grade 12",
+      "admission_process": "Online application during admission window, student interaction/assessment, parent interview, and offer.",
+      "required_documents": "Birth certificate, TC, last 2 years report cards, passport/OCI copy, immunization record, photos.",
+      "annual_tuition_fee_inr": "4,50,000 - 6,50,000 / year",
+      "fee_breakdown_notes": "Varies by grade level and international vs national curriculum track.",
+      "official_website": "https://www.aditi.edu.in/",
+      "contact_details": "Phone: +91 80 4044 7000 | Email: maisadmn@aditi.edu.in",
+      "source_url": "https://www.aditi.edu.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 28,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.aditi.edu.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.aditi.edu.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-028",
+    "category": "education",
+    "record_type": "school",
+    "name": "Delhi Public School, Bangalore East",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "Delhi Public School, Bangalore East",
+      "city": "Bengaluru",
+      "location_address": "Sulikunte Village, Dommasandra Post, Sarjapur Road, Bengaluru, Karnataka 562125",
+      "school_board": "CBSE",
+      "classes_available": "Nursery to Class 12",
+      "admission_process": "Online registration, interaction/written assessment, document check, and fee payment.",
+      "required_documents": "Birth certificate, TC, previous report cards, Aadhaar/passport/OCI copy, photos.",
+      "annual_tuition_fee_inr": "1,30,000 - 2,10,000 / year",
+      "fee_breakdown_notes": "Annual fee published via CBSE Mandatory Public Disclosure; bus transport billed extra.",
+      "official_website": "https://east.dpsbangalore.edu.in/",
+      "contact_details": "Phone: +91 80 2251 8100 | Email: info@dpseast.com",
+      "source_url": "https://east.dpsbangalore.edu.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 29,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://east.dpsbangalore.edu.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://east.dpsbangalore.edu.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-029",
+    "category": "education",
+    "record_type": "school",
+    "name": "Indus International School, Bangalore",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "Indus International School, Bangalore",
+      "city": "Bengaluru",
+      "location_address": "Billapura Cross, Sarjapur, Bengaluru, Karnataka 562125",
+      "school_board": "IB (PYP, MYP, DP)",
+      "classes_available": "Prep to Grade 12 (Day & Boarding)",
+      "admission_process": "Online application, entrance assessment, interview, document verification, and offer of admission.",
+      "required_documents": "Birth certificate, TC, past 2 years reports, passport/OCI/visa copy, medical form, photos.",
+      "annual_tuition_fee_inr": "6,00,000 - 12,50,000 / year",
+      "fee_breakdown_notes": "Varies by grade and day scholar vs boarding option; one-time admission fee applicable.",
+      "official_website": "https://bangalore.indusschool.com/",
+      "contact_details": "Phone: +91 80 2289 5900 | Email: admissions@indusschool.com",
+      "source_url": "https://bangalore.indusschool.com/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 30,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://bangalore.indusschool.com/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://bangalore.indusschool.com/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  },
+  {
+    "id": "EDU-030",
+    "category": "education",
+    "record_type": "school",
+    "name": "Stonehill International School",
+    "city": "Bengaluru",
+    "details": {
+      "school_name": "Stonehill International School",
+      "city": "Bengaluru",
+      "location_address": "No. 259/333/334/335, Tarahunise Post, Jala Hobli, Bengaluru, Karnataka 562157",
+      "school_board": "IB (PYP, MYP, DP)",
+      "classes_available": "Ages 3 to 18 (Day & Boarding)",
+      "admission_process": "Online application, assessment/interview, review by admissions panel, and enrollment.",
+      "required_documents": "Birth certificate, TC, past 2 years academic transcripts, passport/OCI copy, immunization record, photos.",
+      "annual_tuition_fee_inr": "9,00,000 - 16,00,000 / year",
+      "fee_breakdown_notes": "Full IB international curriculum; detailed fee schedule published on official admissions portal.",
+      "official_website": "https://www.stonehill.in/",
+      "contact_details": "Phone: +91 80 4341 8300 | Email: admissions@stonehill.in",
+      "source_url": "https://www.stonehill.in/"
+    },
+    "provenance": {
+      "workbook": "NRI_Settle_Easy_Education_and_Transportation-v5.xlsx",
+      "sheet": "Education Information",
+      "excel_row": 31,
+      "workbook_category": null,
+      "workbook_declared_date": null
+    },
+    "original_links": [
+      {
+        "field": "official_website",
+        "original_url": "https://www.stonehill.in/",
+        "status": "retrieved"
+      },
+      {
+        "field": "source_url",
+        "original_url": "https://www.stonehill.in/",
+        "status": "retrieved"
+      }
+    ],
+    "review": {
+      "checked_on": "2026-12-24",
+      "status": "pending_review",
+      "publishable": false,
+      "issues": [
+        "Confirm current grade/curriculum, campus, admission requirements, contact and charges with school before publication; school homepage alone does not verify tuition."
+      ],
+      "evidence": [],
+      "corrections": []
+    }
+  }
+]

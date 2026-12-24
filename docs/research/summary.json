@@ -1,0 +1,24 @@
+{
+  "category_counts": {
+    "housing": 92,
+    "education": 30,
+    "transportation": 30,
+    "banking": 15,
+    "documentation": 8
+  },
+  "original_research_records": 175,
+  "housing_reference_rows": 15,
+  "distinct_original_urls": 122,
+  "link_status_counts": {
+    "not_retrieved": 53,
+    "retrieved": 60,
+    "limited_content": 8,
+    "unexpected_redirect": 1
+  },
+  "records_with_field_changes": 46,
+  "records_with_targeted_evidence": 67,
+  "status_counts": {
+    "pending_review": 174,
+    "hold": 1
+  }
+}
