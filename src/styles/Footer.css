@@ -82,9 +82,6 @@
   font-size: 10px;
   letter-spacing: 1px;
 }
-<<<<<<< HEAD
-
-=======
 .footer-cta {
   background: none;
   border: none;
@@ -92,7 +89,6 @@
   cursor: pointer;
   font-family: inherit;
 }
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
 @media (max-width: 850px) {
   .footer-main {
     grid-template-columns: repeat(2, 1fr);

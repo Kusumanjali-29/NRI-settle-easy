@@ -53,11 +53,7 @@
 .nav-links {
   display: flex;
   align-items: center;
-<<<<<<< HEAD
   gap: 24px;
-=======
-  gap: 29px;
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
 }
 
 .nav-links > a,
@@ -74,7 +70,6 @@
   color: #b68c56;
 }
 
-<<<<<<< HEAD
 .nav-links > a[aria-current="page"] {
   color: #142d3c;
   font-weight: 700;
@@ -82,15 +77,12 @@
   padding-bottom: 4px;
 }
 
-=======
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
 .nav-actions {
   display: flex;
   align-items: center;
   gap: 22px;
 }
 
-<<<<<<< HEAD
 .logout-link {
   display: inline-flex;
   align-items: center;
@@ -118,8 +110,6 @@
   outline-offset: 3px;
 }
 
-=======
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
 .signup-link {
   background: #142d3c;
   color: white;
@@ -144,7 +134,6 @@
   cursor: pointer;
 }
 
-<<<<<<< HEAD
 @media (max-width: 1120px) {
   .navbar {
     padding: 0 4%;
@@ -160,9 +149,6 @@
 }
 
 @media (max-width: 1024px) {
-=======
-@media (max-width: 900px) {
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
   .navbar {
     padding: 0 5%;
   }
