@@ -2,22 +2,12 @@
 import {
   ArrowRight,
   ArrowUpRight,
-<<<<<<< HEAD
   GraduationCap,
-=======
-  House,
-  GraduationCap,
-  CarFront,
-  Landmark,
-  Plane,
-  ClipboardCheck,
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
   ShieldCheck,
   MapPin,
   CheckCircle2
 } from "lucide-react";
 
-<<<<<<< HEAD
 import { services } from "../data/services";
 import "../styles/Home.css";
 
@@ -34,56 +24,6 @@ function Home({ onOpenService, onOpenDashboard }) {
     onOpenDashboard();
   };
 
-=======
-import "../styles/Home.css";
-
-const services = [
-  {
-    icon: House,
-    number: "01",
-    title: "Housing & Accommodation",
-    description: "Discover homes, explore locations and find accommodation that feels right.",
-    link: "Explore Housing"
-  },
-  {
-    icon: GraduationCap,
-    number: "02",
-    title: "Education & Schools",
-    description: "Explore schools, admission information and education opportunities.",
-    link: "Explore Education"
-  },
-  {
-    icon: CarFront,
-    number: "03",
-    title: "Transportation",
-    description: "Understand your travel options and plan convenient local transportation.",
-    link: "Explore Transport"
-  },
-  {
-    icon: Landmark,
-    number: "04",
-    title: "Banking & Documentation",
-    description: "Learn about NRI banking, important documents and essential procedures.",
-    link: "Explore Resources"
-  },
-  {
-    icon: Plane,
-    number: "05",
-    title: "Relocation Planner",
-    description: "Organise your move with a structured plan for every important step.",
-    link: "Plan Your Move"
-  },
-  {
-    icon: ClipboardCheck,
-    number: "06",
-    title: "Moving Checklist",
-    description: "Keep track of important tasks and monitor your relocation progress.",
-    link: "View Checklist"
-  }
-];
-
-function Home({ onSignupClick }) {
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
   return (
     <main>
       {/* HERO SECTION */}
@@ -177,26 +117,18 @@ function Home({ onSignupClick }) {
             return (
               <article className="service-card" key={service.number}>
                 <div className="service-top">
-<<<<<<< HEAD
                   <span>{service.number} · {service.badge}</span>
-=======
-                  <span>{service.number}</span>
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
                   <Icon size={27} strokeWidth={1.4} />
                 </div>
 
                 <h3>{service.title}</h3>
                 <p>{service.description}</p>
 
-<<<<<<< HEAD
                 <a
                   href={service.href}
                   className="service-link"
                   onClick={(e) => handleServiceClick(e, service.id)}
                 >
-=======
-                <a href="/services" className="service-link">
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
                   {service.link} <ArrowUpRight size={16} />
                 </a>
               </article>
@@ -235,37 +167,23 @@ function Home({ onSignupClick }) {
             <ShieldCheck />
             <div>
               <h4>Information in One Place</h4>
-<<<<<<< HEAD
               <p>Bring housing, education, transport, banking and relocation planning into one portal.</p>
-=======
-              <p>Explore essential relocation resources through one platform.</p>
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
             </div>
           </div>
 
           <div className="benefit">
             <CheckCircle2 />
             <div>
-<<<<<<< HEAD
               <h4>Data-Backed Housing Hub</h4>
               <p>Explore 25 Indian cities with rental and purchase benchmarks, RERA portals and home setup providers.</p>
-=======
-              <h4>Organised Planning</h4>
-              <p>Keep your moving tasks and important decisions organised.</p>
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
             </div>
           </div>
 
           <div className="benefit">
             <GraduationCap />
             <div>
-<<<<<<< HEAD
               <h4>Built for Returning Families</h4>
-              <p>Start with housing and localities today, with education, transport and planning modules lined up next.</p>
-=======
-              <h4>Resources for Your Family</h4>
-              <p>Explore housing, education and everyday settling needs.</p>
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
+              <p>Explore housing, schools and transportation across 25 cities today, with banking and planning modules lined up next.</p>
             </div>
           </div>
         </div>
@@ -311,7 +229,6 @@ function Home({ onSignupClick }) {
           Start exploring the resources you need to plan
           your return with confidence.
         </p>
-<<<<<<< HEAD
         <a
           href="#dashboard"
           className="cta-button"
@@ -319,14 +236,6 @@ function Home({ onSignupClick }) {
         >
           Open User Dashboard <ArrowUpRight size={18} />
         </a>
-=======
-        <button
-          className="cta-button"
-          onClick={onSignupClick}
-        >
-          Start Your Journey <ArrowUpRight size={18} />
-        </button>
->>>>>>> 0c53251daddfa0f033542a782487a24dc43e1d5a
       </section>
     </main>
   );
