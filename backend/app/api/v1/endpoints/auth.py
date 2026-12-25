@@ -6,10 +6,10 @@ from sqlalchemy.orm import Session
 
 from ....core.security import create_access_token
 from ....schemas.auth import Token, UserPublic, UserRegister
-from ....services.user_service import (
+from ....services.auth_service import (
+    AuthService,
     InvalidCredentialsError,
     UserAlreadyExistsError,
-    UserService,
 )
 from ....utils.dependencies import get_current_user, get_db
 
@@ -27,7 +27,7 @@ def register(
     db: Session = Depends(get_db),
 ) -> UserPublic:
     try:
-        return UserService(db).create_user(payload)
+        return AuthService(db).create_user(payload)
     except UserAlreadyExistsError as exc:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT, detail=str(exc)
@@ -44,7 +44,7 @@ def login(
     db: Session = Depends(get_db),
 ) -> Token:
     try:
-        user = UserService(db).authenticate(form.username, form.password)
+        user = AuthService(db).authenticate(form.username, form.password)
     except InvalidCredentialsError as exc:
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,

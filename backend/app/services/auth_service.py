@@ -19,7 +19,7 @@ class InvalidCredentialsError(Exception):
     """Raised when email or password does not match an account."""
 
 
-class UserService:
+class AuthService:
     def __init__(self, db: Session) -> None:
         self.db = db
 
@@ -56,5 +56,5 @@ class UserService:
         return user
 
 
-def get_user_service(db: Session) -> UserService:
-    return UserService(db)
+def get_auth_service(db: Session) -> AuthService:
+    return AuthService(db)

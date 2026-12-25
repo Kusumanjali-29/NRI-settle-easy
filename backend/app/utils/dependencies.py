@@ -9,8 +9,8 @@ from sqlalchemy.orm import Session
 from ..core.security import decode_access_token
 from ..database.connection import get_session_factory
 from ..models import User
+from ..services.auth_service import AuthService
 from ..services.relocation_service import RelocationService
-from ..services.user_service import UserService
 
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="api/v1/auth/login")
 
@@ -36,7 +36,7 @@ def get_current_user(
     user_id = decode_access_token(token)
     if user_id is None:
         raise _UNAUTHORIZED
-    user = UserService(db).get_by_id(user_id)
+    user = AuthService(db).get_by_id(user_id)
     if user is None:
         raise _UNAUTHORIZED
     return user
