@@ -62,13 +62,19 @@ def upgrade() -> None:
     op.create_index(op.f('ix_enquiries_property_id'), 'enquiries', ['property_id'], unique=False)
     op.create_table('checklist_items',
     sa.Column('id', sa.Integer(), nullable=False),
-    sa.Column('plan_id', sa.Integer(), nullable=False),
-    sa.Column('title', sa.String(length=200), nullable=False),
-    sa.Column('is_done', sa.Boolean(), server_default=sa.text('false'), nullable=False),
-    sa.ForeignKeyConstraint(['plan_id'], ['relocation_plans.id'], ondelete='CASCADE'),
+    sa.Column('relocation_plan_id', sa.Integer(), nullable=False),
+    sa.Column('title', sa.String(length=255), nullable=False),
+    sa.Column('description', sa.Text(), nullable=True),
+    sa.Column('category', sa.String(length=100), nullable=False),
+    sa.Column('is_completed', sa.Boolean(), server_default=sa.text('false'), nullable=False),
+    sa.Column('due_date', sa.Date(), nullable=True),
+    sa.Column('created_at', sa.DateTime(timezone=True), server_default=sa.text('now()'), nullable=False),
+    sa.Column('updated_at', sa.DateTime(timezone=True), server_default=sa.text('now()'), nullable=False),
+    sa.ForeignKeyConstraint(['relocation_plan_id'], ['relocation_plans.id'], ondelete='CASCADE'),
     sa.PrimaryKeyConstraint('id')
     )
-    op.create_index(op.f('ix_checklist_items_plan_id'), 'checklist_items', ['plan_id'], unique=False)
+    op.create_index(op.f('ix_checklist_items_id'), 'checklist_items', ['id'], unique=False)
+    op.create_index(op.f('ix_checklist_items_relocation_plan_id'), 'checklist_items', ['relocation_plan_id'], unique=False)
     op.drop_constraint(op.f('relocation_plans_user_id_key'), 'relocation_plans', type_='unique')
     op.drop_index(op.f('ix_relocation_plans_user_id'), table_name='relocation_plans')
     op.create_index(op.f('ix_relocation_plans_user_id'), 'relocation_plans', ['user_id'], unique=True)
@@ -82,7 +88,8 @@ def downgrade() -> None:
     op.drop_index(op.f('ix_relocation_plans_user_id'), table_name='relocation_plans')
     op.create_index(op.f('ix_relocation_plans_user_id'), 'relocation_plans', ['user_id'], unique=False)
     op.create_unique_constraint(op.f('relocation_plans_user_id_key'), 'relocation_plans', ['user_id'], postgresql_nulls_not_distinct=False)
-    op.drop_index(op.f('ix_checklist_items_plan_id'), table_name='checklist_items')
+    op.drop_index(op.f('ix_checklist_items_relocation_plan_id'), table_name='checklist_items')
+    op.drop_index(op.f('ix_checklist_items_id'), table_name='checklist_items')
     op.drop_table('checklist_items')
     op.drop_index(op.f('ix_enquiries_property_id'), table_name='enquiries')
     op.drop_table('enquiries')
