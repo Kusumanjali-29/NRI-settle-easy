@@ -6,6 +6,8 @@ Run locally with:
 The API lives under /api/v1. When the React app has been built into dist/,
 this server also serves it at / with SPA fallback; otherwise / returns a
 short status payload pointing to the docs and build instructions.
+
+Create the PostgreSQL schema with ``alembic upgrade head`` before starting.
 """
 
 from pathlib import Path
@@ -49,6 +51,7 @@ def serve_root(full_path: str = "") -> Response:
         "name": "NRI Settle Easy API",
         "docs": "/docs",
         "health": "/health",
+        "auth": "/api/v1/auth/login",
         "plans": "/api/v1/relocation/plans",
         "frontend": "Run 'npm install && npm run build' to serve the React app at /.",
     }

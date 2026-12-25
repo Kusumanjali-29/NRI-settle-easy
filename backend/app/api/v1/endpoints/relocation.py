@@ -1,17 +1,19 @@
-"""REST endpoints for relocation plans."""
+"""REST endpoints for the authenticated user's single relocation plan."""
 
-from fastapi import APIRouter, Depends, HTTPException, Query, status
+from fastapi import APIRouter, Depends, HTTPException, status
 
+from ....models import User
 from ....schemas.relocation import (
     RelocationPlan,
     RelocationPlanCreate,
     RelocationPlanUpdate,
 )
 from ....services.relocation_service import (
+    PlanAlreadyExistsError,
     PlanNotFoundError,
     RelocationService,
-    get_relocation_service,
 )
+from ....utils.dependencies import get_current_user, get_relocation_service
 
 router = APIRouter(prefix="/relocation/plans", tags=["relocation"])
 
@@ -24,75 +26,65 @@ def _not_found(exc: PlanNotFoundError) -> HTTPException:
     "",
     response_model=RelocationPlan,
     status_code=status.HTTP_201_CREATED,
-    summary="Create a relocation plan",
+    summary="Create the current user's relocation plan",
 )
 def create_plan(
     payload: RelocationPlanCreate,
+    current_user: User = Depends(get_current_user),
     service: RelocationService = Depends(get_relocation_service),
 ) -> RelocationPlan:
-    return service.create_plan(payload)
+    try:
+        plan = service.create_plan(current_user.id, payload)
+    except PlanAlreadyExistsError as exc:
+        raise HTTPException(
+            status_code=status.HTTP_409_CONFLICT, detail=str(exc)
+        ) from exc
+    return RelocationPlan.model_validate(plan)
 
 
 @router.get(
     "",
-    response_model=list[RelocationPlan],
-    summary="Get a user's saved relocation plans",
-)
-def list_plans(
-    user_id: str | None = Query(default=None, description="Filter to one user"),
-    service: RelocationService = Depends(get_relocation_service),
-) -> list[RelocationPlan]:
-    return service.list_plans(user_id=user_id)
-
-
-@router.get(
-    "/{plan_id}",
     response_model=RelocationPlan,
-    summary="Get a particular relocation plan",
+    summary="Get the current user's relocation plan",
 )
 def get_plan(
-    plan_id: int,
-    user_id: str | None = Query(default=None, description="Verify plan ownership"),
+    current_user: User = Depends(get_current_user),
     service: RelocationService = Depends(get_relocation_service),
 ) -> RelocationPlan:
     try:
-        return service.get_plan(plan_id, user_id=user_id)
+        plan = service.get_plan(current_user.id)
     except PlanNotFoundError as exc:
         raise _not_found(exc) from exc
+    return RelocationPlan.model_validate(plan)
 
 
 @router.put(
-    "/{plan_id}",
+    "",
     response_model=RelocationPlan,
-    summary="Update an existing relocation plan",
+    summary="Update the current user's relocation plan",
 )
 def update_plan(
-    plan_id: int,
     payload: RelocationPlanUpdate,
-    user_id: str | None = Query(default=None, description="Verify plan ownership"),
+    current_user: User = Depends(get_current_user),
     service: RelocationService = Depends(get_relocation_service),
 ) -> RelocationPlan:
     try:
-        return service.update_plan(plan_id, payload, user_id=user_id)
+        plan = service.update_plan(current_user.id, payload)
     except PlanNotFoundError as exc:
         raise _not_found(exc) from exc
-    except ValueError as exc:
-        raise HTTPException(
-            status_code=status.HTTP_422_UNPROCESSABLE_CONTENT, detail=str(exc)
-        ) from exc
+    return RelocationPlan.model_validate(plan)
 
 
 @router.delete(
-    "/{plan_id}",
+    "",
     status_code=status.HTTP_204_NO_CONTENT,
-    summary="Delete a relocation plan",
+    summary="Delete the current user's relocation plan",
 )
 def delete_plan(
-    plan_id: int,
-    user_id: str | None = Query(default=None, description="Verify plan ownership"),
+    current_user: User = Depends(get_current_user),
     service: RelocationService = Depends(get_relocation_service),
 ) -> None:
     try:
-        service.delete_plan(plan_id, user_id=user_id)
+        service.delete_plan(current_user.id)
     except PlanNotFoundError as exc:
         raise _not_found(exc) from exc
