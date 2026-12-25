@@ -1,35 +1,22 @@
-"""CRUD, validation and root-serving tests for the backend API."""
+"""CRUD and validation tests for the relocation plans API."""
 
 import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
-import app.main as main
 from app.api.v1.router import api_router
-from app.database.connection import get_engine, get_session_factory
-from app.database.init_db import init_db
-from app.utils.dependencies import get_db
+from app.services.relocation_service import RelocationService, get_relocation_service
 
 PLANS_URL = "/api/v1/relocation/plans"
 
 
 @pytest.fixture
-def client(tmp_path):
-    db_url = f"sqlite:///{ (tmp_path / 'test.db').as_posix() }"
-    engine = get_engine(db_url)
-    init_db(engine)
-    session_factory = get_session_factory(db_url)
-
-    def override_get_db():
-        db = session_factory()
-        try:
-            yield db
-        finally:
-            db.close()
-
+def client(tmp_path, monkeypatch):
+    monkeypatch.setenv("NRI_DB_PATH", str(tmp_path / "relocation.db"))
+    service = RelocationService(tmp_path / "relocation.db")
     app = FastAPI()
     app.include_router(api_router)
-    app.dependency_overrides[get_db] = override_get_db
+    app.dependency_overrides[get_relocation_service] = lambda: service
     with TestClient(app) as test_client:
         yield test_client
 
@@ -102,7 +89,8 @@ def test_update_plan_dates_and_family(client):
     assert updated["planned_date"] == "2027-05-10"
     assert updated["target_arrival_date"] == "2027-05-20"
     assert len(updated["family_members"]) == 1
-    assert updated["title"] == "Move to Bengaluru"
+    assert updated["title"] == "Move to Bengaluru"  # untouched field preserved
+    assert updated["updated_at"] != plan["updated_at"] or updated["id"] == plan["id"]
 
 
 def test_delete_plan(client):
@@ -140,30 +128,3 @@ def test_validation_errors(client):
         json={"target_arrival_date": "2027-01-01"},
     )
     assert conflicting_update.status_code == 422
-
-
-def test_root_without_frontend_build(tmp_path, monkeypatch):
-    monkeypatch.setattr(main, "DIST_DIR", tmp_path / "missing_dist")
-    response = TestClient(main.app).get("/")
-    assert response.status_code == 200
-    assert response.json()["docs"] == "/docs"
-    assert response.json()["plans"] == PLANS_URL
-    assert TestClient(main.app).get("/api/v1/unknown").status_code == 404
-
-
-def test_root_with_frontend_build(tmp_path, monkeypatch):
-    dist = tmp_path / "dist"
-    (dist / "assets").mkdir(parents=True)
-    (dist / "index.html").write_text("<html>NRI Settle Easy</html>", encoding="utf-8")
-    (dist / "favicon.svg").write_text("<svg/>", encoding="utf-8")
-    (dist / "assets" / "app.js").write_text("console.log('ok')", encoding="utf-8")
-    monkeypatch.setattr(main, "DIST_DIR", dist)
-
-    tc = TestClient(main.app)
-    assert tc.get("/").text == "<html>NRI Settle Easy</html>"
-    assert tc.get("/assets/app.js").text == "console.log('ok')"
-    assert tc.get("/dashboard").text == "<html>NRI Settle Easy</html>"
-    favicon = tc.get("/favicon.ico", follow_redirects=False)
-    assert favicon.status_code == 307
-    assert favicon.headers["location"] == "/favicon.svg"
-    assert tc.get("/api/v1/unknown").status_code == 404

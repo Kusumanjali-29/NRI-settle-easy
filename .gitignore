@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 *.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
 
 # Editor directories and files
 .vscode/*
