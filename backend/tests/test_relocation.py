@@ -4,7 +4,7 @@ import pytest
 from fastapi import FastAPI
 from fastapi.testclient import TestClient
 
-from app.api.v1.api import api_router
+from app.api.v1.router import api_router
 from app.services.relocation_service import RelocationService, get_relocation_service
 
 PLANS_URL = "/api/v1/relocation/plans"
