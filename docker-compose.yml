@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: nri
+      POSTGRES_PASSWORD: nri
+      POSTGRES_DB: nri_settle_easy
+    ports:
+      - "5432:5432"
+    volumes:
+      - nri_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  nri_postgres_data:
