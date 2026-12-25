@@ -126,6 +126,7 @@ function App() {
 
   const handleLogout = () => {
     localStorage.removeItem("nri_active_user");
+    localStorage.removeItem("nri_token");
     setActiveUser(null);
     setView("home");
     window.scrollTo({ top: 0, behavior: "auto" });
