@@ -2,8 +2,7 @@ from fastapi import APIRouter, Depends, HTTPException, Response
 from sqlalchemy.orm import Session
 
 # Match these imports with your existing relocation endpoints.
-from app.database.session import get_db
-from app.api.dependencies.auth import get_current_user
+from app.utils.dependencies import get_db, get_current_user
 
 from app.schemas.checklist import (
     ChecklistItemCreate,
