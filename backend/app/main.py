@@ -8,17 +8,26 @@ this server also serves it at / with SPA fallback; otherwise / returns a
 short status payload pointing to the docs and build instructions.
 """
 
+from contextlib import asynccontextmanager
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse, RedirectResponse, Response
 
 from .api.v1.router import api_router
+from .database.init_db import init_db
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DIST_DIR = REPO_ROOT / "dist"
 
-app = FastAPI(title="NRI Settle Easy API", version="0.1.0")
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    init_db()
+    yield
+
+
+app = FastAPI(title="NRI Settle Easy API", version="0.1.0", lifespan=lifespan)
 app.include_router(api_router)
 
 

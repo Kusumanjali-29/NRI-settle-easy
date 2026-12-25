@@ -7,11 +7,8 @@ from ....schemas.relocation import (
     RelocationPlanCreate,
     RelocationPlanUpdate,
 )
-from ....services.relocation_service import (
-    PlanNotFoundError,
-    RelocationService,
-    get_relocation_service,
-)
+from ....services.relocation_service import PlanNotFoundError, RelocationService
+from ....utils.dependencies import get_relocation_service
 
 router = APIRouter(prefix="/relocation/plans", tags=["relocation"])
 
