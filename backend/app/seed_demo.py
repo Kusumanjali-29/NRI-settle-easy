@@ -6,16 +6,9 @@ from .database.connection import get_session_factory
 from .models import ChecklistItem, RelocationPlan, User
 from .schemas.auth import UserRegister
 from .services.auth_service import AuthService
+from .services.checklist_service import DEFAULT_ITEMS
 
 EMAIL = "demo.user@example.com"
-
-TASKS = [  # title, category, is_completed
-    ("Check passport and OCI/visa validity", "documentation", True),
-    ("Apply for PAN card", "documentation", False),
-    ("Ask bank about NRI account changes", "banking", False),
-    ("Shortlist schools", "education", False),
-    ("Shortlist rental homes", "housing", True),
-]
 
 
 def main():
@@ -37,11 +30,11 @@ def main():
             db.flush()
 
         added = 0
-        for title, category, done in TASKS:
+        for title, category in DEFAULT_ITEMS:
             if not db.query(ChecklistItem).filter_by(
                     relocation_plan_id=plan.id, title=title).first():
                 db.add(ChecklistItem(relocation_plan_id=plan.id, title=title,
-                                     category=category, is_completed=done))
+                                     category=category, is_completed=False))
                 added += 1
         db.commit()
     print(f"Demo plan ready; checklist items added: {added}")

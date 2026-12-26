@@ -1,4 +1,4 @@
-"""Initial users and relocation_plans tables (PostgreSQL).
+"""Initial four tables (PostgreSQL).
 
 Revision ID: 0001_initial
 Revises:
@@ -63,8 +63,66 @@ def upgrade() -> None:
     )
     op.create_index("ix_relocation_plans_user_id", "relocation_plans", ["user_id"])
 
+    op.create_table(
+        "checklist_items",
+        sa.Column("id", sa.Integer(), autoincrement=True, nullable=False),
+        sa.Column("relocation_plan_id", sa.Integer(), nullable=False),
+        sa.Column("title", sa.String(length=255), nullable=False),
+        sa.Column("description", sa.Text(), nullable=True),
+        sa.Column("category", sa.String(length=100), nullable=False),
+        sa.Column("is_completed", sa.Boolean(), server_default=sa.false(), nullable=False),
+        sa.Column("due_date", sa.Date(), nullable=True),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.func.now(),
+            nullable=False,
+        ),
+        sa.Column(
+            "updated_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.func.now(),
+            nullable=False,
+        ),
+        sa.ForeignKeyConstraint(
+            ["relocation_plan_id"], ["relocation_plans.id"], ondelete="CASCADE"
+        ),
+        sa.PrimaryKeyConstraint("id"),
+    )
+    op.create_index("ix_checklist_items_id", "checklist_items", ["id"])
+    op.create_index(
+        "ix_checklist_items_relocation_plan_id", "checklist_items", ["relocation_plan_id"]
+    )
+
+    op.create_table(
+        "resources",
+        sa.Column("id", sa.Integer(), autoincrement=True, nullable=False),
+        sa.Column("category", sa.String(length=30), nullable=False),
+        sa.Column("title", sa.String(length=200), nullable=False),
+        sa.Column("description", sa.Text(), nullable=False),
+        sa.Column("source_url", sa.Text(), nullable=False),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.func.now(),
+            nullable=False,
+        ),
+        sa.CheckConstraint(
+            "category IN ('housing', 'education', 'transportation', 'banking', 'documentation')",
+            name="ck_resources_category",
+        ),
+        sa.PrimaryKeyConstraint("id"),
+        sa.UniqueConstraint("category", "title", name="uq_resources_category_title"),
+    )
+    op.create_index("ix_resources_category", "resources", ["category"])
+
 
 def downgrade() -> None:
+    op.drop_index("ix_resources_category", table_name="resources")
+    op.drop_table("resources")
+    op.drop_index("ix_checklist_items_relocation_plan_id", table_name="checklist_items")
+    op.drop_index("ix_checklist_items_id", table_name="checklist_items")
+    op.drop_table("checklist_items")
     op.drop_index("ix_relocation_plans_user_id", table_name="relocation_plans")
     op.drop_table("relocation_plans")
     op.drop_index("ix_users_email", table_name="users")

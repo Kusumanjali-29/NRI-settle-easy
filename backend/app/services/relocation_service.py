@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 
 from ..models import RelocationPlan
 from ..schemas.relocation import RelocationPlanCreate, RelocationPlanUpdate
+from .checklist_service import create_default_items
 
 
 class PlanNotFoundError(Exception):
@@ -41,6 +42,7 @@ class RelocationService:
                 "A relocation plan already exists for this user"
             ) from exc
         self.db.refresh(plan)
+        create_default_items(self.db, plan.id)
         return plan
 
     def update_plan(self, user_id: int, payload: RelocationPlanUpdate) -> RelocationPlan:

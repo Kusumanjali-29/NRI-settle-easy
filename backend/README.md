@@ -10,6 +10,7 @@ pip install -r backend/requirements.txt
 cd backend
 cp .env.example .env            # set SECRET_KEY for anything beyond local dev
 alembic upgrade head
+python -m app.seed_resources
 uvicorn app.main:app --reload --app-dir .
 ```
 
@@ -27,6 +28,8 @@ Tests use an in-memory SQLite database with the same SQLAlchemy models so they r
 
 - `users`: integer primary key, `full_name`, unique `email`, `phone`, `password_hash`, `created_at`.
 - `relocation_plans`: integer primary key, `user_id` (`FOREIGN KEY -> users.id`, `UNIQUE`, `ON DELETE CASCADE` — one plan per user), `move_date`, `family_size`, optional `origin_country`, `destination_city`, `destination_state`, `notes`, `created_at`, `updated_at`.
+- `checklist_items`: integer primary key, `relocation_plan_id` (`FOREIGN KEY -> relocation_plans.id`, `ON DELETE CASCADE`), `title`, `description`, `category`, `is_completed`, `due_date`, `created_at`, `updated_at`. Eight fixed items are created automatically when a plan is created.
+- `resources`: integer primary key, `category` (`housing`, `education`, `transportation`, `banking`, `documentation`), `title`, `description`, `source_url`, `created_at`; unique on `(category, title)`. Loaded from `app/seed_data/resources.json` by `python -m app.seed_resources`.
 
 ### Field mapping from the old SQLite branch
 
@@ -52,5 +55,9 @@ Tests use an in-memory SQLite database with the same SQLAlchemy models so they r
 | GET | `/api/v1/relocation/plans` | Get the current user's plan (404 if none) |
 | PUT | `/api/v1/relocation/plans` | Partially update the current user's plan |
 | DELETE | `/api/v1/relocation/plans` | Delete the current user's plan (204) |
+| GET | `/api/v1/checklist/plan/{plan_id}` | List the plan's checklist items |
+| GET | `/api/v1/checklist/plan/{plan_id}/progress` | Checklist progress |
+| PATCH | `/api/v1/checklist/{item_id}` | Update a checklist item |
+| GET | `/api/v1/resources` | List info page resources (optional `?category=`) |
 
 All `/api/v1/relocation/plans` endpoints require `Authorization: Bearer <token>`.

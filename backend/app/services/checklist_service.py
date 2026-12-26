@@ -7,6 +7,34 @@ from app.schemas.checklist import (
     ChecklistItemUpdate,
 )
 
+DEFAULT_ITEMS = [
+    ("Check passport and important documents", "documentation"),
+    ("Collect and scan important records", "documentation"),
+    ("Plan temporary accommodation", "housing"),
+    ("Decide rental or purchase for long-term stay", "housing"),
+    ("Open or update an NRI bank account", "banking"),
+    ("Review school options for your children", "education"),
+    ("Check local transport options for daily travel", "transportation"),
+    ("Update address and contact details after arrival", "documentation"),
+]
+
+
+def create_default_items(db: Session, plan_id: int) -> list[ChecklistItem]:
+    items = [
+        ChecklistItem(
+            relocation_plan_id=plan_id,
+            title=title,
+            category=category,
+            is_completed=False,
+        )
+        for title, category in DEFAULT_ITEMS
+    ]
+    db.add_all(items)
+    db.commit()
+    for item in items:
+        db.refresh(item)
+    return items
+
 
 def get_owned_plan(
     db: Session,
