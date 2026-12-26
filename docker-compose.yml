@@ -1,4 +1,16 @@
 services:
+  app:
+    build: .
+    image: nri-settle-easy:v1
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg2://nri:nri@postgres:5432/nri_settle_easy
+      SECRET_KEY: ${SECRET_KEY:?Set SECRET_KEY in .env}
+
+    depends_on:
+      - postgres
+ 
   postgres:
     image: postgres:16
     restart: unless-stopped
@@ -7,7 +19,7 @@ services:
       POSTGRES_PASSWORD: nri
       POSTGRES_DB: nri_settle_easy
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     volumes:
       - nri_postgres_data:/var/lib/postgresql/data
 
