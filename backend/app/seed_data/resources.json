@@ -1,32 +1,32 @@
 [
   {
     "category": "housing",
-    "title": "Rental agreement basics",
-    "description": "Sample entry for testing. Replace with verified research content.",
-    "source_url": "https://example.com/replace-with-official-source"
+    "title": "Check a housing project's registration in Telangana",
+    "description": "Use Search Registered Projects on the Telangana Real Estate Regulatory Authority website to check a development's registration before shortlisting a home.",
+    "source_url": "https://rera.telangana.gov.in/"
   },
   {
     "category": "education",
-    "title": "School admission overview",
-    "description": "Sample entry for testing. Replace with verified research content.",
-    "source_url": "https://example.com/replace-with-official-source"
+    "title": "Find CBSE-affiliated schools",
+    "description": "Search the CBSE school directory by state and district, school name or affiliation number. Check the school's status and address before contacting it about admission.",
+    "source_url": "https://saras.cbse.gov.in/SARAS/AffiliatedList/ListOfSchdirReport"
   },
   {
     "category": "transportation",
-    "title": "Local transport overview",
-    "description": "Sample entry for testing. Replace with verified research content.",
-    "source_url": "https://example.com/replace-with-official-source"
+    "title": "Plan a Chennai Metro commute",
+    "description": "Open Travel Planner in Chennai Metro Rail's Passenger's Hub to plan a trip. Use Station Information to explore stops near your home or workplace.",
+    "source_url": "https://chennaimetrorail.org/"
   },
   {
     "category": "banking",
-    "title": "NRI bank account basics",
-    "description": "Sample entry for testing. Replace with verified research content.",
-    "source_url": "https://example.com/replace-with-official-source"
+    "title": "Compare NRE, NRO and FCNR(B) accounts",
+    "description": "Review the Reserve Bank of India's comparison of account eligibility and currencies. Use it to prepare questions for your bank about moving back to India.",
+    "source_url": "https://www.rbi.org.in/scripts/FAQView.aspx?Id=52"
   },
   {
     "category": "documentation",
-    "title": "Important documents overview",
-    "description": "Sample entry for testing. Replace with verified research content.",
-    "source_url": "https://example.com/replace-with-official-source"
+    "title": "Access digital documents with DigiLocker",
+    "description": "Use DigiLocker to find and access digital documents from participating issuers and share them when a service requests verification.",
+    "source_url": "https://www.digilocker.gov.in/"
   }
 ]
