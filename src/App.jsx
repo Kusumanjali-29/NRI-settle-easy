@@ -1,7 +1,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import AuthPage from "./pages/AuthPage.jsx";
-import Dashboard from "./pages/Dashboard.jsx";
+import Dashboard from "./pages/DashboardMvp.jsx";
 import EducationPage from "./pages/EducationPage.jsx";
 import TransportationPage from "./pages/TransportationPage.jsx";
 import Navbar from "./components/Navbar";

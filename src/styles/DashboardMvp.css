@@ -1,0 +1,150 @@
+@import "./Dashboard.css";
+
+.dashboard-plan-form {
+  display: grid;
+  gap: 14px;
+  max-inline-size: 720px;
+  margin-block-end: 32px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2dfd7;
+}
+
+.dashboard-plan-field {
+  display: grid;
+  gap: 6px;
+}
+
+.dashboard-plan-field span {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #37474f;
+}
+
+.dashboard-plan-field input,
+.dashboard-plan-field textarea {
+  padding-block: 10px;
+  padding-inline: 12px;
+  border: 1px solid #d4cfc3;
+  background: #fcfaf5;
+  color: #142d3c;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+}
+
+.dashboard-plan-field textarea {
+  resize: vertical;
+}
+
+.dashboard-plan-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.dashboard-plan-details {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2dfd7;
+}
+
+.dashboard-plan-details h3 {
+  margin: 0 0 12px;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #142d3c;
+}
+
+.dashboard-plan-details p {
+  margin: 0 0 6px;
+  color: #5e6d74;
+  font-size: 14px;
+}
+
+.dashboard-message {
+  margin-block-start: 16px;
+  color: #7d5b2d;
+  font-size: 13px;
+}
+
+.dashboard-progress-text {
+  margin-block-end: 12px;
+  color: #5e6d74;
+  font-size: 14px;
+}
+
+.dashboard-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  border: 1px solid #e2dfd7;
+}
+
+.dashboard-checklist-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-block-end: 1px solid #ece9e1;
+}
+
+.dashboard-checklist-row:last-child {
+  border-block-end: none;
+}
+
+.checklist-toggle {
+  inline-size: 24px;
+  block-size: 24px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid #d4cfc3;
+  background: #fcfaf5;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.checklist-toggle.is-checked {
+  background: #0e5a4f;
+  border-color: #0e5a4f;
+}
+
+.dashboard-info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dashboard-info-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e2dfd7;
+}
+
+.dashboard-info-card h3 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #142d3c;
+}
+
+.dashboard-info-card p {
+  margin: 0;
+  color: #5e6d74;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.dashboard-info-card a {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0e5a4f;
+}
