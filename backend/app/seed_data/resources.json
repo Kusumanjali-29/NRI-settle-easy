@@ -1,0 +1,32 @@
+[
+  {
+    "category": "housing",
+    "title": "Rental agreement basics",
+    "description": "Sample entry for testing. Replace with verified research content.",
+    "source_url": "https://example.com/replace-with-official-source"
+  },
+  {
+    "category": "education",
+    "title": "School admission overview",
+    "description": "Sample entry for testing. Replace with verified research content.",
+    "source_url": "https://example.com/replace-with-official-source"
+  },
+  {
+    "category": "transportation",
+    "title": "Local transport overview",
+    "description": "Sample entry for testing. Replace with verified research content.",
+    "source_url": "https://example.com/replace-with-official-source"
+  },
+  {
+    "category": "banking",
+    "title": "NRI bank account basics",
+    "description": "Sample entry for testing. Replace with verified research content.",
+    "source_url": "https://example.com/replace-with-official-source"
+  },
+  {
+    "category": "documentation",
+    "title": "Important documents overview",
+    "description": "Sample entry for testing. Replace with verified research content.",
+    "source_url": "https://example.com/replace-with-official-source"
+  }
+]
