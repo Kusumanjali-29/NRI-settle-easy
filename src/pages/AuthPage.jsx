@@ -27,6 +27,8 @@ const getPasswordStrength = (pwd) => {
   return { score: 100, label: "Strong", color: "#059669" };
 };
 
+const SERVER_ERROR = "Could not reach the server. Please try again.";
+
 function AuthPage({ onBack, onLoginSuccess }) {
   const [isLogin, setIsLogin] = useState(true);
   const [showPassword, setShowPassword] = useState(false);
@@ -43,6 +45,7 @@ function AuthPage({ onBack, onLoginSuccess }) {
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState({ type: "", message: "" });
   const strength = getPasswordStrength(formData.password);
+  const showError = (message) => setStatus({ type: "error", message });
 
   const switchMode = (loginMode) => {
     setIsLogin(loginMode);
@@ -108,49 +111,66 @@ function AuthPage({ onBack, onLoginSuccess }) {
     return Object.keys(nextErrors).length === 0;
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus({ type: "", message: "" });
     if (!validate()) return;
 
-    const users = JSON.parse(localStorage.getItem("nri_users") || "[]");
     const email = formData.email.trim().toLowerCase();
+    localStorage.removeItem("nri_users");
 
-    if (isLogin) {
-      const user = users.find((u) => u.email === email && u.password === formData.password);
-      if (user) {
+    try {
+      if (isLogin) {
+        // The login API expects form data, with the email sent as "username".
+        const res = await fetch("/api/v1/auth/login", {
+          method: "POST",
+          body: new URLSearchParams({ username: email, password: formData.password }),
+        });
+        if (!res.ok) {
+          showError(res.status === 401 ? "Invalid email or password." : SERVER_ERROR);
+          return;
+        }
+        const { access_token: token } = await res.json();
+        const meRes = await fetch("/api/v1/auth/me", {
+          headers: { Authorization: `Bearer ${token}` },
+        });
+        if (!meRes.ok) {
+          showError(SERVER_ERROR);
+          return;
+        }
+        const me = await meRes.json();
+        const user = { fullName: me.full_name, email: me.email, phone: me.phone };
+        localStorage.setItem("nri_token", token);
         localStorage.setItem("nri_active_user", JSON.stringify(user));
         setStatus({ type: "success", message: `Welcome back, ${user.fullName}!` });
         if (onLoginSuccess) {
           onLoginSuccess(user);
         }
       } else {
-        setStatus({
-          type: "error",
-          message: "Invalid email or password. Please register first or check your details.",
+        const res = await fetch("/api/v1/auth/register", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            full_name: formData.fullName.trim(),
+            email,
+            phone: formData.phone.trim(),
+            password: formData.password,
+          }),
         });
+        if (res.status === 409) {
+          setErrors({ email: "An account with this email already exists." });
+          return;
+        }
+        if (!res.ok) {
+          showError(res.status === 422 ? "Please check your details and try again." : SERVER_ERROR);
+          return;
+        }
+        setStatus({ type: "success", message: "Account created successfully! Please log in." });
+        setFormData((prev) => ({ ...prev, password: "", confirmPassword: "" }));
+        setIsLogin(true);
       }
-    } else {
-      if (users.some((u) => u.email === email)) {
-        setErrors({ email: "An account with this email already exists." });
-        return;
-      }
-
-      const newUser = {
-        fullName: formData.fullName.trim(),
-        email,
-        phone: formData.phone.trim(),
-        password: formData.password,
-      };
-      users.push(newUser);
-      localStorage.setItem("nri_users", JSON.stringify(users));
-
-      setStatus({
-        type: "success",
-        message: "Account created successfully! Please log in.",
-      });
-      setFormData((prev) => ({ ...prev, password: "", confirmPassword: "" }));
-      setIsLogin(true);
+    } catch {
+      showError(SERVER_ERROR);
     }
   };
 

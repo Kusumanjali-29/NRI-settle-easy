@@ -1,7 +1,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import AuthPage from "./pages/AuthPage.jsx";
-import Dashboard from "./pages/Dashboard.jsx";
+import Dashboard from "./pages/DashboardMvp.jsx";
 import EducationPage from "./pages/EducationPage.jsx";
 import TransportationPage from "./pages/TransportationPage.jsx";
 import Navbar from "./components/Navbar";
@@ -126,6 +126,7 @@ function App() {
 
   const handleLogout = () => {
     localStorage.removeItem("nri_active_user");
+    localStorage.removeItem("nri_token");
     setActiveUser(null);
     setView("home");
     window.scrollTo({ top: 0, behavior: "auto" });

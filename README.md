@@ -1,16 +1,49 @@
-# React + Vite
+# NRI Settle Easy
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+NRI Settle Easy helps non-resident Indians plan a move to India. The React app supports registration and login and has local directories for housing, education and transportation. Relocation plans, checklists and shared resources are available through the API. Their frontend integration is pending.
 
-Currently, two official plugins are available:
+## MVP architecture
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Vite builds the React frontend with Node.js 24. Uvicorn runs FastAPI on Python 3.12 and serves the built site and API together. SQLAlchemy connects to PostgreSQL 16, and Alembic manages the schema.
 
-## React Compiler
+| Table | Purpose |
+| --- | --- |
+| `users` | Accounts with unique email addresses and hashed passwords |
+| `relocation_plans` | Up to one plan per user, enforced by a unique `user_id` |
+| `checklist_items` | Tasks linked to a plan by `relocation_plan_id`. New plans start with eight tasks |
+| `resources` | Public reference links, unique by category and title |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Deleting a user cascades to their plan and its tasks. Resources are independent.
 
-## Expanding the Oxlint configuration
+## Run locally with Docker Compose
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+**Live Docker startup has not yet been verified.** Use a running Docker Engine with Compose v2 or Docker Desktop with Linux containers. Leave host ports 8000 and 5432 free.
+
+From the repository root, create the root `.env` if it does not already exist.
+
+```sh
+cp -n .env.example .env
+```
+
+Set `SECRET_KEY` in that file to a long random value. Replace the example value before starting. Compose supplies the database URL, so no `backend/.env` is needed.
+
+```sh
+docker compose config -q
+docker compose up --build -d
+docker compose ps
+```
+
+Compose waits for PostgreSQL to become healthy, applies migrations, seeds [the five resources](backend/app/seed_data/resources.json) and starts Uvicorn. Wait for the app to become healthy. If startup fails, run `docker compose logs app postgres`.
+
+| Service | Local URL |
+| --- | --- |
+| Website | [http://localhost:8000/](http://localhost:8000/) |
+| Interactive API docs | [http://localhost:8000/docs](http://localhost:8000/docs) |
+| Public resources API | [http://localhost:8000/api/v1/resources](http://localhost:8000/api/v1/resources) |
+| Health check | [http://localhost:8000/health](http://localhost:8000/health) |
+
+The seed loader inserts missing category and title pairs. It leaves existing rows unchanged, so older databases may still contain placeholders.
+
+## Shut down
+
+Run `docker compose stop` to stop the containers temporarily or `docker compose down` to remove the containers and network. Both preserve the PostgreSQL volume.
